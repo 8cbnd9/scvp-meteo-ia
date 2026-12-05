@@ -1,0 +1,40 @@
+name: Aggiorna Previsioni Meteo IA
+
+on:
+  schedule:
+    # Due volte al giorno dopo l'uscita completa dei run 00Z e 12Z
+    - cron: "15 8,20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-forecast:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Genera previsione.json con Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/genera_previsione.py
+
+      - name: Salva e pubblica docs/previsione.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/previsione.json
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica a docs/previsione.json"
+          else
+            git commit -m "Aggiorna previsione IA automatica"
+            git push
+          fi
