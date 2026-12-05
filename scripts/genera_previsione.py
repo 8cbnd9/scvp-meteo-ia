@@ -153,19 +153,19 @@ def summarize_open_meteo(data: dict) -> dict:
 
 
 def fetch_chart_images(run_hour: int, run_iso: str) -> list[tuple[str, bytes]]:
-    """Scarica in best-effort 3 grafici PNG rappresentativi (Wetterzentrale + Meteociel) per contenere tempi e payload."""
+    """Scarica in best-effort 3 grafici PNG (uno per modello: ECMWF e AIFS da Wetterzentrale, GFS da Meteociel)."""
     urls = [
         (
-            "Wetterzentrale ECMWF (con climatologia 1991-2020)",
+            "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
             f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=ecm&member=ENS",
+        ),
+        (
+            "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
+            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=aifs&member=ENS",
         ),
         (
             "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)",
             f"https://modeles16.meteociel.fr/modeles/gensp/graphe_ens3.php?x=&ext=1&y=&run={run_hour}&lat={LAT}&lon={LON}&runpara=0",
-        ),
-        (
-            "Meteociel ECMWF (850 hPa, 500 hPa, precipitazioni)",
-            f"https://modeles3.meteociel.fr/modeles/gens/ecmwf/graphe_ens3_04.php?mode=0&x=0&y=0&run={run_hour}&lat={LAT}&lon={LON}&runpara=0&ext=1",
         ),
     ]
 
