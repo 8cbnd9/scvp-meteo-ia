@@ -7,6 +7,7 @@ con la lettura visiva delle immagini PNG dei grafici Wetterzentrale e Meteociel.
 import base64
 import datetime as dt
 import json
+import math
 import os
 import statistics
 import time
@@ -21,7 +22,7 @@ OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "previsione.
 OPEN_METEO_URL = (
     "https://ensemble-api.open-meteo.com/v1/ensemble"
     f"?latitude={LAT}&longitude={LON}"
-    "&hourly=temperature_850hPa,temperature_500hPa,temperature_2m,precipitation"
+    "&hourly=temperature_850hPa,temperature_500hPa,temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m,wind_direction_10m"
     "&models=ecmwf_ifs025,ecmwf_aifs025,gfs025"
     "&timezone=Europe%2FRome"
     "&forecast_days=15"
@@ -67,8 +68,14 @@ def get_target_run() -> tuple[int, str, str]:
     return run_hour, run_date.strftime("%Y-%m-%d"), run_date.strftime("%d/%m/%Y")
 
 
+def deg_to_compass(deg: float) -> str:
+    dirs = ["N", "NE", "E", "SE", "S", "SO", "O", "NO"]
+    idx = round((deg % 360) / 45) % 8
+    return dirs[idx]
+
+
 def summarize_open_meteo(data: dict) -> dict:
-    """Estrae statistiche giornaliere pulite per i 3 modelli su 15 giorni."""
+    """Estrae statistiche giornaliere pulite per i 3 modelli su 15 giorni (vento solo primi 7 giorni)."""
     hourly = data.get("hourly", {})
     times = hourly.get("time", [])
     if not times:
@@ -80,7 +87,7 @@ def summarize_open_meteo(data: dict) -> dict:
         day_indices.setdefault(day, []).append(idx)
 
     summary_by_day = {}
-    for day, idxs in sorted(day_indices.items()):
+    for day_pos, (day, idxs) in enumerate(sorted(day_indices.items())):
         day_entry = {}
         for model_label, suffix in MODEL_SUFFIXES.items():
             t850_keys = [
@@ -94,6 +101,15 @@ def summarize_open_meteo(data: dict) -> dict:
             ]
             pr_keys = [
                 k for k in hourly if k.startswith("precipitation") and k.endswith(suffix)
+            ]
+            wspd_keys = [
+                k for k in hourly if k.startswith("wind_speed_10m") and k.endswith(suffix)
+            ]
+            wgst_keys = [
+                k for k in hourly if k.startswith("wind_gusts_10m") and k.endswith(suffix)
+            ]
+            wdir_keys = [
+                k for k in hourly if k.startswith("wind_direction_10m") and k.endswith(suffix)
             ]
 
             model_stats = {}
@@ -145,6 +161,42 @@ def summarize_open_meteo(data: dict) -> dict:
                     model_stats["prob_rain_5mm_pct"] = round(
                         100 * sum(1 for x in member_totals if x >= 5.0) / n_mem
                     )
+
+            # Vento al suolo solo nei primi 7 giorni (oltre è troppo incerto)
+            if day_pos < 7:
+                if wspd_keys:
+                    hourly_wspd = []
+                    for i in idxs:
+                        vals = [hourly[k][i] for k in wspd_keys if hourly[k][i] is not None]
+                        if vals:
+                            hourly_wspd.append(statistics.mean(vals))
+                    if hourly_wspd:
+                        model_stats["wind_max_kmh"] = round(max(hourly_wspd))
+
+                if wgst_keys:
+                    hourly_wgst = []
+                    for i in idxs:
+                        vals = [hourly[k][i] for k in wgst_keys if hourly[k][i] is not None]
+                        if vals:
+                            hourly_wgst.append(statistics.mean(vals))
+                    if hourly_wgst:
+                        model_stats["wind_gust_max_kmh"] = round(max(hourly_wgst))
+
+                if wdir_keys:
+                    sin_sum = 0.0
+                    cos_sum = 0.0
+                    count_dir = 0
+                    for i in idxs:
+                        for k in wdir_keys:
+                            v = hourly[k][i]
+                            if v is not None:
+                                rad = math.radians(v)
+                                sin_sum += math.sin(rad)
+                                cos_sum += math.cos(rad)
+                                count_dir += 1
+                    if count_dir > 0 and (sin_sum != 0.0 or cos_sum != 0.0):
+                        avg_deg = (math.degrees(math.atan2(sin_sum, cos_sum)) + 360.0) % 360.0
+                        model_stats["wind_dir_prev"] = deg_to_compass(avg_deg)
 
             day_entry[model_label] = model_stats
         summary_by_day[day] = day_entry
@@ -237,6 +289,7 @@ Analizza i dati numerici Ensemble a 15 giorni (GFS, ECMWF IFS, ECMWF AIFS) e le 
 Istruzioni rigorose:
 - Scrivi in italiano chiaro, scorrevole, sobrio e prudente (niente allarmismi).
 - Usa i dati numerici come riferimento preciso per temperature (850 hPa, 500 hPa, suolo 2m) e precipitazioni/probabilità.
+- Usa i dati sul vento al suolo (velocità, raffiche in km/h e direzione prevalente) ESCLUSIVAMENTE per il breve termine (giorni 1-3) e per il medio termine (giorni 4-7); NON menzionare dettagli sul vento nel lungo termine (giorni 8-15) perché oltre i 7 giorni risultano poco significativi.
 - Integra riferimenti visivi concreti a ciò che l'utente può osservare nei grafici della pagina (es. apertura o chiusura della forbice a 850 hPa, curva delle precipitazioni, linea della media rispetto alla climatologia 1991-2020 su Wetterzentrale, o isoterme a 500 hPa su Meteociel).
 - Evidenzia eventuali differenze significative tra GFS, ECMWF e AIFS.
 - Restituisci ESCLUSIVAMENTE un oggetto JSON valido con queste chiavi:
