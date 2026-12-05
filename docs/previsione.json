@@ -1,0 +1,16 @@
+{
+  "location": "San Casciano in Val di Pesa",
+  "run_ref": "In attesa della prima esecuzione",
+  "updated_at_utc": "",
+  "updated_at_display": "Non ancora generata",
+  "images_analyzed": [],
+  "forecast": {
+    "summary": "La sintesi automatica sarà disponibile subito dopo la prima esecuzione del workflow su GitHub Actions.",
+    "short_term": "In attesa del primo aggiornamento.",
+    "medium_term": "In attesa del primo aggiornamento.",
+    "long_term": "In attesa del primo aggiornamento.",
+    "reliability_level": "Media",
+    "reliability_text": "Dati in attesa di elaborazione.",
+    "chart_notes": "Avvia il workflow 'Aggiorna Previsioni Meteo IA' dalla scheda Actions di GitHub per generare subito la prima previsione."
+  }
+}

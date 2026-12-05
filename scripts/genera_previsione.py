@@ -1,0 +1,293 @@
+"""
+Genera automaticamente la previsione sperimentale (con IA Gemini) per San Casciano in Val di Pesa
+combinando i dati numerici di Open-Meteo Ensemble (GFS, ECMWF IFS, ECMWF AIFS)
+con la lettura visiva delle immagini PNG dei grafici Wetterzentrale e Meteociel.
+"""
+
+import base64
+import datetime as dt
+import json
+import os
+import statistics
+import urllib.error
+import urllib.request
+
+LAT = 43.63
+LON = 11.18
+WZ_GEOID = 71915
+OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "..", "docs", "previsione.json")
+
+OPEN_METEO_URL = (
+    "https://ensemble-api.open-meteo.com/v1/ensemble"
+    f"?latitude={LAT}&longitude={LON}"
+    "&hourly=temperature_850hPa,temperature_500hPa,temperature_2m,precipitation"
+    "&models=ecmwf_ifs025,ecmwf_aifs025,gfs025"
+    "&timezone=Europe%2FRome"
+    "&forecast_days=15"
+)
+
+GEMINI_ENDPOINT = (
+    "https://generativelanguage.googleapis.com/v1beta/models/"
+    "gemini-2.5-flash:generateContent"
+)
+
+MODEL_SUFFIXES = {
+    "ECMWF": "ifs025_ensemble",
+    "AIFS": "aifs025_ensemble",
+    "GFS": "ncep_gefs025",
+}
+
+
+def fetch_bytes(url: str, timeout: int = 25) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "SanCascianoMeteo-EnsembleBot/1.0 (+https://www.sancascianovpmeteo.altervista.org)"
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def get_target_run() -> tuple[int, str, str]:
+    """Determina il run principale più recente (00Z o 12Z) ormai disponibile per tutti i modelli."""
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    if now_utc.hour >= 19:
+        run_hour = 12
+        run_date = now_utc.date()
+    elif now_utc.hour >= 7:
+        run_hour = 0
+        run_date = now_utc.date()
+    else:
+        run_hour = 12
+        run_date = (now_utc - dt.timedelta(days=1)).date()
+
+    return run_hour, run_date.strftime("%Y-%m-%d"), run_date.strftime("%d/%m/%Y")
+
+
+def summarize_open_meteo(data: dict) -> dict:
+    """Estrae statistiche giornaliere pulite per i 3 modelli su 15 giorni."""
+    hourly = data.get("hourly", {})
+    times = hourly.get("time", [])
+    if not times:
+        raise RuntimeError("Risposta Open-Meteo priva di serie temporali.")
+
+    day_indices: dict[str, list[int]] = {}
+    for idx, ts in enumerate(times):
+        day = ts[:10]
+        day_indices.setdefault(day, []).append(idx)
+
+    summary_by_day = {}
+    for day, idxs in sorted(day_indices.items()):
+        day_entry = {}
+        for model_label, suffix in MODEL_SUFFIXES.items():
+            t850_keys = [
+                k for k in hourly if k.startswith("temperature_850hPa") and k.endswith(suffix)
+            ]
+            t500_keys = [
+                k for k in hourly if k.startswith("temperature_500hPa") and k.endswith(suffix)
+            ]
+            t2m_keys = [
+                k for k in hourly if k.startswith("temperature_2m") and k.endswith(suffix)
+            ]
+            pr_keys = [
+                k for k in hourly if k.startswith("precipitation") and k.endswith(suffix)
+            ]
+
+            model_stats = {}
+
+            if t850_keys:
+                member_means = []
+                for k in t850_keys:
+                    vals = [hourly[k][i] for i in idxs if hourly[k][i] is not None]
+                    if vals:
+                        member_means.append(statistics.mean(vals))
+                if member_means:
+                    model_stats["t850_mean"] = round(statistics.mean(member_means), 1)
+                    model_stats["t850_min"] = round(min(member_means), 1)
+                    model_stats["t850_max"] = round(max(member_means), 1)
+                    model_stats["t850_spread"] = round(max(member_means) - min(member_means), 1)
+
+            if t500_keys:
+                member_mins = []
+                for k in t500_keys:
+                    vals = [hourly[k][i] for i in idxs if hourly[k][i] is not None]
+                    if vals:
+                        member_mins.append(min(vals))
+                if member_mins:
+                    model_stats["t500_mean_min"] = round(statistics.mean(member_mins), 1)
+
+            if t2m_keys:
+                hourly_means = []
+                for i in idxs:
+                    vals = [hourly[k][i] for k in t2m_keys if hourly[k][i] is not None]
+                    if vals:
+                        hourly_means.append(statistics.mean(vals))
+                if hourly_means:
+                    model_stats["t2m_min"] = round(min(hourly_means), 1)
+                    model_stats["t2m_max"] = round(max(hourly_means), 1)
+
+            if pr_keys:
+                member_totals = []
+                for k in pr_keys:
+                    vals = [hourly[k][i] for i in idxs if hourly[k][i] is not None]
+                    if vals:
+                        member_totals.append(sum(vals))
+                if member_totals:
+                    n_mem = len(member_totals)
+                    model_stats["precip_mean_mm"] = round(statistics.mean(member_totals), 1)
+                    model_stats["precip_max_mm"] = round(max(member_totals), 1)
+                    model_stats["prob_rain_1mm_pct"] = round(
+                        100 * sum(1 for x in member_totals if x >= 1.0) / n_mem
+                    )
+                    model_stats["prob_rain_5mm_pct"] = round(
+                        100 * sum(1 for x in member_totals if x >= 5.0) / n_mem
+                    )
+
+            day_entry[model_label] = model_stats
+        summary_by_day[day] = day_entry
+
+    return summary_by_day
+
+
+def fetch_chart_images(run_hour: int, run_iso: str) -> list[tuple[str, bytes]]:
+    """Scarica in best-effort i grafici PNG del run corrente per l'analisi visiva."""
+    urls = [
+        (
+            "Wetterzentrale GFS",
+            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=gfs&member=ENS",
+        ),
+        (
+            "Wetterzentrale ECMWF",
+            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=ecm&member=ENS",
+        ),
+        (
+            "Wetterzentrale AIFS",
+            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=aifs&member=ENS",
+        ),
+        (
+            "Meteociel GFS",
+            f"https://modeles16.meteociel.fr/modeles/gensp/graphe_ens3.php?x=&ext=1&y=&run={run_hour}&lat={LAT}&lon={LON}&runpara=0",
+        ),
+        (
+            "Meteociel ECMWF",
+            f"https://modeles3.meteociel.fr/modeles/gens/ecmwf/graphe_ens3_04.php?mode=0&x=0&y=0&run={run_hour}&lat={LAT}&lon={LON}&runpara=0&ext=1",
+        ),
+        (
+            "Meteociel AIFS",
+            f"https://modeles3.meteociel.fr/modeles/gens/ecmwf/graphe_ens3_04.php?mode=0&x=0&y=0&run={run_hour}&lat={LAT}&lon={LON}&runpara=0&ext=1&aifs=1",
+        ),
+    ]
+
+    attached = []
+    for name, url in urls:
+        try:
+            raw = fetch_bytes(url, timeout=20)
+            if raw.startswith(b"\x89PNG"):
+                attached.append((name, raw))
+        except Exception as exc:
+            print(f"[AVVISO] Immagine {name} non scaricata: {exc}")
+    return attached
+
+
+def call_gemini(api_key: str, run_ref: str, numeric_summary: dict, images: list[tuple[str, bytes]]) -> dict:
+    prompt_text = f"""Sei un meteorologo esperto e divulgatore per un sito meteo locale di San Casciano in Val di Pesa (Toscana, colline del Chianti fiorentino, ~310 m s.l.m.).
+Analizza i dati numerici Ensemble a 15 giorni (GFS, ECMWF IFS, ECMWF AIFS) e le immagini degli spaghetti allegate ({run_ref}).
+
+Istruzioni rigorose:
+- Scrivi in italiano chiaro, scorrevole, sobrio e prudente (niente allarmismi).
+- Usa i dati numerici come riferimento preciso per temperature (850 hPa, 500 hPa, suolo 2m) e precipitazioni/probabilità.
+- Integra riferimenti visivi concreti a ciò che l'utente può osservare nei grafici della pagina (es. apertura o chiusura della forbice a 850 hPa, curva delle precipitazioni, linea della media rispetto alla climatologia 1991-2020 su Wetterzentrale, o isoterme a 500 hPa su Meteociel).
+- Evidenzia eventuali differenze significative tra GFS, ECMWF e AIFS.
+- Restituisci ESCLUSIVAMENTE un oggetto JSON valido con queste chiavi:
+  - "summary": sintesi generale in massimo 2-3 frasi.
+  - "short_term": previsione per i giorni 1-3 (temperature, tempo atteso, eventuali piogge).
+  - "medium_term": evoluzione per i giorni 4-7.
+  - "long_term": tendenza probabilistica per i giorni 8-15.
+  - "reliability_level": esattamente uno tra "Alta", "Media", "Bassa".
+  - "reliability_text": spiegazione sintetica sull'apertura della forbice tra gli scenari e accordo tra i 3 modelli.
+  - "chart_notes": 2-3 riferimenti pratici su cosa guardare nei grafici sopra per verificare visivamente questa tendenza.
+
+Dati numerici giornalieri (Open-Meteo Ensemble):
+{json.dumps(numeric_summary, ensure_ascii=False)}
+"""
+
+    parts = [{"text": prompt_text}]
+    for img_name, img_bytes in images:
+        parts.append({"text": f"Grafico allegato: {img_name}"})
+        parts.append(
+            {
+                "inline_data": {
+                    "mime_type": "image/png",
+                    "data": base64.b64encode(img_bytes).decode("ascii"),
+                }
+            }
+        )
+
+    payload = {
+        "contents": [{"parts": parts}],
+        "generationConfig": {
+            "temperature": 0.3,
+            "responseMimeType": "application/json",
+        },
+    }
+
+    req = urllib.request.Request(
+        f"{GEMINI_ENDPOINT}?key={api_key}",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as err:
+        detail = err.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Errore Gemini HTTP {err.code}: {detail}") from err
+
+    text = body["candidates"][0]["content"]["parts"][0]["text"]
+    return json.loads(text)
+
+
+def main() -> None:
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("Variabile d'ambiente GEMINI_API_KEY mancante.")
+
+    run_hour, run_iso, run_it = get_target_run()
+    run_ref = f"Run {run_hour:02d}Z del {run_it}"
+
+    print(f"Scaricamento dati Open-Meteo Ensemble per {run_ref}...")
+    om_raw = json.loads(fetch_bytes(OPEN_METEO_URL, timeout=30).decode("utf-8"))
+    numeric_summary = summarize_open_meteo(om_raw)
+
+    print("Scaricamento immagini grafici (Wetterzentrale + Meteociel)...")
+    images = fetch_chart_images(run_hour, run_iso)
+    print(f"Immagini allegate: {len(images)} -> {[n for n, _ in images]}")
+
+    print("Generazione analisi con Gemini...")
+    ai_result = call_gemini(api_key, run_ref, numeric_summary, images)
+
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    rome_tz = dt.timezone(dt.timedelta(hours=1))
+    now_rome = now_utc.astimezone(rome_tz)
+
+    output_data = {
+        "location": "San Casciano in Val di Pesa",
+        "run_ref": run_ref,
+        "updated_at_utc": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+        "updated_at_display": now_rome.strftime("%d/%m/%Y %H:%M"),
+        "images_analyzed": [name for name, _ in images],
+        "forecast": ai_result,
+    }
+
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(output_data, f, ensure_ascii=False, indent=2)
+
+    print(f"File salvato correttamente in {OUTPUT_PATH}")
+
+
+if __name__ == "__main__":
+    main()
