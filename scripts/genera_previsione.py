@@ -153,31 +153,19 @@ def summarize_open_meteo(data: dict) -> dict:
 
 
 def fetch_chart_images(run_hour: int, run_iso: str) -> list[tuple[str, bytes]]:
-    """Scarica in best-effort i grafici PNG del run corrente per l'analisi visiva."""
+    """Scarica in best-effort 3 grafici PNG rappresentativi (Wetterzentrale + Meteociel) per contenere tempi e payload."""
     urls = [
         (
-            "Wetterzentrale GFS",
-            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=gfs&member=ENS",
-        ),
-        (
-            "Wetterzentrale ECMWF",
+            "Wetterzentrale ECMWF (con climatologia 1991-2020)",
             f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=ecm&member=ENS",
         ),
         (
-            "Wetterzentrale AIFS",
-            f"https://www.wetterzentrale.de/en/ens_image.php?geoid={WZ_GEOID}&var=201&run={run_hour}&date={run_iso}&model=aifs&member=ENS",
-        ),
-        (
-            "Meteociel GFS",
+            "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)",
             f"https://modeles16.meteociel.fr/modeles/gensp/graphe_ens3.php?x=&ext=1&y=&run={run_hour}&lat={LAT}&lon={LON}&runpara=0",
         ),
         (
-            "Meteociel ECMWF",
+            "Meteociel ECMWF (850 hPa, 500 hPa, precipitazioni)",
             f"https://modeles3.meteociel.fr/modeles/gens/ecmwf/graphe_ens3_04.php?mode=0&x=0&y=0&run={run_hour}&lat={LAT}&lon={LON}&runpara=0&ext=1",
-        ),
-        (
-            "Meteociel AIFS",
-            f"https://modeles3.meteociel.fr/modeles/gens/ecmwf/graphe_ens3_04.php?mode=0&x=0&y=0&run={run_hour}&lat={LAT}&lon={LON}&runpara=0&ext=1&aifs=1",
         ),
     ]
 
@@ -190,6 +178,56 @@ def fetch_chart_images(run_hour: int, run_iso: str) -> list[tuple[str, bytes]]:
         except Exception as exc:
             print(f"[AVVISO] Immagine {name} non scaricata: {exc}")
     return attached
+
+
+def _send_gemini_request(api_key: str, parts: list[dict]) -> dict:
+    payload = {
+        "contents": [{"parts": parts}],
+        "generationConfig": {
+            "temperature": 0.3,
+            "responseMimeType": "application/json",
+        },
+    }
+    payload_bytes = json.dumps(payload).encode("utf-8")
+    last_error = None
+
+    for model_name in GEMINI_MODELS:
+        endpoint = f"{GEMINI_BASE_URL}/{model_name}:generateContent?key={api_key}"
+        for attempt in range(1, 4):
+            req = urllib.request.Request(
+                endpoint,
+                data=payload_bytes,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=150) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                text = body["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text)
+            except urllib.error.HTTPError as err:
+                detail = err.read().decode("utf-8", errors="replace")
+                last_error = f"Errore Gemini ({model_name}) HTTP {err.code}: {detail}"
+                if err.code in (429, 500, 503) and attempt < 3:
+                    wait_s = 10 * attempt
+                    print(f"[AVVISO] {model_name} occupato (HTTP {err.code}), nuovo tentativo tra {wait_s}s...")
+                    time.sleep(wait_s)
+                    continue
+                if err.code in (404, 429, 500, 503):
+                    print(f"[AVVISO] Passo al modello successivo dopo errore su {model_name} (HTTP {err.code}).")
+                    break
+                raise RuntimeError(last_error) from err
+            except (TimeoutError, urllib.error.URLError, OSError) as err:
+                last_error = f"Errore rete/timeout ({model_name}): {err}"
+                if attempt < 3:
+                    wait_s = 10 * attempt
+                    print(f"[AVVISO] {model_name} timeout/rete ({err}), nuovo tentativo tra {wait_s}s...")
+                    time.sleep(wait_s)
+                    continue
+                print(f"[AVVISO] Passo al modello successivo dopo timeout su {model_name}.")
+                break
+
+    raise RuntimeError(last_error or "Nessun modello Gemini disponibile.")
 
 
 def call_gemini(api_key: str, run_ref: str, numeric_summary: dict, images: list[tuple[str, bytes]]) -> dict:
@@ -214,10 +252,10 @@ Dati numerici giornalieri (Open-Meteo Ensemble):
 {json.dumps(numeric_summary, ensure_ascii=False)}
 """
 
-    parts = [{"text": prompt_text}]
+    parts_with_images = [{"text": prompt_text}]
     for img_name, img_bytes in images:
-        parts.append({"text": f"Grafico allegato: {img_name}"})
-        parts.append(
+        parts_with_images.append({"text": f"Grafico allegato: {img_name}"})
+        parts_with_images.append(
             {
                 "inline_data": {
                     "mime_type": "image/png",
@@ -226,45 +264,13 @@ Dati numerici giornalieri (Open-Meteo Ensemble):
             }
         )
 
-    payload = {
-        "contents": [{"parts": parts}],
-        "generationConfig": {
-            "temperature": 0.3,
-            "responseMimeType": "application/json",
-        },
-    }
-
-    payload_bytes = json.dumps(payload).encode("utf-8")
-    last_error = None
-
-    for model_name in GEMINI_MODELS:
-        endpoint = f"{GEMINI_BASE_URL}/{model_name}:generateContent?key={api_key}"
-        for attempt in range(1, 4):
-            req = urllib.request.Request(
-                endpoint,
-                data=payload_bytes,
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=90) as resp:
-                    body = json.loads(resp.read().decode("utf-8"))
-                text = body["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(text)
-            except urllib.error.HTTPError as err:
-                detail = err.read().decode("utf-8", errors="replace")
-                last_error = f"Errore Gemini ({model_name}) HTTP {err.code}: {detail}"
-                if err.code in (429, 500, 503) and attempt < 3:
-                    wait_s = 12 * attempt
-                    print(f"[AVVISO] {model_name} occupato (HTTP {err.code}), nuovo tentativo tra {wait_s}s...")
-                    time.sleep(wait_s)
-                    continue
-                if err.code in (404, 429, 500, 503):
-                    print(f"[AVVISO] Passo al modello successivo dopo errore su {model_name} (HTTP {err.code}).")
-                    break
-                raise RuntimeError(last_error) from err
-
-    raise RuntimeError(last_error or "Nessun modello Gemini disponibile.")
+    try:
+        return _send_gemini_request(api_key, parts_with_images)
+    except RuntimeError as exc:
+        if images:
+            print(f"[AVVISO] Chiamata con immagini fallita ({exc}); riprovo in modalità solo dati numerici...")
+            return _send_gemini_request(api_key, [{"text": prompt_text}])
+        raise
 
 
 def main() -> None:
