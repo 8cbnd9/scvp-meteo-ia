@@ -1,16 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "In attesa della prima esecuzione",
-  "updated_at_utc": "",
-  "updated_at_display": "Non ancora generata",
-  "images_analyzed": [],
+  "run_ref": "Run 00Z del 05/12/2026",
+  "updated_at_utc": "2026-12-05 18:40 UTC",
+  "updated_at_display": "05/12/2026 19:40",
+  "images_analyzed": [
+    "Wetterzentrale ECMWF (con climatologia 1991-2020)",
+    "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)",
+    "Meteociel ECMWF (850 hPa, 500 hPa, precipitazioni)"
+  ],
   "forecast": {
-    "summary": "La sintesi automatica sarà disponibile subito dopo la prima esecuzione del workflow su GitHub Actions.",
-    "short_term": "In attesa del primo aggiornamento.",
-    "medium_term": "In attesa del primo aggiornamento.",
-    "long_term": "In attesa del primo aggiornamento.",
-    "reliability_level": "Media",
-    "reliability_text": "Dati in attesa di elaborazione.",
-    "chart_notes": "Avvia il workflow 'Aggiorna Previsioni Meteo IA' dalla scheda Actions di GitHub per generare subito la prima previsione."
+    "summary": "Le previsioni per San Casciano in Val di Pesa mostrano una prima fase stabile e via via più fredda, seguita da un aumento dell'instabilità e delle precipitazioni a partire da metà settimana, sebbene con un'alta dispersione modellistica nel lungo termine.",
+    "short_term": "Nei primi tre giorni (5-7 dicembre) il tempo si manterrà asciutto con cieli sereni o poco nuvolosi. Le temperature subiranno una graduale flessione: le minime a 2 metri scenderanno verso lo zero o leggermente al di sotto (-0.1°C il 7 dicembre secondo ECMWF), mentre le massime si attesteranno intorno ai 9-10°C, con valori a 850 hPa in calo fino a circa +3.5°C.",
+    "medium_term": "Tra l'8 e l'11 dicembre assisteremo a un progressivo aumento della nuvolosità. Dal 9 dicembre iniziano a intravedersi deboli piogge sparse, in intensificazione tra il 10 e l'11 dicembre (probabilità di pioggia oltre 1 mm che sale al 42% l'11 dicembre su ECMWF), con temperature a 850 hPa oscillanti attorno a +2/+3°C e minime al suolo comprese tra 3°C e 5°C.",
+    "long_term": "Dal 12 al 19 dicembre la situazione si fa molto incerta: i modelli mostrano un potenziale peggioramento più marcato con precipitazioni più consistenti (picchi medi giornalieri fino a quasi 6 mm il 19 dicembre) e temperature a 850 hPa che oscillano attorno a 0/+2°C, con scenari freddi isolati ma una forte dispersione.",
+    "reliability_level": "Bassa",
+    "reliability_text": "L'affidabilità è buona per i primi 4-5 giorni, ma cala drasticamente da metà periodo in poi. Nel grafico degli spaghetti di Wetterzentrale si osserva una netta apertura della forbice termica a 850 hPa già a partire dal 10-12 dicembre, con la dispersione (spread) che supera i 10-15°C, evidenziando una divergenza marcata tra i diversi scenari dei modelli ECMWF, AIFS e GFS.",
+    "chart_notes": [
+      "Osserva la linea nera continua (media degli ensemble) e la linea rossa della climatologia 1991-2020 nel grafico Wetterzentrale: l'andamento termico si mantiene inizialmente vicino alle medie per poi divergere marcatamente.",
+      "Guarda il pannello inferiore delle precipitazioni nei diagrammi Meteociel (sia GFS che ECMWF): i picchi isolati di colore scuro mostrano l'intermittenza e l'incertezza dei volumi di pioggia attesi dal 10 dicembre in poi.",
+      "Controlla le isoterme a 850 hPa e 500 hPa nel pannello centrale di Meteociel: la forte sbandata delle linee colorate dal 12 dicembre testimonia l'alta variabilità delle correnti in quota."
+    ]
   }
 }
