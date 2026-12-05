@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 05/12/2026",
-  "updated_at_utc": "2026-12-05 18:49 UTC",
-  "updated_at_display": "05/12/2026 19:49",
+  "run_ref": "Run 12Z del 05/12/2026",
+  "updated_at_utc": "2026-12-05 20:59 UTC",
+  "updated_at_display": "05/12/2026 21:59",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Nei prossimi giorni San Casciano in Val di Pesa vedrà un progressivo calo termico con l'arrivo di temperature più invernali e prime piogge a metà settimana. Nel lungo termine l'incertezza aumenta notevolmente con un'ampia dispersione degli scenari.",
-    "short_term": "Tra il 5 e l'8 dicembre il tempo sarà stabile e asciutto, con cielo in prevalenza sereno o poco nuvoloso. Le temperature subiranno una graduale diminuzione: le massime scenderanno da circa 10-11°C fino a 8°C, mentre le minime notturne si avvicineranno allo zero (intorno a -1/-2°C l'8 dicembre). Le isoterme a 850 hPa passeranno dai +6.6°C iniziali a circa +3.5°C.",
-    "medium_term": "Tra il 9 e il 12 dicembre si prospetta un cambiamento del tempo con l'arrivo di precipitazioni sparse. La probabilità di pioggia cresce progressivamente, specie l'11 e il 12 dicembre (probabilità di pioggia oltre 1 mm fino al 30-42% secondo ECMWF), con accumuli medi giornalieri compresi tra 2 e 3 mm e punte massime locali più elevate. Le temperature massime si manterranno attorno ai 9-10°C, con minime positive tra 3°C e 5°C e valori a 850 hPa attorno a +1.3/+3.0°C.",
-    "long_term": "Dal 13 al 19 dicembre la previsione mostra una marcata incertezza modellistica. La media delle temperature a 850 hPa si manterrà bassa (attorno a +1/+2°C), ma la forbice degli spaghetti si apre enormemente, indicando scenari divergenti che spaziano da irruzioni fredde con isoterme fino a -11°C a richiami miti meridionali. Le precipitazioni potrebbero risultare frequenti ma con attendibilità ridotta.",
+    "summary": "Nei prossimi giorni San Casciano in Val di Pesa vivrà un graduale calo termico con prime piogge attorno al 9-10 dicembre, seguito da un aumento dell'incertezza e scenari potenzialmente più freddi ma molto dispersivi verso metà mese.",
+    "short_term": "Nei giorni 1-3 (5-7 dicembre), il tempo sulle nostre colline sarà stabile e asciutto, con temperature in progressiva diminuzione: le minime al suolo oscilleranno tra -0.5 °C e 2.3 °C, mentre le massime si attesteranno tra 9.3 °C e 12.1 °C. Le isoterme a 850 hPa scenderanno dai circa 6.6 °C iniziali fino a valori prossimi a 3.5-4.0 °C. Precipitazioni assenti.",
+    "medium_term": "Tra i giorni 4 e 7 (8-11 dicembre) assisteremo a un aumento della nuvolosità e a un peggioramento del tempo. L'8 dicembre vedrà minime fino a -2.3 °C (ECMWF) e massime sui 7.6-8.8 °C. Dal 9 al 11 dicembre arriveranno le prime precipitazioni significative (probabilità di pioggia >1 mm in aumento fino al 41-50% l'11 dicembre), con temperature al suolo comprese tra 3.7 °C e 10.6 °C e uno zero termico a 850 hPa che oscillerà tra 1.6 °C e 3.7 °C.",
+    "long_term": "Nel lungo termine (giorni 8-15, dal 12 al 19 dicembre), i modelli mostrano una forte divergenza degli scenari. Si nota una tendenza a un ulteriore calo termico in quota (con ECMWF e AIFS che vedono medie a 850 hPa attorno a -0.3/-0.7 °C il 13-14 dicembre e punte negative marcate nei cluster più freddi), associato a precipitazioni via via più probabili (fino al 55-64% di probabilità di pioggia >1 mm tra il 18 e il 19 dicembre) e potenziali accumuli localmente rilevanti.",
     "reliability_level": "Bassa",
-    "reliability_text": "La forbice degli spaghetti nei grafici di ECMWF e AIFS si apre drasticamente a partire dal 12-13 dicembre, con uno spread termico a 850 hPa che supera i 17-20°C nel lungo termine. Ciò evidenzia una bassa predicibilità e un disaccordo di fondo tra i diversi cluster modellistici.",
+    "reliability_text": "L'affidabilità è bassa a causa di una marcata apertura della 'forbice' negli spaghetti a partire dal 12-13 dicembre. Lo spread termico a 850 hPa esplode superando i 16-21 °C di differenza tra gli scenari più caldi e quelli più freddi, evidenziando una notevole incertezza modellistica tra ECMWF, AIFS e GFS sulla durata e sull'intensità dell'eventuale irruzione fredda.",
     "chart_notes": [
-      "Osserva la linea nera continua (media degli ensemble) e la linea rossa della climatologia 1991-2000 nei grafici di Wetterzentrale per cogliere il trend termico generale a 850 hPa.",
-      "Controlla l'estrema divergenza e l'apertura a 'ventaglio' delle linee colorate degli spaghetti a 850 hPa a partire dal 12 dicembre, indice di alta incertezza.",
-      "Verifica la curva delle precipitazioni nella parte inferiore dei diagrammi Meteociel e Wetterzentrale per individuare i picchi di pioggia attesi attorno all'11-12 dicembre e nei giorni successivi."
+      "Osserva la 'forbice' degli spaghetti a 850 hPa nei grafici Wetterzentrale ed ECMWF: nota come le linee si allarghino drasticamente a partire dal 12 dicembre, separando gli scenari gelidi (fino a -10 °C) da quelli miti.",
+      "Controlla la linea nera continua (media degli ensemble) rispetto alla linea rossa della climatologia 1991-2000: nel medio termine scende temporaneamente al di sotto della media climatica.",
+      "Verifica nei pannelli inferiori dei diagrammi la curva delle precipitazioni e gli istogrammi per individuare i picchi di accumulo attesi attorno al 18-19 dicembre."
     ]
   }
 }
