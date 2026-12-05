@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import os
 import statistics
+import time
 import urllib.error
 import urllib.request
 
@@ -26,10 +27,11 @@ OPEN_METEO_URL = (
     "&forecast_days=15"
 )
 
-GEMINI_ENDPOINT = (
-    "https://generativelanguage.googleapis.com/v1beta/models/"
-    "gemini-3.5-flash-lite:generateContent"
-)
+GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+]
+GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
 MODEL_SUFFIXES = {
     "ECMWF": "ifs025_ensemble",
@@ -232,22 +234,37 @@ Dati numerici giornalieri (Open-Meteo Ensemble):
         },
     }
 
-    req = urllib.request.Request(
-        f"{GEMINI_ENDPOINT}?key={api_key}",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
+    payload_bytes = json.dumps(payload).encode("utf-8")
+    last_error = None
 
-    try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as err:
-        detail = err.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Errore Gemini HTTP {err.code}: {detail}") from err
+    for model_name in GEMINI_MODELS:
+        endpoint = f"{GEMINI_BASE_URL}/{model_name}:generateContent?key={api_key}"
+        for attempt in range(1, 4):
+            req = urllib.request.Request(
+                endpoint,
+                data=payload_bytes,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                text = body["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text)
+            except urllib.error.HTTPError as err:
+                detail = err.read().decode("utf-8", errors="replace")
+                last_error = f"Errore Gemini ({model_name}) HTTP {err.code}: {detail}"
+                if err.code in (429, 500, 503) and attempt < 3:
+                    wait_s = 12 * attempt
+                    print(f"[AVVISO] {model_name} occupato (HTTP {err.code}), nuovo tentativo tra {wait_s}s...")
+                    time.sleep(wait_s)
+                    continue
+                if err.code in (404, 429, 500, 503):
+                    print(f"[AVVISO] Passo al modello successivo dopo errore su {model_name} (HTTP {err.code}).")
+                    break
+                raise RuntimeError(last_error) from err
 
-    text = body["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(text)
+    raise RuntimeError(last_error or "Nessun modello Gemini disponibile.")
 
 
 def main() -> None:
