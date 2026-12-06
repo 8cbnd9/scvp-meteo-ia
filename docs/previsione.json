@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 06/12/2026",
-  "updated_at_utc": "2026-12-06 09:03 UTC",
-  "updated_at_display": "06/12/2026 10:03",
+  "run_ref": "Run 12Z del 06/12/2026",
+  "updated_at_utc": "2026-12-06 20:59 UTC",
+  "updated_at_display": "06/12/2026 21:59",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si manterrà inizialmente stabile e fresco, con cielo in prevalenza sereno o poco nuvoloso. A partire da metà settimana si profila un cambiamento con un calo termico più deciso e un aumento della probabilità di precipitazioni, seguito da una marcata incertezza nel lungo termine.",
-    "short_term": "Nei giorni 1-3 (6-8 dicembre) il tempo sarà stabile e asciutto, con temperature minime al suolo comprese tra -1.9 °C e 2.2 °C e massime fino a circa 9-10 °C. I venti soffieranno deboli, prevalentemente da direzioni settentrionali o orientali, con raffiche massime che non supereranno i 23-37 km/h nella giornata iniziale.",
-    "medium_term": "Tra i giorni 4 e 7 (9-12 dicembre) assisteremo a un progressivo peggioramento delle condizioni meteorologiche. Le temperature a 850 hPa scenderanno fino a valori prossimi o inferiori allo zero (media di circa 0.2 °C - 2.3 °C), portando le massime al suolo intorno a 8-10 °C e le minime tra 2 °C e 5 °C. Aumenterà la probabilità di precipitazioni, in particolare l'11 e il 12 dicembre, con accumuli medi intorno a 1.7-3.5 mm e punte massime locali più elevate nei modelli ECMWF e GFS (fino a 18-44 mm nelle code modellistiche più estreme). I venti rimarranno deboli o moderati dai quadranti orientali e nord-orientali.",
-    "long_term": "Nel lungo termine (giorni 8-15, dal 13 dicembre in poi) la tendenza mostra un'elevata variabilità e un'estesa dispersione degli scenari. Le temperature a 850 hPa oscilleranno attorno a valori invernali miti o freddi, con una probabilità di piogge sparse che si manterrà intermittente e legata al passaggio di impulsi instabili atlantici o mediterranei.",
+    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino vedranno una fase iniziale stabile ma via via più fredda, seguita da un peggioramento perturbato a metà settimana e da una successiva marcata incertezza a lungo termine.",
+    "short_term": "Nei giorni 1-3 (dal 6 all'8 dicembre) il tempo si manterrà asciutto e stabile, con cielo prevalentemente sereno o poco nuvoloso. Le temperature al suolo subiranno una graduale diminuzione, con minime che si porteranno appena sottozero (attorno a -0.2°C / -2.0°C tra lunedì e martedì) e massime comprese tra 8°C e 10°C. In quota a 850 hPa i valori scenderanno verso i 3.6°C. I venti soffieranno deboli dai quadranti orientali o nord-orientali, con velocità massime di 10-17 km/h e raffiche locali fino a 38 km/h nella giornata di domenica.",
+    "medium_term": "Tra il 9 e l'11 dicembre si profila un cambiamento di circolazione con un aumento della nuvolosità e l'arrivo delle prime precipitazioni, più probabili e consistenti nella giornata di giovedì 11 (probabilità di pioggia al 49% per accumuli oltre 1 mm e accumuli medi attorno a 2.6 mm). Le temperature minime tenderanno ad aumentare temporaneamente portandosi tra 3°C e 7°C, mentre le massime oscilleranno intorno a 10-11°C. I venti al suolo rimarranno deboli da est, con raffiche occasionali fino a 33 km/h l'11 dicembre.",
+    "long_term": "Dal 12 al 20 dicembre la tendenza modellistica mostra scenari molto divergenti. Si prevede un generale calo termico in quota (con medie a 850 hPa che scendono sotto lo zero tra il 13 e il 15 dicembre, toccando punte di -2.0°C), ma con una dispersione elevatissima tra i vari membri dell'ensemble. A partire dal 17-18 dicembre cresce la probabilità di nuove fasi perturbate più intense, con accumuli medi giornalieri in aumento fino a 7-9 mm e probabilità di pioggia superiore al 60% attorno al 19-20 dicembre.",
     "reliability_level": "Bassa",
-    "reliability_text": "L'affidabilità diminuisce drasticamente a partire dal medio-lungo termine a causa di una fortissima apertura della forbice nei grafici degli spaghetti (lo spread a 850 hPa supera i 15-19 °C dopo il 12-13 dicembre). Si registrano inoltre divergenze significative tra ECMWF, AIFS e GFS sulla tempistica e sull'intensità delle precipitazioni e del freddo in quota.",
+    "reliability_text": "La forbice degli spaghetti termici a 850 hPa si apre in modo drastico a partire da giovedì 11 dicembre e si estende per tutto il lungo termine, superando i 15-20°C di spread tra i cluster più freddi e quelli più miti. Anche l'accordo tra i modelli (GFS, ECMWF e la sua versione di intelligenza artificiale AIFS) mostra divergenze significative sulla durata e sull'intensità delle fasi fredde e perturbate.",
     "chart_notes": [
-      "Osserva la linea nera della media degli ensemble e la dispersione delle linee colorate (spaghetti) nel grafico di Wetterzentrale per ECMWF: nota come la forbice si apra vistosamente a partire dal 11-12 dicembre, indicando un'alta incertezza.",
-      "Controlla il pannello centrale delle temperature a 500 hPa nel diagramma Meteociel di GFS per individuare l'ingresso di eventuali saccature fredde in quota.",
-      "Verifica la curva delle precipitazioni in basso nei grafici per stimare i picchi pluviometrici associati ai giorni di maggiore instabilità (11-12 dicembre)."
+      "Osserva la linea nera continua (media degli ensemble) nei grafici di Wetterzentrale per ECMWF e AIFS: nota come le curve delle isoterme a 850 hPa divergano nettamente dopo l'11 dicembre, creando una 'forbice' molto ampia.",
+      "Controlla il pannello inferiore delle precipitazioni nei diagrammi Meteociel di GFS e Wetterzentrale: i picchi isolati verticali indicano l'incertezza temporale dei rovesci nel medio-lungo termine.",
+      "Confronta la linea rossa della climatologia 1991-2020 con le singole linee colorate degli spaghetti: evidenzia chiaramente quando le proiezioni si discostano dai valori medi stagionali del Chianti."
     ]
   }
 }
