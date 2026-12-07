@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 06/12/2026",
-  "updated_at_utc": "2026-12-06 20:59 UTC",
-  "updated_at_display": "06/12/2026 21:59",
+  "run_ref": "Run 00Z del 07/12/2026",
+  "updated_at_utc": "2026-12-07 09:40 UTC",
+  "updated_at_display": "07/12/2026 10:40",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino vedranno una fase iniziale stabile ma via via più fredda, seguita da un peggioramento perturbato a metà settimana e da una successiva marcata incertezza a lungo termine.",
-    "short_term": "Nei giorni 1-3 (dal 6 all'8 dicembre) il tempo si manterrà asciutto e stabile, con cielo prevalentemente sereno o poco nuvoloso. Le temperature al suolo subiranno una graduale diminuzione, con minime che si porteranno appena sottozero (attorno a -0.2°C / -2.0°C tra lunedì e martedì) e massime comprese tra 8°C e 10°C. In quota a 850 hPa i valori scenderanno verso i 3.6°C. I venti soffieranno deboli dai quadranti orientali o nord-orientali, con velocità massime di 10-17 km/h e raffiche locali fino a 38 km/h nella giornata di domenica.",
-    "medium_term": "Tra il 9 e l'11 dicembre si profila un cambiamento di circolazione con un aumento della nuvolosità e l'arrivo delle prime precipitazioni, più probabili e consistenti nella giornata di giovedì 11 (probabilità di pioggia al 49% per accumuli oltre 1 mm e accumuli medi attorno a 2.6 mm). Le temperature minime tenderanno ad aumentare temporaneamente portandosi tra 3°C e 7°C, mentre le massime oscilleranno intorno a 10-11°C. I venti al suolo rimarranno deboli da est, con raffiche occasionali fino a 33 km/h l'11 dicembre.",
-    "long_term": "Dal 12 al 20 dicembre la tendenza modellistica mostra scenari molto divergenti. Si prevede un generale calo termico in quota (con medie a 850 hPa che scendono sotto lo zero tra il 13 e il 15 dicembre, toccando punte di -2.0°C), ma con una dispersione elevatissima tra i vari membri dell'ensemble. A partire dal 17-18 dicembre cresce la probabilità di nuove fasi perturbate più intense, con accumuli medi giornalieri in aumento fino a 7-9 mm e probabilità di pioggia superiore al 60% attorno al 19-20 dicembre.",
-    "reliability_level": "Bassa",
-    "reliability_text": "La forbice degli spaghetti termici a 850 hPa si apre in modo drastico a partire da giovedì 11 dicembre e si estende per tutto il lungo termine, superando i 15-20°C di spread tra i cluster più freddi e quelli più miti. Anche l'accordo tra i modelli (GFS, ECMWF e la sua versione di intelligenza artificiale AIFS) mostra divergenze significative sulla durata e sull'intensità delle fasi fredde e perturbate.",
+    "summary": "Nei prossimi giorni San Casciano in Val di Pesa assisterà a condizioni stabili e fredde in avvio, seguite da un graduale aumento della nuvolosità e da precipitazioni crescenti verso il fine settimana e la metà del mese. I modelli mostrano una marcata incertezza termica nel lungo termine, con un'ampia dispersione degli scenari a 850 hPa.",
+    "short_term": "Tra il 7 e il 9 dicembre il tempo sulle colline del Chianti si manterrà asciutto e prevalentemente stabile. Le temperature al suolo oscilleranno tra minime vicine o leggermente sotto lo zero (-0.1 °C / 1.7 °C) e massime intorno a 8-9 °C, con isoterme a 850 hPa in calo fino a circa +1.5 °C / +1.9 °C il 9 dicembre. I venti soffieranno deboli, prevalentemente da direzione nord-orientale o orientale, con raffiche massime comprese tra gli 8 e i 29 km/h nella giornata iniziale del 7 dicembre.",
+    "medium_term": "Tra il 10 e il 13 dicembre si profila un aumento della nuvolosità e delle probabilità di precipitazioni, in particolare l'11 dicembre con quantitativi medi attorno a 1-1.5 mm e punte massime modellate fino a 16-16.7 mm ed ECMWF che segnala una probabilità di pioggia superiore a 1 mm del 37%. Le temperature massime al suolo toccheranno gli 11-11.5 °C, mentre i venti rimarranno generalmente deboli da est/nord-est con raffiche locali fino a 33 km/h l'11 dicembre.",
+    "long_term": "A partire dal 14-15 dicembre e fino al 21 dicembre la tendenza modellistica evidenzia un quadro marcatamente incerto, con precipitazioni via via più probabili (fino al 68-75% di probabilità di pioggia >1mm attorno al 20 dicembre) e temperature a 850 hPa che oscilleranno in un range molto ampio, alternando fasi miti a possibili incursioni fredde più marcate.",
+    "reliability_level": "Media",
+    "reliability_text": "L'affidabilità è buona per i primi 4-5 giorni grazie a un discreto accordo tra GFS, ECMWF e il modello di intelligenza artificiale AIFS. Tuttavia, dal 12-13 dicembre in poi la forbice degli spaghetti a 850 hPa si apre drasticamente (con uno spread che supera i 10-17 °C), evidenziando scenari divergenti tra chi propone un contesto più mite e chi insiste per flussi freddi.",
     "chart_notes": [
-      "Osserva la linea nera continua (media degli ensemble) nei grafici di Wetterzentrale per ECMWF e AIFS: nota come le curve delle isoterme a 850 hPa divergano nettamente dopo l'11 dicembre, creando una 'forbice' molto ampia.",
-      "Controlla il pannello inferiore delle precipitazioni nei diagrammi Meteociel di GFS e Wetterzentrale: i picchi isolati verticali indicano l'incertezza temporale dei rovesci nel medio-lungo termine.",
-      "Confronta la linea rossa della climatologia 1991-2020 con le singole linee colorate degli spaghetti: evidenzia chiaramente quando le proiezioni si discostano dai valori medi stagionali del Chianti."
+      "Osserva la curva nera della media degli ensemble e la linea rossa della climatologia 1991-2020 nei grafici Wetterzentrale per notare come le temperature a 850 hPa si mantengano vicine alle medie climatiche in avvio per poi divergere nettamente.",
+      "Controlla l'ampiezza della 'forbice' formata dalle linee colorate degli spaghetti a 850 hPa e 500 hPa a partire dal 12-13 dicembre per valutare visivamente l'aumento dell'incertezza.",
+      "Monitora i picchi verticali nella sezione inferiore dei grafici per verificare la distribuzione temporale e l'intensità dei picchi di precipitazione stimati dai modelli."
     ]
   }
 }
