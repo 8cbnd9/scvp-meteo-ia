@@ -1,24 +1,20 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 08/12/2026",
-  "updated_at_utc": "2026-12-08 09:23 UTC",
-  "updated_at_display": "08/12/2026 10:23",
+  "run_ref": "Run 12Z del 08/12/2026",
+  "updated_at_utc": "2026-12-08 21:03 UTC",
+  "updated_at_display": "08/12/2026 22:03",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Nei prossimi giorni San Casciano in Val di Pesa sperimenterà condizioni meteorologiche inizialmente stabili e via via più miti, seguite da un aumento della probabilità di piogge verso la metà e la seconda metà del mese. L'affidabilità si mantiene buona nel breve termine ma cala drasticamente sul lungo periodo a causa dell'alta dispersione degli scenari.",
-    "short_term": "Tra l'8 e il 10 dicembre il tempo rimarrà prevalentemente stabile e asciutto sulle nostre colline, con temperature minime al suolo comprese tra -2.5°C e 4.3°C e massime fino a 10.3°C. I venti soffieranno deboli, prevalentemente da Est o Sud-Est, con raffiche massime che non supereranno i 15 km/h.",
-    "medium_term": "L'11 dicembre si profila un primo incremento dell'instabilità, con una probabilità di pioggia oltre 1 mm che sale al 47-52% (temperature a 850 hPa attorno a +3.4°C / +3.5°C e massime al suolo fino a 12°C). Tra il 12 e il 14 dicembre assisteremo a un temporaneo calo termico con minime a 850 hPa in discesa fino a -5.7°C (ECMWF), seguito da nuove precipitazioni il 14 dicembre (fino a 2.2 mm medi e picchi oltre i 26 mm). I venti rimarranno deboli o moderati dai quadranti orientali o nord-orientali, con raffiche massime fino a 34 km/h il 12 dicembre.",
-    "long_term": "A partire dal 15-16 dicembre e fino al 22 dicembre, la tendenza mostra un aumento graduale delle temperature e un rialzo marcato della probabilità di precipitazioni persistenti, che superano il 60-70% tra il 19 e il 21 dicembre. Tuttavia, la divergenza modellistica rende questa fase puramente indicativa.",
-    "reliability_level": "Bassa",
-    "reliability_text": "L'affidabilità è alta solo per le prime 48-72 ore, ma decade rapidamente già dal medio termine. Nei grafici degli spaghetti si nota un'enorme apertura della forbice termica a 850 hPa a partire dal 14-15 dicembre, con lo spread che schizza oltre i 17-23°C, evidenziando una totale incertezza sulla rotta barica futura.",
-    "chart_notes": [
-      "Osserva i diagrammi degli spaghetti di Wetterzentrale per ECMWF e AIFS: nota come la linea nera (media degli ensemble) rimanga compatta fino al 10 dicembre per poi aprirsi a ventaglio in modo netto dal 14 dicembre in poi.",
-      "Controlla il pannello inferiore delle precipitazioni nei grafici Meteociel (GFS): l'apparizione di picchi verticali isolati nella seconda decade indica la forte incertezza temporale associata ai passaggi perturbati.",
-      "Verifica la curva rossa della climatologia 1991-2020 nei grafici delle isoterme a 850 hPa per valutare quanto le medie previste si discostino dai valori tipici del periodo nel Chianti."
-    ]
+    "summary": "Nei prossimi giorni a San Casciano in Val di Pesa l'atmosfera si manterrà in prevalenza stabile e fresca, interrotta da due rapidi passaggi piovosi l'11 e il 14 dicembre. Nella seconda metà del mese si prospetta una fase più umida e atlantica con piogge più frequenti, ma con temperature prive di eccessi freddi.",
+    "short_term": "Per il periodo tra l'8 e il 10 dicembre prevarranno condizioni di tempo stabile e asciutto sulle colline del Chianti. Le temperature minime al suolo oscilleranno tra i -2°C e i 4°C, con possibili gelate notturne nei fondovalle, mentre le massime si attesteranno tra 8°C e 10°C (valori a 850 hPa attorno a +1/+4°C). Il vento si manterrà debole dai quadranti orientali o meridionali, con velocità medie attorno ai 5-8 km/h e raffiche massime contenute entro i 14 km/h.",
+    "medium_term": "Tra l'11 e il 14 dicembre l'evoluzione sarà più dinamica. Venerdì 11 transiterà una prima debole perturbazione con piogge pioviggini (accumuli medi 2-3 mm) e massime fino a 12°C. Il 12 e 13 dicembre tornerà il sereno ma con clima più rigido e venti di Grecale/Tramontana in temporaneo rinforzo il giorno 12 (raffiche fino a 34 km/h), portando le minime al suolo a toccare i -0.5°C il 13. Domenica 14 un secondo peggioramento più organizzato porterà piogge diffuse (fino a 4 mm medi, con picchi ensemble fino a 24-32 mm) e venti moderati da nord-est (raffiche fino a 24 km/h).",
+    "long_term": "Dal 15 al 22 dicembre la tendenza probabilistica indica un cambio di scenario verso correnti più umide e temperate. Dopo una breve pausa il 15-16 dicembre, dal 17 in poi si osserva una marcata ripresa delle precipitazioni, con probabilità di pioggia che supera il 60-70% e accumuli giornalieri medi compresi tra 5 e 11 mm. Le temperature a 2m si mantengono complessivamente miti per la stagione, con minime tra 4°C e 7°C e massime sui 9-11°C, escludendo per ora avvezioni fredde di rilievo.",
+    "reliability_level": "Media",
+    "reliability_text": "L'accordo tra ECMWF, AIFS e GFS è elevato per il breve termine e discreto fino al 14 dicembre sui tempi delle piogge. Dal 15 dicembre l'apertura a forbice (spread a 850 hPa che supera i 15-20°C sia su ECMWF che su AIFS) indica un'alta incertezza sulle singole traiettorie termiche, pur mantenendo un buon consenso sull'arrivo di una fase piovosa nella terza decade.",
+    "chart_notes": "1. Sui grafici di Wetterzentrale (ECMWF e AIFS), osservare i due picchi isolati delle precipitazioni nei giorni 11 e 14 dicembre, seguiti da un'intensa ripresa degli spilli di pioggia dal 17 dicembre.\n2. Notare la netta apertura a forbice delle curve di temperatura a 850 hPa dal 15 dicembre, dove i singoli membri variano da -11°C a +10°C pur mantenendo la media ensemble (linea nera) vicina alla media climatologica 1991-2020 (linea rossa).\n3. Sul diagramma GEFS di Meteociel, verificare la concavità della linea media a 500 hPa che tocca valori attorno a -25°C tra il 14 e il 15 dicembre in concomitanza con la discesa della quota di saccatura."
   }
 }
