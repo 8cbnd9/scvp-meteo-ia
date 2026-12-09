@@ -77,7 +77,7 @@ MONTHS_IT = [
 
 def format_day_label_it(day_iso: str) -> str:
     d = dt.date.fromisoformat(day_iso)
-    return f"{day_iso} ({WEEKDAYS_IT[d.weekday()]} {d.day} {MONTHS_IT[d.month]})"
+    return f"{WEEKDAYS_IT[d.weekday()]} {d.day} {MONTHS_IT[d.month]} {d.year}"
 
 
 def deg_to_compass(deg: float) -> str:
@@ -299,9 +299,9 @@ def call_gemini(api_key: str, run_ref: str, numeric_summary: dict, images: list[
 Analizza i dati numerici Ensemble a 15 giorni (GFS, ECMWF IFS, ECMWF AIFS) e le immagini degli spaghetti allegate ({run_ref}).
 
 Istruzioni rigorose:
-- Scrivi in italiano chiaro, scorrevole, sobrio e prudente (niente allarmismi).
+- Scrivi in italiano chiaro, scorrevole, sobrio e prudente (niente allarmismi) e usa un linguaggio naturale (non citare mai nomi tecnici delle chiavi JSON come "t2m_min").
 - Usa i dati numerici come riferimento preciso per temperature (850 hPa, 500 hPa, suolo 2m) e precipitazioni/probabilità.
-- Per i nomi dei giorni della settimana, usa ESCLUSIVAMENTE quelli indicati esplicitamente tra parentesi nelle chiavi dei dati (es. "lunedì 14 dicembre"); non calcolarli mai a mente.
+- Scrivi date e giorni della settimana in modo fluido e naturale (MAI tra parentesi): usa spesso solo la data (es. "tra il 9 e l'11 dicembre", "dal 12 al 15 dicembre") e inserisci il giorno della settimana solo quando è utile al discorso (es. "venerdì 11 dicembre"), prendendolo sempre dalle chiavi dei dati senza mai ricalcolarlo a mente.
 - Usa i dati sul vento al suolo (velocità, raffiche in km/h e direzione prevalente) ESCLUSIVAMENTE per il breve termine (giorni 1-3) e per il medio termine (giorni 4-7); NON menzionare dettagli sul vento nel lungo termine (giorni 8-15) perché oltre i 7 giorni risultano poco significativi.
 - Integra riferimenti visivi concreti a ciò che l'utente può osservare nei grafici della pagina (es. apertura o chiusura della forbice a 850 hPa, curva delle precipitazioni, linea della media rispetto alla climatologia 1991-2020 su Wetterzentrale, o isoterme a 500 hPa su Meteociel).
 - Evidenzia eventuali differenze significative tra GFS, ECMWF e AIFS.
