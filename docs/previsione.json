@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 09/12/2026",
-  "updated_at_utc": "2026-12-09 10:04 UTC",
-  "updated_at_display": "09/12/2026 11:04",
+  "run_ref": "Run 12Z del 09/12/2026",
+  "updated_at_utc": "2026-12-09 21:19 UTC",
+  "updated_at_display": "09/12/2026 22:19",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si manterrà inizialmente stabile con temperature miti per la stagione e qualche pioviggine sparsa. Successivamente, a partire da metà mese, si profila una fase decisamente più movimentata e perturbata, accompagnata da una maggiore incertezza modellistica.",
-    "short_term": "Nei primi giorni, tra (mercoledì 9 dicembre) e (venerdì 11 dicembre), il tempo sarà caratterizzato da cieli parzialmente nuvolosi o nuvolosi. (mercoledì 9 dicembre) e (giovedì 10 dicembre) vedranno temperature massime attorno a 8-10°C e minime vicine ai 2-4°C, con venti deboli da SE e raffiche fino a 12-14 km/h. Per (venerdì 11 dicembre) si registra un aumento della probabilità di pioggia (circa 51-63%) con accumuli medi intorno a 1.3-2.1 mm e temperature massime che toccheranno i 12-12.3°C, accompagnate da venti orientali moderati (raffiche fino a 15-16 km/h).",
-    "medium_term": "Nel medio termine, da (sabato 12 dicembre) a (martedì 15 dicembre), le temperature subiranno una temporanea flessione, con minime che su (domenica 13 dicembre) potranno sfiorare gli 0°C a livello di suolo (t2m_min a -0.1°C per ECMWF) e isoterme a 850 hPa in calo fino a circa 1.4°C di media. I venti ruoteranno dai quadranti nord-orientali, con raffiche che potranno toccare i 34 km/h nella giornata di (sabato 12 dicembre). Da (lunedì 14 dicembre) tornerà a farsi vedere qualche precipitazione più significativa (media 1.3-1.7 mm, con punte massime modellistiche fino a 12-18 mm) e la forbice termica inizierà ad allargarsi sensibilmente.",
-    "long_term": "Nel lungo termine, a partire da (mercoledì 16 dicembre) fino a (mercoledì 23 dicembre), la tendenza mostra una accentuata instabilità atmosferica. I modelli indicano un aumento marcato delle precipitazioni, specialmente tra (venerdì 18 dicembre) e (domenica 20 dicembre), dove la probabilità di pioggia supera il 70-80% e i picchi massimi previsti dai singoli membri possono risultare rilevanti (fino a oltre 40-54 mm secondo GFS ed ECMWF). Le temperature si manterranno su valori miti per il periodo, con minime al suolo spesso superiori ai 6-7°C.",
-    "reliability_level": "Bassa",
-    "reliability_text": "L'affidabilità è bassa a causa di una drastica ed evidente apertura della forbice tra gli spaghetti termici a 850 hPa a partire da (martedì 15 dicembre) e (mercoledì 16 dicembre). Inoltre, si notano divergenze importanti tra i modelli: mentre ECMWF e la sua versione di intelligenza artificiale AIFS insistono su un impianto perturbato e piovoso nella seconda metà del periodo, GFS tende a chiudere rapidamente le precipitazioni dopo il 19 dicembre, evidenziando una notevole dispersione degli scenari.",
+    "summary": "Il quadro meteorologico per le colline del Chianti si apre con una fase stabile e temperature miti per la stagione, seguita da un graduale aumento dell'instabilità e delle precipitazioni verso la metà del mese. Le proiezioni modellistiche concordano su un generale raddolcimento termico iniziale, sebbene con un'accentuata dispersione degli scenari sul lungo termine.",
+    "short_term": "Nei primi giorni, tra mercoledì 9 e venerdì 11 dicembre, il tempo si manterrà prevalentemente stabile e asciutto su San Casciano in Val di Pesa, con valori termici massimi al suolo compresi tra 8 e 12 gradi e minime attorno a 2-6 gradi. I venti soffieranno deboli, prevalentemente dai quadranti sud-orientali e orientali, con raffiche massime che non supereranno i 18 km/h. Qualche primo segnale di cambiamento si intravede nella giornata di venerdì 11 dicembre, quando la probabilità di deboli piogge tenderà ad aumentare.",
+    "medium_term": "Nel corso del fine settimana e l'inizio della settimana successiva, precisamente tra sabato 12 e martedì 15 dicembre, assisteremo a una temporanea flessione termica nei valori di geopotenziale più bassi, con minime al suolo che localmente potranno toccare gli 0-2 gradi. Il tempo si manterrà inizialmente asciutto, ma con un progressivo incremento della nuvolosità e probabilità di pioggia in aumento, specie lunedì 14 dicembre, accompagnato da venti deboli di direzione prevalentemente nord-orientale e raffiche fino a 24 km/h.",
+    "long_term": "A partire da mercoledì 16 dicembre e fino a mercoledì 23 dicembre, la tendenza mostra una accentuata instabilità atmosferica con precipitazioni via via più probabili e significative, specie attorno al fine settimana successivo. Le temperature si manterranno su valori miti per il periodo, con massime al suolo attorno a 10-11 gradi, mentre gli strati superiori mostrano una marcata variabilità termica.",
+    "reliability_level": "Media",
+    "reliability_text": "La previsione gode di una buona affidabilità nei primi tre-quattro giorni grazie alla convergenza dei modelli fisici e di intelligenza artificiale. Tuttavia, a partire da metà mese, la forbice degli spaghetti termici si apre sensibilmente, evidenziando una crescente dispersione tra i diversi scenari modellistici circa l'esatta entità delle precipitazioni e le fluttuazioni termiche.",
     "chart_notes": [
-      "Osserva la curva nera della media degli ensemble e la linea rossa della climatologia 1991-2020 nei grafici Wetterzentrale per notare come le temperature a 850 hPa restino vicine alla norma nei primi giorni per poi divergere marcatamente.",
-      "Controlla l'ampiezza della 'forbice' formata dalle linee colorate dei vari membri a 850 hPa e 500 hPa nei diagrammi di Meteociel e Wetterzentrale: l'enorme dispersione dopo il 15-16 dicembre testimonia l'alta incertezza.",
-      "Verifica il pannello inferiore dei grafici per le precipitazioni: i picchi isolati di pioggia indicano i momenti in cui i diversi membri del modello simulano passaggi perturbati intensi."
+      "Osserva la curva della media degli ensemble rispetto alla linea rossa della climatologia 1991-2020 nei grafici di Wetterzentrale per cogliere gli scostamenti termici.",
+      "Nota l'ampiezza della forbice degli spaghetti a 850 hPa a partire da metà mese, che evidenzia l'aumento dell'incertezza previsionale.",
+      "Controlla i picchi delle barrette di precipitazione nella parte inferiore dei diagrammi di Meteociel per individuare le finestre temporali più piovose."
     ]
   }
 }
