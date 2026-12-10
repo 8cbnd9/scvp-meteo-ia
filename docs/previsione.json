@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 09/12/2026",
-  "updated_at_utc": "2026-12-09 21:19 UTC",
-  "updated_at_display": "09/12/2026 22:19",
+  "run_ref": "Run 00Z del 10/12/2026",
+  "updated_at_utc": "2026-12-10 10:15 UTC",
+  "updated_at_display": "10/12/2026 11:15",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il quadro meteorologico per le colline del Chianti si apre con una fase stabile e temperature miti per la stagione, seguita da un graduale aumento dell'instabilità e delle precipitazioni verso la metà del mese. Le proiezioni modellistiche concordano su un generale raddolcimento termico iniziale, sebbene con un'accentuata dispersione degli scenari sul lungo termine.",
-    "short_term": "Nei primi giorni, tra mercoledì 9 e venerdì 11 dicembre, il tempo si manterrà prevalentemente stabile e asciutto su San Casciano in Val di Pesa, con valori termici massimi al suolo compresi tra 8 e 12 gradi e minime attorno a 2-6 gradi. I venti soffieranno deboli, prevalentemente dai quadranti sud-orientali e orientali, con raffiche massime che non supereranno i 18 km/h. Qualche primo segnale di cambiamento si intravede nella giornata di venerdì 11 dicembre, quando la probabilità di deboli piogge tenderà ad aumentare.",
-    "medium_term": "Nel corso del fine settimana e l'inizio della settimana successiva, precisamente tra sabato 12 e martedì 15 dicembre, assisteremo a una temporanea flessione termica nei valori di geopotenziale più bassi, con minime al suolo che localmente potranno toccare gli 0-2 gradi. Il tempo si manterrà inizialmente asciutto, ma con un progressivo incremento della nuvolosità e probabilità di pioggia in aumento, specie lunedì 14 dicembre, accompagnato da venti deboli di direzione prevalentemente nord-orientale e raffiche fino a 24 km/h.",
-    "long_term": "A partire da mercoledì 16 dicembre e fino a mercoledì 23 dicembre, la tendenza mostra una accentuata instabilità atmosferica con precipitazioni via via più probabili e significative, specie attorno al fine settimana successivo. Le temperature si manterranno su valori miti per il periodo, con massime al suolo attorno a 10-11 gradi, mentre gli strati superiori mostrano una marcata variabilità termica.",
+    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si manterrà inizialmente stabile con temperature miti per la stagione e qualche debole pioggia venerdì 11 dicembre. Successivamente, tra la metà e la fine del periodo, si profila un sensibile aumento termico seguito da un probabile peggioramento perturbato.",
+    "short_term": "Giovedì 10 dicembre trascorrerà con cieli in prevalenza stabili, temperature al suolo comprese tra 3.7 e 10.4 gradi e deboli venti da sud-est. Venerdì 11 dicembre l'aumento della nuvolosità porterà precipitazioni sparse con probabilità attorno all'ottanta percento e accumuli medi intorno ai due millimetri, accompagnate da ventilazione orientale con raffiche fino a venti chilometri orari. Sabato 12 dicembre assisteremo a un temporaneo rasserenamento e a un calo termico, con valori minimi al suolo in discesa fino a circa un grado e mezzo e venti deboli da nord-est.",
+    "medium_term": "Domenica 13 dicembre e lunedì 14 dicembre il contesto rimarrà asciutto e fresco, con temperature minime al suolo che faticheranno a superare lo zero o pochi gradi sopra e massime intorno a dieci gradi, sferzate da deboli correnti orientali. Tra martedì 15 e mercoledì 16 dicembre i modelli mostrano una netta rimonta termica in quota, con temperature a ottocento ettopascal che saliranno fino a circa cinque gradi e massime al suolo vicine agli undici gradi, in un contesto prevalentemente asciutto e con venti deboli orientali.",
+    "long_term": "A partire da giovedì 17 dicembre e per gran parte della terza decade dicembrina, i modelli intravedono un deciso aumento dell'instabilità con probabilità di pioggia in crescita fino all'ottanta percento e accumuli localmente significativi. Le temperature rimarranno relativamente miti nei valori minimi grazie alla copertura nuvolosa, mentre gli scenari mostrano una notevole variabilità termica.",
     "reliability_level": "Media",
-    "reliability_text": "La previsione gode di una buona affidabilità nei primi tre-quattro giorni grazie alla convergenza dei modelli fisici e di intelligenza artificiale. Tuttavia, a partire da metà mese, la forbice degli spaghetti termici si apre sensibilmente, evidenziando una crescente dispersione tra i diversi scenari modellistici circa l'esatta entità delle precipitazioni e le fluttuazioni termiche.",
+    "reliability_text": "La previsione mostra una buona coerenza tra i modelli e una forbice ristretta degli scenari nei primi giorni, mentre a partire dal medio e lungo termine la forbice degli spaghetti si allarga notevolmente, evidenziando una maggiore dispersione e incertezza sulla durata e sull'effettiva intensità della fase perturbata.",
     "chart_notes": [
-      "Osserva la curva della media degli ensemble rispetto alla linea rossa della climatologia 1991-2020 nei grafici di Wetterzentrale per cogliere gli scostamenti termici.",
-      "Nota l'ampiezza della forbice degli spaghetti a 850 hPa a partire da metà mese, che evidenzia l'aumento dell'incertezza previsionale.",
-      "Controlla i picchi delle barrette di precipitazione nella parte inferiore dei diagrammi di Meteociel per individuare le finestre temporali più piovose."
+      "Osservando i grafici degli spaghetti, si noti come la linea nera della media si mantenga vicina alla media climatica rossastra nei primi giorni, per poi discostarsi nettamente verso l'alto attorno a metà mese.",
+      "Nel pannello inferiore dei diagrammi di precipitazione, fate attenzione alla curva delle piogge che mostra un evidente incremento dei picchi a partire da giovedì 17 e venerdì 18 dicembre.",
+      "Nei grafici di Wetterzentrale per ECMWF e AIFS, osservate l'ampiezza della forbice delle linee colorate a ottocento ettopascal: una chiusura indica alta predicibilità, mentre l'ampia divergenza dopo il quindici dicembre segnala l'aumento dell'incertezza."
     ]
   }
 }
