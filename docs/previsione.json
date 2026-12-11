@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 10/12/2026",
-  "updated_at_utc": "2026-12-10 21:32 UTC",
-  "updated_at_display": "10/12/2026 22:32",
+  "run_ref": "Run 00Z del 11/12/2026",
+  "updated_at_utc": "2026-12-11 09:59 UTC",
+  "updated_at_display": "11/12/2026 10:59",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino vedranno inizialmente una fase stabile e un po' più fresca, seguita da un graduale aumento della nuvolosità e del rischio di precipitazioni nella seconda parte del periodo. I modelli mostrano una buona concordanza nei primi giorni, mentre la dispersione aumenta sensibilmente verso il lungo termine.",
-    "short_term": "Tra giovedì 10 e sabato 12 dicembre il tempo si manterrà prevalentemente asciutto e stabile su San Casciano in Val di Pesa. Le temperature al suolo oscilleranno tra minime di 3.7 gradi e massime intorno a 10.8 gradi giovedì, con un lieve calo termico previsto per venerdì 11 e sabato 12 quando la quota di riferimento vedrà valori medi intorno a 1.4 gradi e minime al suolo fino a 1.3 gradi. I venti soffieranno deboli dai quadranti orientali o sud-orientali, con velocità massime di 7-10 km/h e raffiche fino a 18-21 km/h nella giornata di sabato.",
-    "medium_term": "Nel corso del medio termine, da domenica 13 a mercoledì 16 dicembre, assisteremo a un contesto inizialmente tranquillo e freddo, seguito da un progressivo rialzo termico. Domenica 13 e lunedì 14 dicembre persisteranno condizioni di variabilità con deboli piogge sparse e probabilità contenute, accompagnate da venti deboli orientali o da nord-est con raffiche fino a 24 km/h. Tra martedì 15 e mercoledì 16 dicembre le temperature torneranno a salire gradualmente, con valori massimi al suolo fino a 11-12 gradi e isoterme in quota in deciso aumento.",
-    "long_term": "La tendenza per il lungo termine, da giovedì 17 a giovedì 24 dicembre, delinea una fase decisamente più dinamica e perturbata. A partire da venerdì 18 e nel corso del fine settimana del 19 e 20 dicembre, la probabilità di precipitazioni aumenterà in modo marcato, superando l'80 percento nei modelli ECMWF e AIFS, con possibili accumuli significativi. Le temperature rimarranno miti nei valori minimi per via della copertura nuvolosa, mentre l'afflusso di aria umida manterrà condizioni favorevoli a frequenti piogge anche nei giorni successivi fino alla Vigilia di Natale.",
+    "summary": "Il periodo in vista per San Casciano in Val di Pesa vedrà una prima fase in prevalenza stabile e fresca, interrotta da un temporaneo rialzo termico a metà mese. Da venerdì 18 dicembre si profilano piogge diffuse per l'ingresso di perturbazioni atlantiche, prima di una spiccata incertezza verso le festività natalizie.",
+    "short_term": "Venerdì 11 dicembre sarà caratterizzato da nuvolosità diffusa con deboli piogge intermittenti e temperature comprese tra 6°C e 13°C, accompagnate da venti deboli o moderati da est e sud-est con raffiche fino a 20 km/h. Nel fine settimana, tra sabato 12 e domenica 13 dicembre, subentrerà un deciso rasserenamento grazie all'ingresso di aria più asciutta da nord-est, con venti attorno ai 10-14 km/h e raffiche fino a 24 km/h sabato. Le temperature caleranno sensibilmente la notte, con minime vicine a 1-3°C nelle zone aperte del Chianti e massime che non supereranno i 10-12°C.",
+    "medium_term": "Tra lunedì 14 e mercoledì 16 dicembre il tempo si manterrà stabile. In quota si assisterà a un temporaneo ma evidente riscaldamento tra martedì 15 e mercoledì 16 dicembre, mentre nei fondovalle e nelle colline sancascianesi le inversioni termiche notturne terranno le minime rigide, tra 1°C e 3°C, a fronte di massime attorno ai 11-12°C. La ventilazione rimarrà debole da est o nord-est con raffiche isolate fino a 22 km/h. Un cambio di scenario si avvertirà giovedì 17 dicembre con aumento della copertura nuvolosa, piogge in arrivo (probabilità attorno al 50%) e venti in rotazione da sud-est.",
+    "long_term": "La fase compresa tra venerdì 18 e lunedì 21 dicembre vedrà l'arrivo di un'incisiva perturbazione atlantica con piogge ben distribuite sul territorio; ECMWF e AIFS mostrano una spiccata convergenza verso precipitazioni abbondanti, mentre GFS mantiene un profilo più contenuto. Da martedì 22 a venerdì 25 dicembre la tendenza diviene estremamente incerta: la dispersione delle traiettorie spazia da scenari più freddi a rientri miti, con una generale attenuazione dei fenomeni verso il giorno di Natale.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è elevata per i primi giorni grazie a un'ottima convergenza tra i modelli GFS, ECMWF e AIFS. La forbice degli spaghetti a 850 hPa si mantiene infatti stretta fino a metà periodo, ma si apre vistosamente a partire dal 18-20 dicembre, evidenziando una crescente dispersione degli scenari termici e pluviometrici sul lungo termine.",
+    "reliability_text": "L'affidabilità è elevata fino a giovedì 17 dicembre grazie all'ottimo allineamento tra ECMWF, AIFS e GFS e alla ridotta ampiezza del fascio degli spaghi. Crolla a livelli bassi a partire dal 21-22 dicembre, quando la forbice degli scenari termici e precipitativi si apre notevolmente.",
     "chart_notes": [
-      "Osserva la linea nera della media degli ensemble e i fasci colorati dei singoli membri su Wetterzentrale: nota come la forbice a 850 hPa rimanga compatta fino al 15 dicembre per poi divergere marcatamente verso Natale.",
-      "Controlla il pannello inferiore delle precipitazioni nei diagrammi di Wetterzentrale e Meteociel per individuare l'impennata dei picchi di pioggia attesi a partire da giovedì 17 e venerdì 18 dicembre.",
-      "Verifica l'andamento delle isoterme a 500 hPa su Meteociel per osservare la progressione delle onde depressionarie in quota nella seconda decade di dicembre."
+      "Sui grafici Wetterzentrale (ECMWF e AIFS) è ben visibile la 'gobba' termica in quota sopra la linea rossa della media climatologica 1991-2020 tra il 15 e il 16 dicembre, seguita da marcati picchi di precipitazione nella parte inferiore dal 18 al 21 dicembre.",
+      "Nel diagramma Meteociel di GFS si osserva la perfetta sovrapposizione delle linee a 500 hPa e 850 hPa fino al 17 dicembre, a cui segue una netta divergenza a 'forbice aperta' verso le festività.",
+      "Il confronto dei segnali pluviometrici mostra come il modello europeo ECMWF presenti picchi di pioggia più alti e diffusi rispetto alle corse di GFS per il terzo fine settimana del mese."
     ]
   }
 }
