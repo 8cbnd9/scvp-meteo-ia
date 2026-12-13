@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 13/12/2026",
-  "updated_at_utc": "2026-12-13 09:55 UTC",
-  "updated_at_display": "13/12/2026 10:55",
+  "run_ref": "Run 12Z del 13/12/2026",
+  "updated_at_utc": "2026-12-13 21:12 UTC",
+  "updated_at_display": "13/12/2026 22:12",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteorologiche su San Casciano in Val di Pesa vedranno una prima fase stabile e via via più mite, seguita da un marcato peggioramento perturbato a partire da giovedì 17 dicembre con piogge via via più consistenti nel fine settimana.",
-    "short_term": "Tra domenica 13 e martedì 15 dicembre il tempo si manterrà stabile e asciutto sulle colline del Chianti, con cieli in prevalenza sereni o poco nuvolosi. Le temperature minime al suolo oscilleranno intorno a -0.7°C e 4.3°C, mentre le massime saliranno gradualmente fino a toccare i 11-12°C. I venti soffieranno deboli, prevalentemente da est e nord-est, con raffiche massime inferiori ai 14 km/h.",
-    "medium_term": "Mercoledì 16 dicembre il tempo resterà ancora tranquillo, ma da giovedì 17 dicembre inizierà il cambiamento con le prime piogge e una probabilità di precipitazione in aumento fino al 64-75%. Il maltempo si intensificherà decisamente tra venerdì 18 e domenica 20 dicembre, portando piogge diffuse e localmente abbondanti, con accumuli medi giornalieri che supereranno i 10-17 mm e probabilità di pioggia vicine al 100%. Le temperature massime si manterranno attorno ai 11-13°C, accompagnate da venti moderati da sud e sud-est, con raffiche che venerdì e sabato potranno raggiungere i 37-39 km/h.",
-    "long_term": "Dall'inizio della settimana successiva, tra lunedì 21 e mercoledì 23 dicembre, la tendenza mostra una graduale attenuazione dei fenomeni più intensi, pur persistendo condizioni di variabilità con piogge sparse. Verso le festività natalizie, dal 24 al 27 dicembre, gli scenari modellistici mostrano una crescente dispersione, con una probabilità di precipitazioni che si attesta attorno al 30-40% e temperature in lieve calo in quota.",
+    "summary": "Le previsioni per San Casciano in Val di Pesa mostrano un avvio di settimana stabile e via via più mite, seguito da un cambiamento radicale del tempo a partire da giovedì 17 dicembre con l'arrivo di piogge diffuse e un calo termico.",
+    "short_term": "Nei primi giorni, tra domenica 13 e martedì 15 dicembre, il tempo sarà stabile e soleggiato o poco nuvoloso. Le temperature minime oscilleranno intorno a -1/3 gradi, mentre le massime saliranno gradualmente fino a toccare i 10-12 gradi. I venti soffieranno deboli prevalentemente da nord-est con raffiche massime attorno a 14 km/h.",
+    "medium_term": "Tra mercoledì 16 e sabato 19 dicembre assisteremo a un progressivo aumento della nuvolosità. Giovedì 17 arriveranno le prime piogge, che si intensificheranno sensibilmente tra venerdì 18 e sabato 19 dicembre, con accumuli medi giornalieri fino a 16 mm e probabilità di pioggia che toccherà il 100%. I venti si orienteranno da sud-est con rinforzi e raffiche fino a 40 km/h nella giornata di sabato.",
+    "long_term": "Domenica 20 dicembre e nei giorni successivi fino a Natale la tendenza mostra una fase decisamente più instabile e fredda, con precipitazioni frequenti e temperature in calo sia in quota che al suolo. GFS, ECMWF e AIFS concordano sull'ingresso di una fase perturbata, sebbene con qualche divergenza sulla quantità esatta delle precipitazioni e sulla tenuta del freddo.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per la prima parte della settimana, mentre diminuisce sensibilmente dal 21 dicembre in poi. Nei grafici degli spaghetti si osserva infatti una forte chiusura e coerenza tra gli scenari fino a giovedì 17, mentre dal fine settimana e soprattutto verso Natale la forbice termica a 850 hPa si apre notevolmente, evidenziando una marcata incertezza evolutiva tra i diversi membri.",
+    "reliability_text": "Nel medio termine la previsione gode di una buona affidabilità grazie a una stretta convergenza dei modelli sull'arrivo del maltempo da giovedì. Nel lungo termine la forbice degli spaghetti si apre sensibilmente, indicando un aumento dell'incertezza sulla durata e sull'intensità del freddo.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti a 850 hPa, si nota chiaramente la linea nera della media che sale verso i 7-8°C a metà settimana per poi subire una flessione in concomitanza con l'arrivo del maltempo.",
-      "Nel pannello inferiore dei grafici si può notare la curva delle precipitazioni che rimane piatta e azzerata fino a mercoledì 16, per poi esplodere con molteplici picchi colorati a partire da giovedì 17 dicembre.",
-      "La linea rossa della climatologia 1991-2020 nei diagrammi di Wetterzentrale evidenzia come le temperature in quota si manterranno inizialmente al di sopra delle medie del periodo, per poi riavvicinarsi ai valori tipici attorno al solstizio."
+      "Osserva la curva nera della media degli ensemble nei grafici di Wetterzentrale per notare il deciso rialzo termico a metà settimana e il successivo crollo delle temperature in quota da giovedì 17 dicembre.",
+      "Controlla il pannello inferiore delle precipitazioni su Meteociel e Wetterzentrale per visualizzare la crescita dei picchi colorati che confermano l'ingresso della fase piovosa da venerdì 18 dicembre.",
+      "Nota l'ampia apertura della forbice tra le linee degli scenari a partire da domenica 20 dicembre, chiaro segno della crescente dispersione modellistica nel lungo termine."
     ]
   }
 }
