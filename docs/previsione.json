@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 14/12/2026",
-  "updated_at_utc": "2026-12-14 10:29 UTC",
-  "updated_at_display": "14/12/2026 11:29",
+  "run_ref": "Run 12Z del 14/12/2026",
+  "updated_at_utc": "2026-12-14 21:22 UTC",
+  "updated_at_display": "14/12/2026 22:22",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteorologiche sulle colline di San Casciano in Val di Pesa vedranno una prima fase stabile e mite seguita da un peggioramento marcato con piogge diffuse tra giovedì 17 e domenica 20 dicembre. Successivamente, l'incertezza aumenta notevolmente con scenari tutti da definire per il periodo natalizio.",
-    "short_term": "Nei primi giorni la situazione si manterrà stabile e asciutta, con cieli in prevalenza sereni o poco nuvolosi. Le temperature massime toccheranno i 12 gradi tra martedì 15 e mercoledì 16 dicembre, mentre le minime notturne scenderanno fino a 1 o 2 gradi a causa dell'inversione termica tipica delle valli. I venti soffieranno deboli dai quadranti orientali, con raffiche massime che non supereranno gli 11 km orari.",
-    "medium_term": "Da giovedì 17 dicembre si aprirà una fase decisamente perturbata che entrerà nel vivo tra venerdì 18 e domenica 20 dicembre, portando piogge persistenti e localmente abbondanti. Le temperature massime si stabilizzeranno attorno ai 12 o 13 gradi, mentre le minime subiranno un deciso rialzo, portandosi sopra i 9 gradi per via della copertura nuvolosa. I venti si orienteranno da sud e sud-est, intensificándose moderatamente con raffiche che potranno raggiungere i 44 km orari nel corso del fine settimana.",
-    "long_term": "A partire da lunedì 21 dicembre e per tutto il resto della settimana, i modelli previsionali mostrano una tendenza a temperature in graduale calo, accompagnate da precipitazioni intermittenti. Tuttavia, la dispersione degli scenari diventa molto ampia, rendendo al momento impossibile stabilire con certezza se il periodo natalizio sarà caratterizzato da tempo freddo ed eventualmente perturbato o da condizioni più miti e asciutte.",
-    "reliability_level": "Bassa",
-    "reliability_text": "L'affidabilità è buona per la perturbazione di fine settimana, ma crolla drasticamente sul lungo termine. Nei grafici degli spaghetti la forbice tra le linee dei diversi scenari si allarga enormemente a partire da lunedì 21 dicembre, indicando una divergenza totale tra i modelli GFS, ECMWF e la sua versione basata su intelligenza artificiale AIFS.",
+    "summary": "Dopo una fase iniziale stabile e mite, le colline del Chianti si preparano a un cambiamento radicale del tempo con l'arrivo di piogge estese e via via più consistenti tra giovedì 17 e domenica 20 dicembre. La tendenza a lungo termine mostra scenari molto variabili e una spiccata incertezza verso le festività natalizie.",
+    "short_term": "Tra lunedì 14 e mercoledì 16 dicembre il tempo rimarrà stabile e asciutto su San Casciano in Val di Pesa, con cieli in prevalenza sereni o poco nuvolosi. Le temperature massime oscilleranno tra gli 11 e i 12 gradi, mentre le minime notturne si manterranno vicine o poco sopra lo zero (tra 1 e 5 gradi), accompagnate da deboli venti prevalentemente orientali con raffiche inferiori a 11 km/h.",
+    "medium_term": "Da giovedì 17 dicembre si aprirà una fase decisamente più perturbata. Giovedì le prime piogge bagneranno il territorio, con accumuli medi attorno a 3 millimetri e probabilità di precipitazione dell'80 percento, sostenute da venti di scirocco con raffiche fino a 25 km/h. Tra venerdì 18 e domenica 20 dicembre il maltempo si intensificherà ulteriormente: le precipitazioni diventeranno frequenti e abbondanti, con punte medie giornaliere che toccheranno i 26 millimetri domenica e venti meridionali in rinforzo con raffiche fino a 45 km/h. Le temperature massime si attesteranno attorno ai 12-13 gradi, mentre le minime saliranno sensibilmente fino a 10-11 gradi.",
+    "long_term": "A partire da lunedì 21 dicembre e per tutto il resto della settimana, i modelli mostrano un graduale calo termico, con temperature a 850 hPa che si porteranno attorno a 1-2 gradi. La probabilità di precipitazioni rimarrà attiva seppur in attenuazione, mentre gli spaghetti descrivono una grandissima dispersione termica che non permette di delineare con precisione il quadro meteorologico per le festività natalizie.",
+    "reliability_level": "Media",
+    "reliability_text": "L'affidabilità è buona per l'episodio perturbato di fine settimana, grazie a una discreta convergenza tra i modelli ECMWF, AIFS e GFS sull'arrivo del maltempo. Al contrario, la forbice degli spaghetti si apre notevolmente a partire dal 22 dicembre, indicando una bassa prevedibilità e una forte dispersione degli scenari sul lungo termine.",
     "chart_notes": [
-      "Osserva la curva nera della media e le linee colorate degli ensemble nei grafici di Wetterzentrale per notare come rimangano compatte fino al 20 dicembre, per poi aprirsi a ventaglio nella seconda parte del periodo.",
-      "Controlla il pannello delle precipitazioni in basso nei diagrammi per individuare i picchi di pioggia previsti tra venerdì 18 e domenica 20 dicembre.",
-      "Nei grafici di Meteociel a 500 hPa, nota il calo delle isoterme in quota attorno al 20 dicembre e la successiva dispersione caotica delle linee verso la fine del mese."
+      "Osservando i grafici di Wetterzentrale per ECMWF e AIFS, si nota chiaramente il picco verso l'alto delle linee delle precipitazioni tra il 17 e il 20 dicembre, che conferma visivamente il peggioramento intenso.",
+      "Nel diagramma Meteociel di GFS, la curva delle temperature a 850 hPa mostra una sostanziale stabilità nei primi giorni seguita da un calo graduale verso i valori medi della climatologia 1991-2020 nella seconda metà del periodo.",
+      "Sempre sugli spaghetti a 850 hPa, l'estrema frammentazione e l'apertura a ventaglio delle linee colorate dopo il 21 dicembre evidenziano visivamente l'alta incertezza modellistica della tendenza a lungo termine."
     ]
   }
 }
