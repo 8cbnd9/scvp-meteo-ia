@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 14/12/2026",
-  "updated_at_utc": "2026-12-14 21:22 UTC",
-  "updated_at_display": "14/12/2026 22:22",
+  "run_ref": "Run 00Z del 15/12/2026",
+  "updated_at_utc": "2026-12-15 10:11 UTC",
+  "updated_at_display": "15/12/2026 11:11",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo una fase iniziale stabile e mite, le colline del Chianti si preparano a un cambiamento radicale del tempo con l'arrivo di piogge estese e via via più consistenti tra giovedì 17 e domenica 20 dicembre. La tendenza a lungo termine mostra scenari molto variabili e una spiccata incertezza verso le festività natalizie.",
-    "short_term": "Tra lunedì 14 e mercoledì 16 dicembre il tempo rimarrà stabile e asciutto su San Casciano in Val di Pesa, con cieli in prevalenza sereni o poco nuvolosi. Le temperature massime oscilleranno tra gli 11 e i 12 gradi, mentre le minime notturne si manterranno vicine o poco sopra lo zero (tra 1 e 5 gradi), accompagnate da deboli venti prevalentemente orientali con raffiche inferiori a 11 km/h.",
-    "medium_term": "Da giovedì 17 dicembre si aprirà una fase decisamente più perturbata. Giovedì le prime piogge bagneranno il territorio, con accumuli medi attorno a 3 millimetri e probabilità di precipitazione dell'80 percento, sostenute da venti di scirocco con raffiche fino a 25 km/h. Tra venerdì 18 e domenica 20 dicembre il maltempo si intensificherà ulteriormente: le precipitazioni diventeranno frequenti e abbondanti, con punte medie giornaliere che toccheranno i 26 millimetri domenica e venti meridionali in rinforzo con raffiche fino a 45 km/h. Le temperature massime si attesteranno attorno ai 12-13 gradi, mentre le minime saliranno sensibilmente fino a 10-11 gradi.",
-    "long_term": "A partire da lunedì 21 dicembre e per tutto il resto della settimana, i modelli mostrano un graduale calo termico, con temperature a 850 hPa che si porteranno attorno a 1-2 gradi. La probabilità di precipitazioni rimarrà attiva seppur in attenuazione, mentre gli spaghetti descrivono una grandissima dispersione termica che non permette di delineare con precisione il quadro meteorologico per le festività natalizie.",
+    "summary": "Le colline del Chianti si preparano a un cambiamento radicale del tempo, caratterizzato da una fase iniziale stabile seguita da un peggioramento perturbato piuttosto intenso nel fine settimana. Successivamente, la tendenza mostra scenari molto variabili e aperti.",
+    "short_term": "Tra martedì 15 e mercoledì 16 dicembre il tempo sulle nostre colline si manterrà stabile e asciutto, con cieli in prevalenza sereni o poco nuvolosi. Le temperature minime oscilleranno intorno a 1-2 gradi, mentre le massime toccheranno gli 11-12 gradi, accompagnate da deboli venti orientali. Giovedì 17 dicembre assisteremo a un graduale aumento della nuvolosità, preludio a deboli piogge sparse nel corso della giornata, con temperature minime in rialzo fino a 6-9 gradi e massime stazionarie attorno a 10-12 gradi.",
+    "medium_term": "Da venerdì 18 a domenica 20 dicembre il tempo peggiorerà sensibilmente con precipitazioni diffuse e localmente abbondanti, in particolare nella giornata di domenica quando i cumuli pluviometrici potrebbero risultare significativi. Le temperature massime si manterranno stabili tra 11 e 13 gradi, mentre le minime rimarranno miti, attorno a 9-11 gradi. I venti soffieranno moderati dai quadranti meridionali, con raffiche che nel corso del fine settimana potranno raggiungere i 40-46 chilometri orari. A partire da lunedì 21 dicembre comincerà a farsi sentire un deciso calo termico in quota.",
+    "long_term": "Nella settimana di Natale, a partire da martedì 22 dicembre e fino alla fine del mese, la situazione meteorologica si manterrà molto incerta e dinamica. Le temperature tenderanno a scendere ulteriormente, portando valori più vicini alle medie del periodo, con possibili precipitazioni intermittenti e un contesto termico complessivamente più freddo.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per l'episodio perturbato di fine settimana, grazie a una discreta convergenza tra i modelli ECMWF, AIFS e GFS sull'arrivo del maltempo. Al contrario, la forbice degli spaghetti si apre notevolmente a partire dal 22 dicembre, indicando una bassa prevedibilità e una forte dispersione degli scenari sul lungo termine.",
+    "reliability_text": "Nel breve e medio termine i modelli mostrano un buon accordo sull'arrivo della perturbazione, garantendo una stabilità previsionale discreta fino al fine settimana. Tuttavia, osservando gli spaghetti a 850 hPa, la forbice degli scenari si allarga vistosamente già a partire dall'inizio della settimana successiva, evidenziando una dispersione molto elevata tra i vari membri che rende l'evoluzione a lungo termine ancora altamente incerta.",
     "chart_notes": [
-      "Osservando i grafici di Wetterzentrale per ECMWF e AIFS, si nota chiaramente il picco verso l'alto delle linee delle precipitazioni tra il 17 e il 20 dicembre, che conferma visivamente il peggioramento intenso.",
-      "Nel diagramma Meteociel di GFS, la curva delle temperature a 850 hPa mostra una sostanziale stabilità nei primi giorni seguita da un calo graduale verso i valori medi della climatologia 1991-2020 nella seconda metà del periodo.",
-      "Sempre sugli spaghetti a 850 hPa, l'estrema frammentazione e l'apertura a ventaglio delle linee colorate dopo il 21 dicembre evidenziano visivamente l'alta incertezza modellistica della tendenza a lungo termine."
+      "Osserva la curva nera della media degli ensemble nei grafici di Wetterzentrale per notare il netto calo delle temperature in quota previsto dopo il fine settimana.",
+      "Controlla i picchi verticali nella parte inferiore dei grafici delle precipitazioni per individuare i momenti di maggiore intensità piovosa tra venerdì e domenica.",
+      "Fai attenzione all'ampiezza della forbice formata dalle linee colorate dei vari membri a partire da giovedì 24 dicembre nei diagrammi di Meteociel, indice della forte divergenza modellistica sul lungo periodo."
     ]
   }
 }
