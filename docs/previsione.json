@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 16/12/2026",
-  "updated_at_utc": "2026-12-16 09:06 UTC",
-  "updated_at_display": "16/12/2026 10:06",
+  "run_ref": "Run 12Z del 16/12/2026",
+  "updated_at_utc": "2026-12-16 20:52 UTC",
+  "updated_at_display": "16/12/2026 21:52",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo una temporanea tregua stabile, le colline del Chianti si preparano a una fase decisamente movimentata e piovosa, guidata dal transito di intense perturbazioni atlantiche. Successivamente, verso la fine del periodo, i modelli mostrano segnali di una graduale flessione termica accompagnata da una maggiore variabilità.",
-    "short_term": "Tra mercoledì 16 e venerdì 18 dicembre assisteremo a un rapido cambiamento del tempo. Dopo la quiete iniziale di mercoledì 16, caratterizzata da temperature massime vicine a 10-12 gradi e deboli venti da sud-sud-est, giovedì 17 le correnti ruoteranno dai quadranti orientali portando le prime precipitazioni sparse e un calo termico con minime intorno a 6 gradi. Venerdì 18 la pioggia si farà decisamente più insistente e diffusa, con accumuli medi significativi attorno ai 18-20 millimetri e punte massime locali che potrebbero superare i 50 millimetri, accompagnate da rinforzi di vento da sud-est con raffiche fino a circa 35-40 chilometri orari.",
-    "medium_term": "Nel fine settimana e nei giorni immediatamente successivi, compresi tra sabato 19 e martedì 22 dicembre, il tempo si manterrà spiccatamente instabile o perturbato. Domenica 20 dicembre vedrà il culmine di questa fase piovosa, con precipitazioni diffuse molto abbondanti (medie intorno ai 28-34 millimetri e punte locali fino a 69-88 millimetri) e temperature massime attorno a 11-14 gradi, sostenute da venti meridionali con raffiche fino a 45-46 chilometri orari. Da lunedì 21 e martedì 22 comincerà a farsi sentire un deciso calo termico in quota, con lo zero termico in discesa e temperature a 850 hPa che si porteranno verso valori prossimi allo zero o leggermente inferiori.",
-    "long_term": "Nella tendenza a lungo termine, che copre il periodo da mercoledì 23 al 30 dicembre, i modelli delineano un quadro meteorologico improntato alla variabilità e a un clima tipicamente invernale. Si intravede la possibilità di precipitazioni più episodiche e temperature mediamente più basse, con minime notturne al suolo che localmente potrebbero scendere verso i 2-4 gradi. Tuttavia, la dispersione degli scenari aumenta notevolmente.",
+    "summary": "Dopo una fase iniziale stabile, ci attende una marcata svolta perturbata e piovosa nel fine settimana sulle colline del Chianti fiorentino. Successivamente, la tendenza mostra un progressivo calo termico con scenari più variabili verso le festività natalizie.",
+    "short_term": "Tra mercoledì 16 e giovedì 17 dicembre le condizioni saranno inizialmente asciutte, con temperature massime intorno a 11-12 gradi e minime che giovedì saliranno verso i 6-9 gradi, accompagnate da deboli venti orientali e prime piogge in arrivo giovedì. Venerdì 18 dicembre assisteremo a un peggioramento deciso con piogge diffuse e moderate, temperature massime vicine a 13 gradi e venti moderati da sud-est con raffiche fino a 40 km/h.",
+    "medium_term": "Nel fine settimana, tra sabato 19 e domenica 20 dicembre, il tempo si manterrà fortemente instabile e perturbato con precipitazioni continue e localmente abbondanti, in particolare domenica quando le piogge medie supereranno i 25-30 mm e le raffiche di vento da sud raggiungeranno i 46 km/h. Le temperature massime si manterranno stabili attorno a 11-14 gradi, mentre le minime oscilleranno tra 8 e 11 gradi. Tra lunedì 21 e martedì 22 dicembre comincerà a farsi sentire un calo termico, con temperature in diminuzione e piogge residue più attenuate, mentre i venti torneranno a soffirare deboli o moderati dai quadranti orientali.",
+    "long_term": "A partire da mercoledì 23 dicembre e per il resto della settimana di Natale, i modelli evidenziano un raffreddamento più sensibile e un contesto termico mediamente più invernale, con valori in quota e al suolo che si portano al di sotto delle medie del periodo. La probabilità di precipitazioni si attenua progressivamente rispetto al fine settimana precedente, sebbene la dispersione degli scenari aumenti notevolmente aprendo a diverse evoluzioni possibili per la fine di dicembre.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per la fase di maltempo intenso attesa tra giovedì 17 e domenica 20 dicembre, dove i modelli mostrano un'ottima convergenza. La forbice degli spaghetti si apre invece in modo marcato a partire da mercoledì 23 dicembre, evidenziando una crescente incertezza sulla durata del freddo e sull'evoluzione successiva.",
+    "reliability_text": "L'affidabilità è buona per la fase perturbata del fine settimana grazie a un'ottima convergenza tra i modelli ECMWF, AIFS e GFS. A partire dai giorni intorno a Natale, invece, la forbice degli spaghetti si apre drasticamente, evidenziando una notevole dispersione tra i vari membri dell'ensemble e una conseguente incertezza sul tempo a lungo termine.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti a 850 hPa, si noti la netta discesa della curva media e l'ampia apertura della forbice a partire dal 23 dicembre, segno di scenari futuri divergenti.",
-      "Nei pannelli delle precipitazioni di Wetterzentrale e Meteociel, saltano all'occhio i picchi molto elevati e concentrati attorno a domenica 20 dicembre.",
-      "Nel diagramma Meteociel di GFS, si può seguire la curva delle temperature a 500 hPa che mostra un deciso calo termico in quota tra il 20 e il 22 dicembre."
+      "Osserva l'ispessimento e la convergenza delle linee nel pannello delle precipitazioni tra il 18 e il 20 dicembre nei grafici Wetterzentrale e Meteociel, che confermano la fase di maltempo sicuro.",
+      "Nota come la linea nera della media ensemble nel grafico delle temperature a 850 hPa scenda progressivamente sotto la linea rossa della climatologia 1991-2020 a partire dal 21 dicembre.",
+      "Guarda la marcata apertura a forbice delle curve colorate dei vari scenari a partire dal 23 dicembre, indice dell'elevata dispersione e della bassa predicibilità sul lungo termine."
     ]
   }
 }
