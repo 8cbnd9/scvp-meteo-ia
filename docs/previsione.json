@@ -1,20 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 17/12/2026",
-  "updated_at_utc": "2026-12-17 09:00 UTC",
-  "updated_at_display": "17/12/2026 10:00",
+  "run_ref": "Run 12Z del 17/12/2026",
+  "updated_at_utc": "2026-12-17 20:50 UTC",
+  "updated_at_display": "17/12/2026 21:50",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "San Casciano in Val di Pesa si appresta a vivere una fase decisamente movimentata e piovosa, con un peggioramento marcato che culminerà tra il 18 e il 20 dicembre prima di un deciso calo termico. La tendenza a lungo termine mostra una notevole incertezza con scenari ancora tutti da definire.",
-    "short_term": "Giovedì 17 dicembre il cielo si presenterà inizialmente tranquillo con temperature massime fino a 12 gradi, ma già da venerdì 18 dicembre e sabato 19 dicembre le condizioni peggioreranno sensibilmente con piogge diffuse e persistenti. Le temperature al suolo oscilleranno tra minime di 9 gradi e massime di 14 gradi, accompagnate da venti moderati dai quadranti meridionali con raffiche che potranno toccare i 40-43 chilometri orari.",
-    "medium_term": "Domenica 20 dicembre il maltempo insisterà con precipitazioni intense e possibili picchi significativi, mentre i venti continueranno a soffiare da sud con raffiche fino a 46-49 chilometri orari. Da lunedì 21 dicembre e martedì 22 dicembre assisteremo a un netto calo termico, con temperature a 850 hPa che scenderanno attorno a 1-2 gradi e massime al suolo non oltre gli 11 gradi, in un contesto ancora instabile e con residue precipitazioni.",
-    "long_term": "A partire da mercoledì 23 dicembre e per tutto il periodo successivo fino a giovedì 31 dicembre, la situazione meteorologica si farà molto incerta. Le temperature a circa 1500 metri oscilleranno attorno a valori miti ma con una dispersione elevata degli scenari, mentre le precipitazioni diverranno via via più scarse e occasionali.",
-    "reliability_level": "Bassa",
-    "reliability_text": "Nel breve e medio termine i modelli mostrano una buona coerenza nel prevedere la fase perturbata, ma dal lungo termine in poi la forbice degli spaghetti si apre in modo estremo. La dispersione termica a 850 hPa supera i 12-19 gradi nelle giornate attorno a Natale e fine mese, evidenziando una totale divergenza tra i vari membri.",
-    "chart_notes": "Nei grafici di Wetterzentrale si può osservare chiaramente il picco delle precipitazioni e il rialzo termico iniziale segnato dalla media nera, seguito dal crollo verticale delle curve verso il basso intorno al 21 dicembre. Osservando la parte alta degli spaghetti a 850 hPa, balza all'occhio l'enorme apertura della forbice dopo il 25 dicembre, dove i tracciati colorati si separano in modo caotico."
+    "summary": "Il periodo sarà caratterizzato da una fase iniziale decisamente perturbata con piogge anche intense tra venerdì 18 e domenica 20 dicembre, seguita da un calo termico e da una maggiore variabilità nei giorni successivi.",
+    "short_term": "Giovedì 17 dicembre il tempo sarà prevalentemente stabile con temperature massime intorno a 12 gradi e deboli piogge occasionali. A partire da venerdì 18 e fino a domenica 20 dicembre assisteremo a un peggioramento marcato, con piogge diffuse e localmente abbondanti, in particolare nella giornata di domenica quando i cumuli medi potranno superare i 30-40 millimetri e le raffiche di vento da sud potranno raggiungere i 42-48 chilometri orari. Le temperature massime si manterranno miti, oscillando tra 12 e 14 gradi, mentre le minime non scenderanno sotto gli 8-11 gradi.",
+    "medium_term": "Lunedì 21 e martedì 22 dicembre le correnti ruoteranno dai quadranti orientali, portando a un deciso calo delle temperature a tutte le quote, con valori a 850 hPa vicini o poco sopra lo zero e massime al suolo in diminuzione fino a 9-11 gradi. Permarranno condizioni di variabilità con precipitazioni residue e probabilità di pioggia ancora elevate tra il 40 e il 75 percento. Tra mercoledì 23 e giovedì 24 dicembre il tempo tenderà a stabilizzarsi temporaneamente, con ventilazione debole o moderata da nord-est e temperature massime attorno a 9-10 gradi.",
+    "long_term": "Dalla giornata di Natale, venerdì 25 dicembre, e per l'intera ultima settimana dell'anno fino a giovedì 31 dicembre, la tendenza mostra una notevole incertezza modellistica. Le temperature a 850 hPa e al suolo si manterranno su valori invernali ma senza particolari sussulti freddi, mentre la probabilità di precipitazioni si manterrà medio-bassa, oscillando generalmente tra il 10 e il 50 percento a seconda dei giorni.",
+    "reliability_level": "Media",
+    "reliability_text": "Nel breve e medio termine l'accordo tra i modelli ECMWF, AIFS e GFS è buono nel delineare la fase perturbata e la successiva flessione termica. Nel lungo termine, a partire da Natale, la forbice degli spaghetti si apre notevolmente, evidenziando una dispersione elevata tra i vari scenari e una conseguente riduzione della predicibilità.",
+    "chart_notes": [
+      "Osserva la curva nera della media degli ensemble e i picchi di pioggia nella parte bassa dei grafici di Wetterzentrale per valutare l'intensità del maltempo tra venerdì 18 e domenica 20 dicembre.",
+      "Controlla l'andamento delle isoterme a 850 hPa a partire da lunedì 21 dicembre per riscontrare visivamente il calo termico in quota.",
+      "Nota l'ampia apertura della forbice delle linee colorate nella seconda metà del grafico (dopo il 24 dicembre), chiaro indice del crescente spread e dell'incertezza modellistica nel lungo termine."
+    ]
   }
 }
