@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 18/12/2026",
-  "updated_at_utc": "2026-12-18 08:58 UTC",
-  "updated_at_display": "18/12/2026 09:58",
+  "run_ref": "Run 12Z del 18/12/2026",
+  "updated_at_utc": "2026-12-18 20:50 UTC",
+  "updated_at_display": "18/12/2026 21:50",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le colline del Chianti fiorentino si preparano a vivere un fine settimana decisamente perturbato e piovoso, seguito da un generale calo termico e da una fase successiva caratterizzata da maggiore variabilità e incertezza modellistica.",
-    "short_term": "Tra venerdì 18 e domenica 20 dicembre il tempo sarà marcatamente instabile con precipitazioni estese e frequenti, che vedranno picchi importanti soprattutto nella giornata di domenica con accumuli significativi e probabilità di pioggia al cento per cento. Le temperature al suolo oscilleranno tra minime di circa 8.6-11.3 gradi e massime intorno a 12.7-14.6 gradi, mentre a circa 1500 metri le isoterme si attesteranno intorno ai 4-5.5 gradi. I venti soffieranno moderati prevalentemente da sud con raffiche che potranno toccare i 51 km/h.",
-    "medium_term": "Lunedì 21 e martedì 22 dicembre assisteremo a un deciso calo termico, con temperature a circa 1500 metri in discesa verso 1.4-1.9 gradi e massime al suolo che non supereranno gli 11 gradi, accompagnate da precipitazioni in graduale attenuazione. Nei giorni successivi, fino a giovedì 24 dicembre, il tempo si manterrà più asciutto ma freddo, con ventilazione debole o moderata da nord-est e minime notturne al suolo in calo fino a circa 3.9-5.8 gradi.",
-    "long_term": "Dalla giornata di Natale e verso la fine di dicembre, la tendenza mostra una graduale ripresa termica accompagnata però da una forte dispersione degli scenari modellistici. Le piogge torneranno a farsi possibili in modo intermittente, sebbene con accumuli mediamente modesti e una previsibilità che si riduce sensibilmente.",
-    "reliability_level": "Media",
-    "reliability_text": "I modelli mostrano un ottimo accordo e una forbice ristretta per la fase perturbata del fine settimana e per il successivo calo termico iniziale. Tuttavia, la forbice degli spaghetti si allarga notevolmente a partire da giovedì 24 dicembre, evidenziando una divergenza crescente tra i vari scenari dei modelli ECMWF, AIFS e GFS per il periodo successivo.",
+    "summary": "Ci attende una fase iniziale decisamente perturbata e mite sulle colline del Chianti fiorentino, seguita da un progressivo calo termico e da una maggiore variabilità con ampie incertezze sul lungo termine.",
+    "short_term": "Tra venerdì 18 dicembre e domenica 20 dicembre il tempo sarà marcatamente instabile e piovoso, con precipitazioni diffuse e localmente abbondanti, in particolare nella giornata di domenica 20 dicembre quando la probabilità di pioggia toccherà il cento percento e i quantitativi medi si aggireranno intorno ai 28 millimetri. Le temperature massime si manterranno miti, oscillando tra 13 e 14 gradi, mentre le minime oscilleranno intorno ai 9-11 gradi. I venti soffieranno prevalentemente da sud e da sudest, risultando moderati con raffiche fino a 44-50 chilometri orari soprattutto nei momenti di maggiore maltempo.",
+    "medium_term": "A partire da lunedì 21 dicembre e fino a giovedì 24 dicembre assisteremo a un deciso cambio di circolazione, con un ingresso di aria più fredda che porterà le temperature minime a scendere fino a circa 4-5 gradi e le massime a fermarsi intorno ai 10 gradi. Le precipitazioni andranno rapidamente attenuandosi dopo i fenomeni di lunedì 21 dicembre, lasciando spazio a giornate più asciutte ma via via più fredde in vista della Vigilia di Natale. I venti ruoteranno dai quadranti orientali e nord-orientali, mantenendosi generalmente deboli o moderati con raffiche occasionali fino a 45 chilometri orari nella giornata di mercoledì 23 dicembre.",
+    "long_term": "Dal giorno di Natale, venerdì 25 dicembre, e proseguendo fino a venerdì 1 gennaio 2027, la tendenza modellistica mostra scenari molto frammentati. Le temperature a circa 1500 metri mostreranno una media intorno ai 2-4 gradi, ma con una dispersione degli scenari molto elevata che lascia spazio sia a ipotesi più fredde sia a rimonte miti. La probabilità di precipitazioni tornerà ad aumentare moderatamente verso la fine del periodo, pur senza segnali di passaggi perturbati particolarmente intensi.",
+    "reliability_level": "Bassa",
+    "reliability_text": "L'affidabilità è complessivamente bassa a causa della forte divergenza tra i diversi scenari dell'ensemble a partire dal medio-lungo termine. Già verso la festività natalizia la forbice nei grafici degli spaghetti a 850 hPa si allarga notevolmente, evidenziando una dispersione termica che supera i 12-16 gradi di differenza tra le opzioni più calde e quelle più fredde.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti a 850 hPa su Wetterzentrale e Meteociel, si nota chiaramente la compattezza delle linee colorate durante il picco piovoso del fine settimana e il successivo affondo freddo.",
-      "Nel pannello inferiore delle precipitazioni si può notare la densità dei picchi di pioggia attesi tra venerdì e domenica, seguiti da una lunga fase con barre di precipitazione molto basse o assenti.",
-      "La forte dispersione delle linee nel lungo termine, visibile a partire da Natale nei diagrammi ensemble, testimonia l'apertura della forbice e la conseguente incertezza sulla durata della fase mite o sulle eventuali nuove ondulazioni fredde."
+      "Osservando i diagrammi degli spaghetti per la quota di 850 hPa su Wetterzentrale, si nota chiaramente un calo termico deciso all'inizio della prossima settimana seguito, dal giorno di Natale in poi, da una clamorosa apertura della forbice tra le linee dei vari membri.",
+      "Nei grafici delle precipitazioni si può notare la curva molto accentuata e compatta nei primi giorni fino a domenica 20 dicembre, che si appiattisce drasticamente nella parte centrale della settimana per poi mostrare deboli segnali di ripresa verso la fine dell'anno.",
+      "Confrontando le isoterme a 500 hPa su Meteociel, si apprezza il transito di una saccatura più fredda all'inizio della settimana che porta i valori in quota verso i -27 gradi, prima di un nuovo graduale rialzo dei geopotenziali."
     ]
   }
 }
