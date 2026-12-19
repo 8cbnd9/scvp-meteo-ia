@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 19/12/2026",
-  "updated_at_utc": "2026-12-19 08:49 UTC",
-  "updated_at_display": "19/12/2026 09:49",
+  "run_ref": "Run 12Z del 19/12/2026",
+  "updated_at_utc": "2026-12-19 20:44 UTC",
+  "updated_at_display": "19/12/2026 21:44",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sul Chianti fiorentino si orienta verso una fase marcatamente instabile e piovosa nel fine settimana, seguita da un deciso calo termico a inizio settimana e da una successiva tendenza più incerta e mite per le festività natalizie.",
-    "short_term": "Tra sabato 19 e domenica 20 dicembre 2026 vivremo una fase di maltempo diffuso con precipitazioni intense, che vedranno medie giornaliere attorno a 28-34 mm e punte massime locali fino a circa 69 mm, accompagnate da venti moderati meridionali con raffiche che potranno toccare i 53 km/h. Le temperature al suolo si manterranno miti, con massime fino a 15 °C. Già lunedì 21 dicembre assisteremo a un brusco cambiamento: le temperature caleranno sensibilmente, con valori minimi intorno a 6-7 °C e massime attorno a 11 °C, mentre i venti ruoteranno dai quadranti orientali attenuandosi notevolmente.",
-    "medium_term": "Nel corso della settimana, tra martedì 22 e venerdì 25 dicembre 2026, il tempo tenderà a stabilizzarsi con precipitazioni in rapida attenuazione e occasionali deboli piogge. I venti soffieranno prevalentemente da nord-est con intensità debole o moderata, e le raffiche non supereranno i 45 km/h. Le temperature si manterranno su valori invernali ma senza particolari scossoni, con minime intorno a 4-6 °C e massime prossime a 9-11 °C.",
-    "long_term": "Dalla fine di dicembre e per i primi giorni di gennaio 2027, la previsione mostra un aumento dell'incertezza. Si intravede la possibilità di nuove precipitazioni intermittenti a partire da mercoledì 30 dicembre, inserite in un contesto termico relativamente stabile ma dominato da una notevole dispersione degli scenari modellistici.",
+    "summary": "Il quadro meteorologico per San Casciano in Val di Pesa mostra una fase iniziale decisamente perturbata e mite seguita da un marcato calo termico. Nello specifico, tra sabato 19 e domenica 20 dicembre 2026 vivremo piogge diffuse e temperature superiori alle medie, mentre l'inizio della prossima settimana vedrà un deciso ingresso di aria più fredda.",
+    "short_term": "Tra sabato 19 e domenica 20 dicembre 2026 il tempo sarà decisamente instabile e perturbato, con precipitazioni estese e localmente abbondanti, accompagnate da temperature massime comprese tra 13 e 15 gradi e minime attorno a 9-10 gradi. Il vento soffierà inizialmente da sud con moderata intensità e raffiche che domenica potrebbero raggiungere i 49-60 chilometri orari. Già lunedì 21 dicembre le temperature subiranno un calo sensibile con valori in quota in diminuzione e massime al suolo che non supereranno gli 11-12 gradi, mentre i venti si orienteranno dai quadranti orientali attenuandosi sensibilmente.",
+    "medium_term": "Nel corso della settimana di Natale, tra martedì 22 e giovedì 24 dicembre 2026, il tempo si stabilizzerà parzialmente con precipitazioni che andranno rapidamente esaurendendosi e probabilità di pioggia in calo sotto il trenta per cento. Le temperature si manterranno su valori invernali ma senza eccessi, con minime intorno ai 5 gradi e massime sui 10 gradi. I venti soffieranno deboli dai quadranti orientali o settentrionali, con raffiche occasionalmente moderate fino a 45 chilometri orari mercoledì. Tra venerdì 25 e sabato 26 dicembre la tendenza mostra una graduale ripresa termica in quota.",
+    "long_term": "Dalla fine di dicembre e per i primi giorni di gennaio 2027, la previsione mostra un aumento progressivo dell'incertezza tipico del lungo termine. Si profilano condizioni di variabilità con possibili nuove piogge a partire da mercoledì 30 dicembre e nei primi giorni dell'anno nuovo, sebbene la probabilità rimanga inferiore al cinquanta per cento. Le temperature al suolo dovrebbero mantenersi stabili con massime intorno ai 10 gradi e minime vicine ai 3-4 gradi.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è elevata per il fine settimana e l'inizio del peggioramento grazie all'ottimo accordo tra i modelli GFS, ECMWF e la sua variante AIFS. Tuttavia, la forbice degli spaghetti termici si allarga in modo vistoso a partire da giovedì 24 dicembre, indicando una forte dispersione degli scenari e una notevole incertezza previsionale per la seconda parte del periodo.",
+    "reliability_text": "L'affidabilità è buona per i primi giorni grazie all'ottimo accordo tra i modelli nel prevedere il passaggio perturbato e la successiva irruzione fredda. Tuttavia, la forbice degli spaghetti a 850 hPa si allarga notevolmente a partire da giovedì 24 dicembre, indicando una marcata dispersione degli scenari previsionali per la seconda metà del periodo.",
     "chart_notes": [
-      "Osserva l'ispessirsi dei picchi di precipitazione nella parte inferiore dei grafici tra sabato 19 e domenica 20 dicembre, indice del maltempo in arrivo.",
-      "Nota il netto calo della curva nera della media termica a 850 hPa tra domenica 20 e lunedì 21 dicembre, che si avvicina temporaneamente alla linea rossa della climatologia 1991-2020.",
-      "Guarda l'ampia apertura della forbice delle linee colorate (spread) nei diagrammi di Wetterzentrale a partire da giovedì 24 dicembre, segno evidente della crescente divergenza tra i vari membri dell'ensemble."
+      "Osserva l'abbassamento netto e compatto delle linee colorate degli spaghetti a 850 hPa tra domenica 20 e lunedì 21 dicembre, che evidenzia l'ingresso dell'aria fredda.",
+      "Nota il picco dei grafici delle precipitazioni nel fine settimana, seguito da una lunga fase di piattezza e stabilità nei giorni centrali.",
+      "Controlla l'ampia apertura della forbice nei diagrammi a partire da giovedì 24 dicembre, segno di una dispersione modellistica tipica del lungo termine."
     ]
   }
 }
