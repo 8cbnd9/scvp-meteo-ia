@@ -1,20 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 20/12/2026",
-  "updated_at_utc": "2026-12-20 08:52 UTC",
-  "updated_at_display": "20/12/2026 09:52",
+  "run_ref": "Run 12Z del 20/12/2026",
+  "updated_at_utc": "2026-12-20 21:02 UTC",
+  "updated_at_display": "20/12/2026 22:02",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo un avvio di settimana contrassegnato da piogge e da un sensibile calo termico, il tempo sulle colline del Chianti tenderà a stabilizzarsi con temperature vicine o leggermente sotto le medie del periodo. A partire dalla fine della settimana e per i giorni successivi, gli scenari modellistici mostrano una crescente incertezza con un aumento della probabilità di nuove precipitazioni.",
-    "short_term": "domenica 20 dicembre vedrà condizioni di tempo perturbato con piogge diffuse e abbondanti, accompagnate da temperature massime fino a 14 gradi e ventilazione moderata da sud con raffiche che potranno toccare i 59 km/h. Tra lunedì 21 e martedì 22 dicembre assisteremo a un deciso ingresso di aria più fredda, con temperature a circa 1500 metri in calo fino a circa 1 grado e massime al suolo intorno ai 10 o 11 gradi; le piogge tenderanno rapidamente a esaurirsi nel corso di martedì, con venti deboli dai quadranti orientali e raffiche non superiori a 30 km/h.",
-    "medium_term": "Tra mercoledì 23 e venerdì 25 dicembre il contesto meteorologico si manterrà stabile e asciutto su San Casciano in Val di Pesa, con cielo sereno o poco nuvoloso. Le temperature minime scenderanno fino a 3 gradi, mentre le massime si attesteranno attorno ai 10 o 11 gradi. I venti soffieranno deboli da nord-est, con locali lievi rinforzi fino a 44 km/h nella giornata di mercoledì. Durante il fine settimana, tra sabato 26 e domenica 27 dicembre, inizierà a profilarsi un aumento della nuvolosità e una graduale ripresa termica.",
-    "long_term": "A partire da lunedì 28 dicembre e fino a domenica 3 gennaio la previsione mostra una forte dispersione tra i vari scenari modellistici. Si prevede un generale ritorno a condizioni instabili con probabilità di precipitazioni in progressivo aumento, specie tra mercoledì 30 dicembre e i primi giorni del nuovo anno, quando le piogge potrebbero risultare più insistenti. Le temperature tenderanno a mantenersi su valori invernali, con minime attorno ai 4 o 5 gradi e massime intorno ai 10 gradi.",
-    "reliability_level": "Bassa",
-    "reliability_text": "La previsione mostra un'affidabilità buona e un'ottima convergenza tra i modelli nei primi giorni, ma la forbice degli spaghetti termici a 850 hPa si apre in modo estremamente marcato già a partire da venerdì 25 dicembre, evidenziando una divergenza importante tra i vari scenari possibili per la seconda parte del periodo.",
-    "chart_notes": "Osservando i grafici degli spaghetti, si nota chiaramente come le linee colorate dei singoli membri divergano ampiamente a partire da Natale, allontanandosi dalla linea nera della media. Nei pannelli inferiori dedicati alle precipitazioni, si può verificare la ripresa dei picchi di pioggia verso la fine della decade e l'inizio del nuovo anno, confrontando l'andamento con la linea rossa di riferimento della climatologia 1991-2020."
+    "summary": "Dopo un avvio di settimana contrassegnato da condizioni instabili e temperature in calo, le colline del Chianti si preparano a vivere un periodo natalizio inizialmente stabile e mite, seguito da una possibile nuova fase di variabilità verso la fine dell'anno.",
+    "short_term": "Nella giornata di domenica 20 dicembre 2026 il tempo sarà decisamente perturbato con precipitazioni diffuse (circa 33-38 mm di media e punte fino a 57 mm) e temperature massime ancora miti intorno a 14 gradi, accompagnate da venti meridionali con raffiche fino a 65 km/h. Già da lunedì 21 dicembre 2026 l'aria fredda comincerà a fare il suo ingresso, portando un calo termico con minime sui 6 gradi e massime intorno a 11 gradi, accompagnate da residue piogge e ventilazione in attenuazione dai quadranti sud-orientali. Tra martedì 22 e mercoledì 23 dicembre 2026 il tempo tenderà rapidamente a migliorare con ampie schiarite, cessazione dei fenomeni e valori minimi al suolo intorno a 4-5 gradi, mentre i venti ruoteranno deboli da nord-est.",
+    "medium_term": "Tra giovedì 24 e venerdì 25 dicembre 2026 le condizioni meteo rimarranno stabili e asciutte su tutto il territorio comunale di San Casciano in Val di Pesa, con cieli in prevalenza sereni o poco nuvolosi. Le temperature diurne tenderanno a risalire gradualmente portandosi su valori massimi prossimi ai 10-12 gradi nel giorno di Natale, mentre le minime notturne scenderanno fino a circa 2-3 gradi a causa del rasserenamento dei cieli, con regimi di debole ventilazione da nord-est.",
+    "long_term": "La tendenza per la seconda metà del periodo mostra una graduale ripresa dell'instabilità atmosferica. Intorno a domenica 27 dicembre 2026 e nei giorni successivi fino a Capodanno, i modelli evidenziano un aumento della probabilità di precipitazioni e un generale calo termico in quota, con temperature a ottocento metri che torneranno a scendere verso lo zero o leggermente al di sotto, preannunciando un clima più tipicamente invernale per l'inizio del nuovo anno.",
+    "reliability_level": "Media",
+    "reliability_text": "Nel breve e medio termine i modelli mostrano un ottimo accordo nel delineare il calo termico iniziale seguito dall'alta pressione natalizia. Tuttavia, la forbice degli spaghetti a ottocento metri si allarga notevolmente a partire da giovedì 24 dicembre 2026, indicando una marcata incertezza sulla durata della fase mite e sull'effettiva entità del successivo peggioramento di fine anno.",
+    "chart_notes": [
+      "Osserva la linea nera della media degli scenari nei grafici di Wetterzentrale per notare il picco termico positivo attorno a Natale seguito da una graduale discesa delle curve verso fine mese.",
+      "Controlla il pannello inferiore delle precipitazioni su Meteociel per individuare la comparsa dei picchi di pioggia e dei simboli di rischio neve a partire dal 28-30 dicembre.",
+      "Verifica l'ampiezza della forbice formata dalle linee colorate degli spaghetti a 850 hPa: un'elevata dispersione nel lungo termine testimonia la crescente incertezza modellistica."
+    ]
   }
 }
