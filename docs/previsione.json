@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 21/12/2026",
-  "updated_at_utc": "2026-12-21 09:11 UTC",
-  "updated_at_display": "21/12/2026 10:11",
+  "run_ref": "Run 12Z del 21/12/2026",
+  "updated_at_utc": "2026-12-21 20:52 UTC",
+  "updated_at_display": "21/12/2026 21:52",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "La settimana inizia all'insegna del maltempo diffuso su San Casciano in Val di Pesa, seguito da una fase stabile e insolitamente mite per il periodo natalizio. Verso la fine dell'anno si profila un nuovo cambiamento con il ritorno di piogge e un calo termico.",
-    "short_term": "Lunedì 21 dicembre 2026 si apre con cieli coperti e precipitazioni diffuse, con accumuli medi intorno ai 7 millimetri e probabilità di pioggia al 100 percento, accompagnate da ventilazione debole da sud-est con raffiche fino a 21 km/h e temperature massime vicine a 11 gradi. Tra martedì 22 e mercoledì 23 dicembre il tempo migliora decisamente con ampie schiarite, cessazione delle piogge e temperature minime in calo fino a circa 4-5 gradi, con venti deboli orientali o nord-orientali e raffiche che mercoledì potranno raggiungere i 35 km/h.",
-    "medium_term": "Nel periodo compreso tra giovedì 24 e domenica 27 dicembre le condizioni si mantengono stabili e asciutte, con cieli in prevalenza sereni o poco nuvolosi. Le temperature registreranno un marcato aumento a partire dal giorno di Natale, portando i valori massimi fino a circa 12-13 gradi e lo zero termico in quota su livelli decisamente miti per la stagione, mentre i venti soffieranno deboli da nord-est con raffiche massime contenute entro i 33 km/h.",
-    "long_term": "Tra lunedì 28 dicembre e lunedì 4 gennaio la tendenza probabilistica mostra un progressivo cedimento dell'alta pressione, con il ritorno delle piogge soprattutto attorno a mercoledì 30 e giovedì 31 dicembre, quando le probabilità di precipitazioni superano il 75 percento. Le temperature subiranno una graduale e netta diminuzione, riportandosi su valori più vicini alle medie del periodo con minime intorno a 4 gradi e massime sui 9-10 gradi.",
+    "summary": "La settimana si apre all'insegna del maltempo diffuso per poi virare verso condizioni stabili e miti nel periodo natalizio sulle colline del Chianti fiorentino. Successivamente, sul finire dell'anno, si profila un nuovo peggioramento accompagnato da un generale calo termico.",
+    "short_term": "Lunedì 21 dicembre le condizioni sono instabili con piogge diffuse, temperature al suolo comprese tra 6 e 11 gradi e ventilazione moderata da sudest con raffiche fino a 20 km/h. Tra martedì 22 e mercoledì 23 dicembre i fenomeni si esauriscono rapidamente lasciando spazio a cieli più ampi, con temperature minime in calo fino a circa 3-5 gradi e massime sui 10-11 gradi, accompagnate da deboli correnti orientali o nord-orientali.",
+    "medium_term": "Tra giovedì 24 e sabato 26 dicembre il tempo si manterrà stabile e insolitamente mite per il periodo, con temperature massime in progressivo aumento fino a toccare i 12-13 gradi in pieno giorno. I venti soffieranno deboli dai quadranti orientali e nord-orientali, con occasionali raffiche fino a 25-27 km/h, mentre le minime notturne si manterranno su valori attorno a 2-4 gradi.",
+    "long_term": "Domenica 27 e lunedì 28 dicembre si osserva un graduale aumento della nuvolosità associato a piogge sparse, che tenderanno a intensificarsi sensibilmente tra mercoledì 30 e giovedì 31 dicembre con l'arrivo di precipitazioni più consistenti. Le temperature subiranno una graduale flessione, riportandosi su valori più tipicamente invernali all'avvio del nuovo anno.",
     "reliability_level": "Media",
-    "reliability_text": "Nel breve termine l'accordo tra i modelli GFS, ECMWF e AIFS è ottimo, garantendo alta affidabilità per le piogge odierne e la successiva rimonta anticiclonica. Nel lungo termine la forbice degli spaghetti a 850 hPa si allarga notevolmente a partire da Natale, evidenziando una crescente dispersione degli scenari circa l'intensità del freddo e la tempistica esatta delle precipitazioni di fine anno.",
+    "reliability_text": "I modelli mostrano un'ottima convergenza e una forbice molto stretta per quanto riguarda il rialzo termico natalizio nei primi giorni, garantendo un'affidabilità elevata sul medio termine. La dispersione degli scenari aumenta notevolmente a partire dal 28-29 dicembre, evidenziando incertezza sulla durata e sull'esatta intensità della fase perturbata di fine anno.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti di ECMWF e AIFS, si nota chiaramente la netta impennata delle linee colorate verso l'alto tra il 25 e il 27 dicembre, che testimonia l'anomalia termica mite sopra la media climatica 1991-2020.",
-      "Nel pannello delle precipitazioni di Wetterzentrale si osservano i picchi dei singoli membri in corrispondenza del 21 dicembre e nuovamente negli ultimi giorni dell'anno, evidenziando i momenti di maggiore instabilità.",
-      "Nel diagramma di Meteociel per GFS, la curva delle isoterme a 500 hPa mostra un brusco affondo verso il basso tra il 31 dicembre e il 1 gennaio, indicando l'ingresso di aria più fredda in quota."
+      "Osserva nei grafici degli spaghetti la linea nera della media a 850 hPa che schizza nettamente al di sopra della linea rossa climatica 1991-2020 tra il 24 e il 27 dicembre, evidenziando chiaramente il picco di mitezza.",
+      "Controlla l'ampiezza della forbice formata dalle linee colorate degli ensemble: noterai come i fasci siano molto compatti nei giorni centrali della settimana e inizino ad aprirsi vistosamente a partire dal 28 dicembre.",
+      "Fai caso alla curva delle precipitazioni in fondo ai diagrammi di Wetterzentrale e Meteociel, dove i picchi verticali azzurri e verdi si concentrano nettamente nella seconda metà del periodo, indicando il ritorno delle piogge tra San Silvestro e Capodanno."
     ]
   }
 }
