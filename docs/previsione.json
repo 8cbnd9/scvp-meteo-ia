@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 20/12/2026",
-  "updated_at_utc": "2026-12-20 21:02 UTC",
-  "updated_at_display": "20/12/2026 22:02",
+  "run_ref": "Run 00Z del 21/12/2026",
+  "updated_at_utc": "2026-12-21 09:11 UTC",
+  "updated_at_display": "21/12/2026 10:11",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo un avvio di settimana contrassegnato da condizioni instabili e temperature in calo, le colline del Chianti si preparano a vivere un periodo natalizio inizialmente stabile e mite, seguito da una possibile nuova fase di variabilità verso la fine dell'anno.",
-    "short_term": "Nella giornata di domenica 20 dicembre 2026 il tempo sarà decisamente perturbato con precipitazioni diffuse (circa 33-38 mm di media e punte fino a 57 mm) e temperature massime ancora miti intorno a 14 gradi, accompagnate da venti meridionali con raffiche fino a 65 km/h. Già da lunedì 21 dicembre 2026 l'aria fredda comincerà a fare il suo ingresso, portando un calo termico con minime sui 6 gradi e massime intorno a 11 gradi, accompagnate da residue piogge e ventilazione in attenuazione dai quadranti sud-orientali. Tra martedì 22 e mercoledì 23 dicembre 2026 il tempo tenderà rapidamente a migliorare con ampie schiarite, cessazione dei fenomeni e valori minimi al suolo intorno a 4-5 gradi, mentre i venti ruoteranno deboli da nord-est.",
-    "medium_term": "Tra giovedì 24 e venerdì 25 dicembre 2026 le condizioni meteo rimarranno stabili e asciutte su tutto il territorio comunale di San Casciano in Val di Pesa, con cieli in prevalenza sereni o poco nuvolosi. Le temperature diurne tenderanno a risalire gradualmente portandosi su valori massimi prossimi ai 10-12 gradi nel giorno di Natale, mentre le minime notturne scenderanno fino a circa 2-3 gradi a causa del rasserenamento dei cieli, con regimi di debole ventilazione da nord-est.",
-    "long_term": "La tendenza per la seconda metà del periodo mostra una graduale ripresa dell'instabilità atmosferica. Intorno a domenica 27 dicembre 2026 e nei giorni successivi fino a Capodanno, i modelli evidenziano un aumento della probabilità di precipitazioni e un generale calo termico in quota, con temperature a ottocento metri che torneranno a scendere verso lo zero o leggermente al di sotto, preannunciando un clima più tipicamente invernale per l'inizio del nuovo anno.",
+    "summary": "La settimana inizia all'insegna del maltempo diffuso su San Casciano in Val di Pesa, seguito da una fase stabile e insolitamente mite per il periodo natalizio. Verso la fine dell'anno si profila un nuovo cambiamento con il ritorno di piogge e un calo termico.",
+    "short_term": "Lunedì 21 dicembre 2026 si apre con cieli coperti e precipitazioni diffuse, con accumuli medi intorno ai 7 millimetri e probabilità di pioggia al 100 percento, accompagnate da ventilazione debole da sud-est con raffiche fino a 21 km/h e temperature massime vicine a 11 gradi. Tra martedì 22 e mercoledì 23 dicembre il tempo migliora decisamente con ampie schiarite, cessazione delle piogge e temperature minime in calo fino a circa 4-5 gradi, con venti deboli orientali o nord-orientali e raffiche che mercoledì potranno raggiungere i 35 km/h.",
+    "medium_term": "Nel periodo compreso tra giovedì 24 e domenica 27 dicembre le condizioni si mantengono stabili e asciutte, con cieli in prevalenza sereni o poco nuvolosi. Le temperature registreranno un marcato aumento a partire dal giorno di Natale, portando i valori massimi fino a circa 12-13 gradi e lo zero termico in quota su livelli decisamente miti per la stagione, mentre i venti soffieranno deboli da nord-est con raffiche massime contenute entro i 33 km/h.",
+    "long_term": "Tra lunedì 28 dicembre e lunedì 4 gennaio la tendenza probabilistica mostra un progressivo cedimento dell'alta pressione, con il ritorno delle piogge soprattutto attorno a mercoledì 30 e giovedì 31 dicembre, quando le probabilità di precipitazioni superano il 75 percento. Le temperature subiranno una graduale e netta diminuzione, riportandosi su valori più vicini alle medie del periodo con minime intorno a 4 gradi e massime sui 9-10 gradi.",
     "reliability_level": "Media",
-    "reliability_text": "Nel breve e medio termine i modelli mostrano un ottimo accordo nel delineare il calo termico iniziale seguito dall'alta pressione natalizia. Tuttavia, la forbice degli spaghetti a ottocento metri si allarga notevolmente a partire da giovedì 24 dicembre 2026, indicando una marcata incertezza sulla durata della fase mite e sull'effettiva entità del successivo peggioramento di fine anno.",
+    "reliability_text": "Nel breve termine l'accordo tra i modelli GFS, ECMWF e AIFS è ottimo, garantendo alta affidabilità per le piogge odierne e la successiva rimonta anticiclonica. Nel lungo termine la forbice degli spaghetti a 850 hPa si allarga notevolmente a partire da Natale, evidenziando una crescente dispersione degli scenari circa l'intensità del freddo e la tempistica esatta delle precipitazioni di fine anno.",
     "chart_notes": [
-      "Osserva la linea nera della media degli scenari nei grafici di Wetterzentrale per notare il picco termico positivo attorno a Natale seguito da una graduale discesa delle curve verso fine mese.",
-      "Controlla il pannello inferiore delle precipitazioni su Meteociel per individuare la comparsa dei picchi di pioggia e dei simboli di rischio neve a partire dal 28-30 dicembre.",
-      "Verifica l'ampiezza della forbice formata dalle linee colorate degli spaghetti a 850 hPa: un'elevata dispersione nel lungo termine testimonia la crescente incertezza modellistica."
+      "Osservando i grafici degli spaghetti di ECMWF e AIFS, si nota chiaramente la netta impennata delle linee colorate verso l'alto tra il 25 e il 27 dicembre, che testimonia l'anomalia termica mite sopra la media climatica 1991-2020.",
+      "Nel pannello delle precipitazioni di Wetterzentrale si osservano i picchi dei singoli membri in corrispondenza del 21 dicembre e nuovamente negli ultimi giorni dell'anno, evidenziando i momenti di maggiore instabilità.",
+      "Nel diagramma di Meteociel per GFS, la curva delle isoterme a 500 hPa mostra un brusco affondo verso il basso tra il 31 dicembre e il 1 gennaio, indicando l'ingresso di aria più fredda in quota."
     ]
   }
 }
