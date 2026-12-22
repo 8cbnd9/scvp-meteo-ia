@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 22/12/2026",
-  "updated_at_utc": "2026-12-22 08:58 UTC",
-  "updated_at_display": "22/12/2026 09:58",
+  "run_ref": "Run 12Z del 22/12/2026",
+  "updated_at_utc": "2026-12-22 20:55 UTC",
+  "updated_at_display": "22/12/2026 21:55",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le prossime due settimane sulle colline di San Casciano in Val di Pesa vedranno una fase iniziale stabile e mite seguita da un graduale peggioramento. Tra la fine dell'anno e i primi giorni di gennaio si profila infatti un ritorno a condizioni più dinamiche e piovose, con temperature in calo verso medie più tipiche del periodo.",
-    "short_term": "Nei primi tre giorni, compresi tra martedì 22 e giovedì 24 dicembre, il tempo si manterrà stabile e asciutto. Le temperature massime oscilleranno intorno a 10-11 gradi, mentre le minime notturne scenderanno gradualmente, toccando valori vicini a 1-3 gradi giovedì mattina. I venti soffieranno deboli da est e nord-est, con raffiche occasionali fino a 20-27 chilometri orari mercoledì e giovedì.",
-    "medium_term": "Tra venerdì 25 e lunedì 28 dicembre assisteremo a un temporaneo rialzo termico nel giorno di Natale, con massime fino a 12-13 gradi e temperature in quota eccezionalmente miti per la stagione. Successivamente, tra domenica 27 e lunedì 28 dicembre, il quadro barico comincerà a cambiare con l'arrivo delle prime precipitazioni sparse e una probabilità di pioggia intorno al 23-31 percento, accompagnate da venti deboli orientali.",
-    "long_term": "Nel lungo termine, a partire da martedì 29 dicembre e fino a martedì 5 gennaio, la tendenza mostra una accentuata instabilità atmosferica. Le piogge diventeranno più probabili e consistenti soprattutto tra mercoledì 30 e giovedì 31 dicembre, con probabilità di precipitazioni superiori a un millimetro che toccheranno l'80-83 percento. Le temperature subiranno una graduale flessione, riportandosi su valori più vicini alle medie climatiche di riferimento.",
+    "summary": "Le prossime giornate sulle colline di San Casciano in Val di Pesa trascorreranno all'insegna di una temporanea rimonta termica seguita da un graduale peggioramento delle condizioni meteorologiche verso la fine del periodo. I modelli concordano su una fase stabile e mite in avvio, con un successivo aumento dell'instabilità e delle precipitazioni a cavallo tra la fine dell'anno e l'inizio del nuovo anno.",
+    "short_term": "Tra martedì 22 e giovedì 24 dicembre 2026 il tempo si manterrà stabile e asciutto. Le temperature minime al suolo oscilleranno tra 1.1 °C e 6.2 °C, mentre le massime toccheranno i 10.4-11.2 °C. I venti soffieranno deboli dai quadranti orientali o nord-orientali, con velocità massime attorno agli 8-10 km/h e raffiche occasionali fino a 26 km/h nella giornata di mercoledì.",
+    "medium_term": "Da venerdì 25 a lunedì 28 dicembre 2026 si registrerà un sensibile rialzo termico in quota con valori a 850 hPa che toccheranno i 7-8 °C a Natale, mentre le temperature al suolo oscilleranno tra massime di 10-13.5 °C e minime attorno a 3-5 °C. I venti resteranno deboli da nord-est con raffiche fino a 26 km/h. A partire da domenica 27 dicembre aumenterà la probabilità di pioggia, con accumuli medi intorno a 1.6-2.4 mm e punte massime locali fino a 18 mm.",
+    "long_term": "Da martedì 29 dicembre 2026 a martedì 5 gennaio 2027 si profila una fase decisamente più dinamica e perturbata. La probabilità di precipitazioni crescerà sensibilmente, superando il 70-80% tra il 30 e il 31 dicembre, con accumuli medi giornalieri compresi tra 3 e 11 mm e picchi potenzialmente rilevanti. Le temperature tenderanno a calare progressivamente, riportandosi su valori più vicini alle medie climatiche del periodo.",
     "reliability_level": "Media",
-    "reliability_text": "Nel breve e medio termine i modelli mostrano un buon accordo, evidenziato da una stretta compressione delle curve nei grafici spaghetti. Tuttavia, a partire dagli ultimi giorni di dicembre la forbice degli scenari a ottocento ettopascal si allarga notevolmente, indicando una maggiore incertezza sulla traiettoria esatta delle perturbazioni e sull'entità del calo termico successivo.",
+    "reliability_text": "La forbice degli spaghetti termici a 850 hPa si mantiene relativamente stretta nei primi giorni, garantendo una buona predicibilità della fase mite natalizia. Tuttavia, a partire dal medio e lungo termine, la dispersione delle linee aumenta notevolmente, evidenziando una maggiore incertezza sull'esatta traiettoria delle perturbazioni e sull'afflusso di aria più fredda.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti per la quota di ottocento ettopascal, si nota chiaramente il picco mite attorno a Natale seguito da una netta divergenza delle linee colorate.",
-      "Nel pannello inferiore dei grafici termici ed emissivi si può seguire la curva nera della media che si discosta sensibilmente dalla linea rossa della climatologia 1991-2020.",
-      "Nei diagrammi delle precipitazioni sul fondo dei grafici, si osservano i picchi verticali d'istogramma che iniziano a intensificarsi a San Casciano a ridosso degli ultimi giorni dell'anno."
+      "Osservare l'andamento della linea nera media rispetto alla curva rossa della climatologia 1991-2020 nei grafici degli ensemble per cogliere il temporaneo rialzo termico natalizio e il successivo calo.",
+      "Controllare la divergenza (apertura della forbice) delle linee colorate degli spaghetti a 850 hPa a partire dal 27-28 dicembre per valutare l'incertezza termica.",
+      "Verificare i picchi verticali nella parte inferiore dei diagrammi per monitorare la tempistica e l'intensità dei segnali di precipitazione."
     ]
   }
 }
