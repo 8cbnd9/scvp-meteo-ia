@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 23/12/2026",
-  "updated_at_utc": "2026-12-23 08:59 UTC",
-  "updated_at_display": "23/12/2026 09:59",
+  "run_ref": "Run 12Z del 23/12/2026",
+  "updated_at_utc": "2026-12-23 20:52 UTC",
+  "updated_at_display": "23/12/2026 21:52",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino vedranno una fase iniziale stabile e mite per le festività natalizie, seguita da un graduale peggioramento a partire da domenica 27 dicembre e da un'accentuata instabilità a fine anno con calo termico.",
-    "short_term": "Tra mercoledì 23 e venerdì 25 dicembre il tempo si manterrà stabile e asciutto su San Casciano in Val di Pesa, con cieli in prevalenza sereni o poco nuvolosi. Le temperature minime oscilleranno tra 0,7 °C e 4,6 °C, mentre le massime raggiungeranno valori miti fino a 12,4 °C a Natale, accompagnate da venti deboli da nord-est con raffiche fino a 26 km/h nella giornata di mercoledì.",
-    "medium_term": "Sabato 26 dicembre il tempo resterà stabile, ma da domenica 27 dicembre si profila un cambiamento con i primi fenomeni piovosi associati a una probabilità di pioggia che sale al 57% secondo il modello AIFS e precipitazioni medie intorno a 2-3 mm. Lunedì 28 e martedì 29 dicembre persisterà una variabilità con locali piogge e temperature in lieve flessione, con massime intorno a 10-11 °C e venti deboli orientali o nord-orientali.",
-    "long_term": "A partire da mercoledì 30 dicembre e fino a capodanno, i modelli concordano su una fase decisamente più perturbata e fredda, con piogge diffuse e probabilità elevate che superano il 90% tra il 31 dicembre e il 1 gennaio. Le temperature in quota e al suolo subiranno una marcata diminuzione, portando le massime intorno a 8-9 °C e aprendo a scenari invernali anche per i primi giorni di gennaio.",
+    "summary": "Il tempo sulle colline del Chianti fiorentino si manterrà inizialmente stabile e asciutto, pur con un graduale aumento termico nei giorni festivi. A partire da domenica 27 dicembre assisteremo a un peggioramento progressivo, che culminerà verso Capodanno con piogge diffuse e un sensibile calo delle temperature.",
+    "short_term": "Tra mercoledì 23 e venerdì 25 dicembre (Natale) il cielo su San Casciano in Val di Pesa si presenterà stabile e asciutto. Le temperature massime al suolo oscilleranno tra 10.8°C e 12.1°C, mentre le minime scenderanno fino a circa 0.8°C giovedì 24 dicembre. I venti soffieranno deboli dai quadranti nord-orientali, con velocità massime attorno a 10 km/h e raffiche non superiori a 24 km/h.",
+    "medium_term": "Nel fine settimana e nei giorni successivi il quadro meteorologico cambierà radicalmente. Sabato 26 dicembre il tempo sarà ancora tranquillo con massime vicine a 13.3°C, ma da domenica 27 dicembre e fino a martedì 29 dicembre aumenterà la nuvolosità con piogge sparse e probabilità di precipitazioni in crescita fino al 31-45%. I venti manterranno una moderata intensità dai quadranti orientali, con raffiche fino a 26-28 km/h. Le temperature cominceranno a flettere, portando le massime intorno a 9-11°C.",
+    "long_term": "Da mercoledì 30 dicembre e per i primi giorni di gennaio l'atmosfera si farà decisamente più instabile e perturbata. I modelli mostrano un affondo freddo in quota con temperature a 850 hPa che scenderanno vicine allo zero o leggermente al di sotto, e valori a 500 hPa fino a -29°C. Le precipitazioni diverranno probabili e localmente intense tra mercoledì 30 dicembre e venerdì 1 gennaio, con probabilità di pioggia oltre 1 mm che superano il 90% e accumuli medi giornalieri tra 6.8 mm e 12.6 mm. I modelli ECMWF, AIFS e GFS mostrano un buon accordo sull'ingresso di questa fase perturbata, sebbene la dispersione termica a lungo termine inizi ad aumentare.",
     "reliability_level": "Media",
-    "reliability_text": "Nel breve e medio termine i modelli mostrano una buona coerenza, ma l'affidabilità diminuisce sensibilmente verso San Silvestro e l'inizio dell'anno nuovo, come evidenziato dalla forte apertura della forbice nei diagrammi a spaghetti per le quote di 850 hPa e 500 hPa.",
+    "reliability_text": "L'affidabilità è buona per l'inizio del peggioramento attorno al 27-28 dicembre e per la fase perturbata di Capodanno, dove i tre modelli principali (ECMWF, AIFS e GFS) concordano sull'arrivo del maltempo e sul calo termico. La forbice degli spaghetti a 850 hPa si allarga tuttavia sensibilmente a partire dai primi giorni di gennaio, evidenziando una crescente incertezza sulla durata e sull'esatta entità del freddo e delle precipitazioni nel lungo termine.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti di ECMWF e AIFS, si nota chiaramente la linea nera della media degli scenari che sale verso i 7-8 °C a 850 hPa per Natale, per poi flettere bruscamente verso il basso a fine anno.",
-      "Nei diagrammi di Meteociel per GFS, si può notare l'abbassamento marcato delle isoterme a 500 hPa sotto i -25 °C in coincidenza con l'aumento dei picchi di precipitazione tra il 30 e il 31 dicembre.",
-      "La linea rossa della climatologia 1991-2-20 su Wetterzentrale evidenzia come le temperature in quota si manterranno prima sopra la norma e poi si riallineeranno o scenderanno al di sotto dei valori medi storici all'avvio del nuovo anno."
+      "Osserva nei grafici degli spaghetti ECMWF e AIFS l'andamento della linea nera della media rispetto alla linea rossa della climatologia 1991-2020: noterai un primo picco mite attorno a Natale seguito da un deciso calo termico sotto la media climatologica verso Capodanno.",
+      "Controlla le curve delle precipitazioni in fondo ai grafici di Wetterzentrale e Meteociel: i picchi verticali di colore verde e azzurro in corrispondenza del 30 e 31 dicembre evidenziano chiaramente la fase di maltempo più intenso.",
+      "Nei diagrammi di Meteociel a 500 hPa, osserva il crollo delle isoterme in quota a partire da fine anno, segno di un ingresso d'aria decisamente più fredda e instabile."
     ]
   }
 }
