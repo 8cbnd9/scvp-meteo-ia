@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 25/12/2026",
-  "updated_at_utc": "2026-12-25 08:57 UTC",
-  "updated_at_display": "25/12/2026 09:57",
+  "run_ref": "Run 12Z del 25/12/2026",
+  "updated_at_utc": "2026-12-25 20:48 UTC",
+  "updated_at_display": "25/12/2026 21:48",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si manterrà inizialmente stabile e asciutto, per poi lasciare spazio a un peggioramento deciso a cavallo tra San Silvestro e Capodanno, con piogge anche abbondanti e un generale calo termico.",
-    "short_term": "Tra venerdì 25 e sabato 26 dicembre il tempo sarà stabile e asciutto, con cieli sereni o poco nuvolosi e temperature massime attorno ai dodici gradi, accompagnate da ventilazione debole dai quadranti nord-orientali e raffiche fino a ventiquattro chilometri orari. Domenica 27 dicembre assisteremo a un aumento della nuvolosità con deboli piogge sparse, probabilità di precipitazioni intorno al sessanta per cento secondo GFS e temperature in lieve calo nei valori massimi.",
-    "medium_term": "Nei giorni tra lunedì 28 e martedì 29 dicembre le condizioni si manterranno relativamente stabili con schiarite alternate a nubi sparse e ventilazione debole. Un cambiamento marcato è atteso tra mercoledì 30 e giovedì 31 dicembre, quando una perturbazione porterà precipitazioni diffuse e localmente intense, con accumuli medi significativi e probabilità di pioggia vicine al cento per cento. Le temperature subiranno una flessione, con massime intorno agli undici gradi e minime sui sette gradi, e venti moderati da sud e sud-est con raffiche fino a quarantacinque chilometri orari.",
-    "long_term": "Nel periodo compreso tra venerdì 1 e venerdì 8 gennaio la tendenza mostra una spiccata variabilità atmosferica. Proseguiranno probabilmente condizioni instabili nei primi giorni dell'anno con piogge residue, mentre le temperature a quota di riferimento subiranno una temporanea diminuzione per poi riportarsi gradualmente su valori vicini alle medie climatiche del periodo. I modelli concordano su una fase iniziale perturbata, seguita da un aumento dell'incertezza sul lungo termine.",
+    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino si mantengono stabili e miti nel breve termine, per poi lasciare spazio a un peggioramento marcato e più freddo a cavallo tra la fine dell'anno e l'inizio del nuovo anno. L'analisi degli ensemble mostra una buona concordanza iniziale dei modelli, seguita da una forte dispersione degli scenari sul lungo periodo.",
+    "short_term": "Venerdì 25 e sabato 26 dicembre il tempo sarà stabile e asciutto su San Casciano, con massime comprese tra 11 e 13 gradi e minime attorno a 2-4 gradi. Domenica 27 dicembre assisteremo a un aumento della nuvolosità con probabilità di pioggia in salita al 45 percento e accumuli medi attorno a 2 millimetri, accompagnati da venti moderati da est con raffiche fino a 36 km/h. Tra lunedì 28 e martedì 29 dicembre il tempo tenderà a rasserenarsi temporaneamente, con temperature massime intorno a 10 gradi e venti deboli orientali.",
+    "medium_term": "Mercoledì 30 dicembre le nubi torneranno a intensificarsi, portando piogge diffuse con una probabilità di precipitazione che sale al 97 percento e accumuli medi di 6 millimetri. Tra giovedì 31 dicembre e venerdì 1 gennaio il peggioramento entrerà nel vivo con piogge anche abbondanti, stimate in circa 17 millimetri giornalieri a San Silvestro e 7-8 millimetri a Capodanno, accompagnate da un deciso calo termico e venti meridionali che soffieranno con raffiche fino a 47 km/h.",
+    "long_term": "A partire dal fine settimana del 2 e 3 gennaio e per i giorni successivi fino all'8 gennaio, i modelli mostrano una tendenza a condizioni mediamente instabili e più fredde in quota, con temperature a circa 1500 metri che oscilleranno attorno a zero o leggermente sotto zero. La probabilità di precipitazioni rimarrà attiva, ma l'affidabilità si ridurrà notevolmente a causa della forte divergenza tra i vari scenari modellistici.",
     "reliability_level": "Media",
-    "reliability_text": "La previsione gode di buona affidabilità per i primi tre-quattro giorni grazie a una buona convergenza tra i modelli GFS, ECMWF e AIFS. L'affidabilità diminuisce sensibilmente a partire da Capodanno e nel lungo termine, dove la forbice degli spaghetti termici si apre notevolmente, evidenziando una maggiore dispersione degli scenari possibili.",
+    "reliability_text": "L'affidabilità è buona per la prima metà del periodo, grazie all'ottimo accordo tra i modelli ECMWF, AIFS e GFS sul peggioramento di fine anno. La forbice tra gli spaghetti si apre drasticamente a partire dai primi giorni di gennaio, evidenziando un'alta incertezza sulla durata del freddo e sull'effettiva entità delle precipitazioni nel lungo termine.",
     "chart_notes": [
-      "Osservando i grafici degli spaghetti, si nota chiaramente come le linee dei singoli membri rimangano raccolte e vicine fino al 29 dicembre, per poi divergere marcatamente a partire da Capodanno.",
-      "Nel pannello inferiore dei grafici si può notare il picco pronunciato delle barrette verticali delle precipitazioni attorno al 31 dicembre, che conferma visivamente il momento più piovoso della perturbazione.",
-      "La linea nera della media degli scenari si posiziona inizialmente al di sopra della linea rossa climatica di riferimento, per poi intersecarla e portarsi temporaneamente al di sotto nei primi giorni di gennaio."
+      "Osserva la curva nera della media degli ensemble nei grafici di Wetterzentrale per notare il brusco calo termico previsto tra il 30 e il 31 dicembre.",
+      "Controlla i picchi verticali delle linee colorate nella sezione inferiore dei diagrammi di Meteociel e Wetterzentrale per valutare l'intensità delle precipitazioni attese a San Silvestro.",
+      "Nota l'ampia apertura a ventaglio delle linee colorate (forbice) a partire dai primi giorni di gennaio, che riflette l'aumento della dispersione e la conseguente diminuzione della prevedibilità a lungo termine."
     ]
   }
 }
