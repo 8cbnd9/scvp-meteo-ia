@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 24/12/2026",
-  "updated_at_utc": "2026-12-24 20:51 UTC",
-  "updated_at_display": "24/12/2026 21:51",
+  "run_ref": "Run 00Z del 25/12/2026",
+  "updated_at_utc": "2026-12-25 08:57 UTC",
+  "updated_at_display": "25/12/2026 09:57",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteorologiche su San Casciano in Val di Pesa vedranno una fase iniziale stabile e mite, seguita da un graduale peggioramento a partire dal fine settimana e da un deciso calo termico con maltempo più organizzato a cavallo del Capodanno.",
-    "short_term": "Tra giovedì 24 e sabato 26 dicembre il tempo si manterrà stabile e asciutto sulle colline del Chianti, con cieli in prevalenza sereni o poco nuvolosi. Le temperature minime al suolo oscilleranno tra 0 e 5 gradi, mentre le massime saliranno fino a 10-13 gradi. I venti soffieranno deboli dai quadranti orientali o nord-orientali, con raffiche occasionali fino a 27 chilometri orari nella giornata di sabato.",
-    "medium_term": "Domenica 27 dicembre si inizierà a intravedere un aumento della nuvolosità con le prime piogge sparse, la cui probabilità salirà fino al 35 percento e accumuli medi attorno a 1-2 millimetri. Tra lunedì 28 e martedì 29 dicembre il tempo resterà variabile con locali piovaschi e temperature in lieve flessione, mentre mercoledì 30 dicembre si profila un peggioramento più deciso con piogge diffuse e probabilità di precipitazione oltre il 90 percento.",
-    "long_term": "Nella prima settimana di gennaio la tendenza modellistica mostra scenari marcatamente più freddi e instabili, con isoterme in quota in forte calo e temperature a 850 hPa che si porteranno attorno a zero o sotto zero. Sono attese precipitazioni frequenti, anche a carattere di rovescio, con un contesto termico invernale e valori massimi al suolo che faticheranno a superare i 7-10 gradi.",
+    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si manterrà inizialmente stabile e asciutto, per poi lasciare spazio a un peggioramento deciso a cavallo tra San Silvestro e Capodanno, con piogge anche abbondanti e un generale calo termico.",
+    "short_term": "Tra venerdì 25 e sabato 26 dicembre il tempo sarà stabile e asciutto, con cieli sereni o poco nuvolosi e temperature massime attorno ai dodici gradi, accompagnate da ventilazione debole dai quadranti nord-orientali e raffiche fino a ventiquattro chilometri orari. Domenica 27 dicembre assisteremo a un aumento della nuvolosità con deboli piogge sparse, probabilità di precipitazioni intorno al sessanta per cento secondo GFS e temperature in lieve calo nei valori massimi.",
+    "medium_term": "Nei giorni tra lunedì 28 e martedì 29 dicembre le condizioni si manterranno relativamente stabili con schiarite alternate a nubi sparse e ventilazione debole. Un cambiamento marcato è atteso tra mercoledì 30 e giovedì 31 dicembre, quando una perturbazione porterà precipitazioni diffuse e localmente intense, con accumuli medi significativi e probabilità di pioggia vicine al cento per cento. Le temperature subiranno una flessione, con massime intorno agli undici gradi e minime sui sette gradi, e venti moderati da sud e sud-est con raffiche fino a quarantacinque chilometri orari.",
+    "long_term": "Nel periodo compreso tra venerdì 1 e venerdì 8 gennaio la tendenza mostra una spiccata variabilità atmosferica. Proseguiranno probabilmente condizioni instabili nei primi giorni dell'anno con piogge residue, mentre le temperature a quota di riferimento subiranno una temporanea diminuzione per poi riportarsi gradualmente su valori vicini alle medie climatiche del periodo. I modelli concordano su una fase iniziale perturbata, seguita da un aumento dell'incertezza sul lungo termine.",
     "reliability_level": "Media",
-    "reliability_text": "Nel breve e medio termine la previsione gode di una discreta coerenza tra i modelli GFS, ECMWF e AIFS, con una forbice degli spaghetti ancora ristretta. Tuttavia, man mano che ci si avvicina a Capodanno e all'inizio di gennaio, la dispersione degli scenari aumenta notevolmente, evidenziando una maggiore incertezza sull'intensità e sulla durata dell'irruzione fredda.",
+    "reliability_text": "La previsione gode di buona affidabilità per i primi tre-quattro giorni grazie a una buona convergenza tra i modelli GFS, ECMWF e AIFS. L'affidabilità diminuisce sensibilmente a partire da Capodanno e nel lungo termine, dove la forbice degli spaghetti termici si apre notevolmente, evidenziando una maggiore dispersione degli scenari possibili.",
     "chart_notes": [
-      "Osserva nei grafici degli spaghetti di ECMWF e AIFS come le linee colorate a 850 hPa si mantengano compatte nei primi giorni per poi divergere sensibilmente dopo il 29 dicembre.",
-      "Controlla la curva nera della media degli ensemble e le stanghette delle precipitazioni in basso, che mostrano un picco marcato di pioggia tra mercoledì 30 e giovedì 31 dicembre.",
-      "Nel diagramma di GFS su Meteociel, nota il brusco crollo della linea rossa a 500 hPa a cavallo di Capodanno, indicativo dell'ingresso di aria decisamente più fredda in quota."
+      "Osservando i grafici degli spaghetti, si nota chiaramente come le linee dei singoli membri rimangano raccolte e vicine fino al 29 dicembre, per poi divergere marcatamente a partire da Capodanno.",
+      "Nel pannello inferiore dei grafici si può notare il picco pronunciato delle barrette verticali delle precipitazioni attorno al 31 dicembre, che conferma visivamente il momento più piovoso della perturbazione.",
+      "La linea nera della media degli scenari si posiziona inizialmente al di sopra della linea rossa climatica di riferimento, per poi intersecarla e portarsi temporaneamente al di sotto nei primi giorni di gennaio."
     ]
   }
 }
