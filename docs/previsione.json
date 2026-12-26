@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 26/12/2026",
-  "updated_at_utc": "2026-12-26 08:52 UTC",
-  "updated_at_display": "26/12/2026 09:52",
+  "run_ref": "Run 12Z del 26/12/2026",
+  "updated_at_utc": "2026-12-26 20:45 UTC",
+  "updated_at_display": "26/12/2026 21:45",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si orienta verso un deciso peggioramento a cavallo di Capodanno, con piogge anche abbondanti e un calo termico generale. L'evoluzione a lungo termine mostra tuttavia una marcata incertezza modellistica.",
-    "short_term": "Tra sabato 26 e lunedì 28 dicembre le condizioni si manterranno inizialmente stabili e asciutte, con temperature massime comprese tra 9 e 13 gradi e minime attorno a 3 o 5 gradi. Domenica 27 dicembre si registrerà un modesto passaggio nuvoloso con deboli piogge sparse, accompagnato da ventilazione debole o moderata da nord-est con raffiche fino a 34 chilometri orari. Martedì 29 dicembre il tempo tornerà tranquillo con venti deboli orientali.",
-    "medium_term": "Mercoledì 30 dicembre si profila un primo peggioramento con piogge in intensificazione e probabilità di precipitazioni superiori al novanta percento. Il momento clou del maltempo è atteso tra giovedì 31 dicembre e venerdì 1 gennaio, quando le temperature a ottocento ettopascal scenderanno sotto lo zero e le precipitazioni diverranno consistenti, con picchi pluviometrici giornalieri che potranno superare i trenta millimetri e forti raffiche di vento meridionali fino a cinquantuno chilometri orari. Nel fine settimana successivo, tra sabato 2 e domenica 3 gennaio, il tempo rimarrà instabile con rovesci frequenti e un clima decisamente più invernale.",
-    "long_term": "A partire da lunedì 4 gennaio e fino a sabato 9 gennaio, i modelli aprono a scenari molto differenti. La media degli ensemble indica una graduale ripresa termica in quota, ma la dispersione dei tracciati è estremamente ampia, suggerendo una fase dai contorni ancora poco definiti e senza una tendenza barica univoca.",
-    "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per la perturbazione di Capodanno, dove i modelli mostrano un ottimo accordo sull'affondo depressionario e sul calo termico. La forbice degli spaghetti si apre tuttavia in modo netto già dal fine settimana e diventa apertamente caotica nella seconda settimana, evidenziando una bassa predicibilità sul lungo periodo.",
+    "summary": "Le condizioni meteorologiche sulle colline di San Casciano in Val di Pesa si mantengono stabili in avvio, ma volgono verso un peggioramento marcato e perturbato a cavallo tra la fine dell'anno e l'inizio del nuovo anno. Successivamente, la tendenza mostra scenari molto incerti e aperti a diverse evoluzioni termiche.",
+    "short_term": "Nel corso di sabato 26 e domenica 27 dicembre il tempo si manterrà asciutto o con isolate e deboli pioviggini domenicali, accompagnate da ventilazione debole o moderata da nord-est con raffiche fino a circa 30 km/h. Lunedì 28 e martedì 29 dicembre prevarrà la stabilità con cieli sereni o poco nuvolosi e venti deboli di direzione variabile, mentre le temperature massime si manterranno attorno ai 10-13 gradi e le minime scenderanno localmente verso i 2-3 gradi.",
+    "medium_term": "Mercoledì 30 dicembre si assisterà a un rapido aumento della nuvolosità con le prime piogge diffuse, che diverranno decisamente più intense e insistenti tra giovedì 31 dicembre e venerdì 1 gennaio, con accumuli localmente significativi e probabilità di precipitazione che toccheranno il cento per cento. I venti ruoteranno dai quadranti meridionali, risultando moderati con raffiche fino a 50 km/h nella giornata di giovedì, mentre le temperature subiranno un calo nei valori in quota con lo zero termico in flessione.",
+    "long_term": "Nel corso della prima decade di gennaio la tendenza probabilistica mostra un quadro estremamente frammentato e incerto. Gli scenari modellistici oscillano tra flussi miti occidentali e possibili irruzioni di aria più fredda da est, con temperature a ottocento ettopascal che potrebbero variare da valori sotto zero fino a superare i dieci gradi e probabilità di pioggia che rimangono costantemente presenti ma fluttuanti.",
+    "reliability_level": "Bassa",
+    "reliability_text": "La forbice degli spaghetti si apre drasticamente già a partire dai primi giorni di gennaio, evidenziando una dispersione molto elevata tra i diversi scenari dell'ensemble. L'accordo tra i modelli principali diminuisce notevolmente sul medio-lungo termine, rendendo impossibile stabilire con precisione la rotta barica successiva.",
     "chart_notes": [
-      "Osserva nei grafici di Wetterzentrale per ECMWF e AIFS la stretta convergenza delle linee colorate fino a Capodanno, seguita da una vistosa apertura a ventaglio della forbice nei giorni successivi.",
-      "Controlla nel diagramma di Meteociel per GFS il brusco crollo delle isoterme a ottocento e cinquecento ettopascal in concomitanza con la curva dei picchi di precipitazione attorno al trentuno dicembre.",
-      "Verifica la linea della media degli scenari rispetto alla climatologia trentennale rossa, che evidenzia il passaggio da valori sopra la norma a un regime termico temporaneamente sottomedia."
+      "Osserva la curva nera della media degli ensemble e l'enorme diramazione delle linee colorate (la forbice) a partire dal primo gennaio nei grafici di Wetterzentrale per cogliere l'incertezza termica.",
+      "Controlla i picchi delle barrette verticali nel pannello inferiore dei grafici per valutare la distribuzione temporale e l'intensità dei picchi di precipitazione previsti.",
+      "Verifica nei diagrammi di Meteociel l'andamento delle isoterme a cinquecento ettopascal, notando il calo marcato in corrispondenza del capodanno e la successiva divergenza delle curve."
     ]
   }
 }
