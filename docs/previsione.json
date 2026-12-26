@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 25/12/2026",
-  "updated_at_utc": "2026-12-25 20:48 UTC",
-  "updated_at_display": "25/12/2026 21:48",
+  "run_ref": "Run 00Z del 26/12/2026",
+  "updated_at_utc": "2026-12-26 08:52 UTC",
+  "updated_at_display": "26/12/2026 09:52",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Le condizioni meteo sulle colline del Chianti fiorentino si mantengono stabili e miti nel breve termine, per poi lasciare spazio a un peggioramento marcato e più freddo a cavallo tra la fine dell'anno e l'inizio del nuovo anno. L'analisi degli ensemble mostra una buona concordanza iniziale dei modelli, seguita da una forte dispersione degli scenari sul lungo periodo.",
-    "short_term": "Venerdì 25 e sabato 26 dicembre il tempo sarà stabile e asciutto su San Casciano, con massime comprese tra 11 e 13 gradi e minime attorno a 2-4 gradi. Domenica 27 dicembre assisteremo a un aumento della nuvolosità con probabilità di pioggia in salita al 45 percento e accumuli medi attorno a 2 millimetri, accompagnati da venti moderati da est con raffiche fino a 36 km/h. Tra lunedì 28 e martedì 29 dicembre il tempo tenderà a rasserenarsi temporaneamente, con temperature massime intorno a 10 gradi e venti deboli orientali.",
-    "medium_term": "Mercoledì 30 dicembre le nubi torneranno a intensificarsi, portando piogge diffuse con una probabilità di precipitazione che sale al 97 percento e accumuli medi di 6 millimetri. Tra giovedì 31 dicembre e venerdì 1 gennaio il peggioramento entrerà nel vivo con piogge anche abbondanti, stimate in circa 17 millimetri giornalieri a San Silvestro e 7-8 millimetri a Capodanno, accompagnate da un deciso calo termico e venti meridionali che soffieranno con raffiche fino a 47 km/h.",
-    "long_term": "A partire dal fine settimana del 2 e 3 gennaio e per i giorni successivi fino all'8 gennaio, i modelli mostrano una tendenza a condizioni mediamente instabili e più fredde in quota, con temperature a circa 1500 metri che oscilleranno attorno a zero o leggermente sotto zero. La probabilità di precipitazioni rimarrà attiva, ma l'affidabilità si ridurrà notevolmente a causa della forte divergenza tra i vari scenari modellistici.",
+    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si orienta verso un deciso peggioramento a cavallo di Capodanno, con piogge anche abbondanti e un calo termico generale. L'evoluzione a lungo termine mostra tuttavia una marcata incertezza modellistica.",
+    "short_term": "Tra sabato 26 e lunedì 28 dicembre le condizioni si manterranno inizialmente stabili e asciutte, con temperature massime comprese tra 9 e 13 gradi e minime attorno a 3 o 5 gradi. Domenica 27 dicembre si registrerà un modesto passaggio nuvoloso con deboli piogge sparse, accompagnato da ventilazione debole o moderata da nord-est con raffiche fino a 34 chilometri orari. Martedì 29 dicembre il tempo tornerà tranquillo con venti deboli orientali.",
+    "medium_term": "Mercoledì 30 dicembre si profila un primo peggioramento con piogge in intensificazione e probabilità di precipitazioni superiori al novanta percento. Il momento clou del maltempo è atteso tra giovedì 31 dicembre e venerdì 1 gennaio, quando le temperature a ottocento ettopascal scenderanno sotto lo zero e le precipitazioni diverranno consistenti, con picchi pluviometrici giornalieri che potranno superare i trenta millimetri e forti raffiche di vento meridionali fino a cinquantuno chilometri orari. Nel fine settimana successivo, tra sabato 2 e domenica 3 gennaio, il tempo rimarrà instabile con rovesci frequenti e un clima decisamente più invernale.",
+    "long_term": "A partire da lunedì 4 gennaio e fino a sabato 9 gennaio, i modelli aprono a scenari molto differenti. La media degli ensemble indica una graduale ripresa termica in quota, ma la dispersione dei tracciati è estremamente ampia, suggerendo una fase dai contorni ancora poco definiti e senza una tendenza barica univoca.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per la prima metà del periodo, grazie all'ottimo accordo tra i modelli ECMWF, AIFS e GFS sul peggioramento di fine anno. La forbice tra gli spaghetti si apre drasticamente a partire dai primi giorni di gennaio, evidenziando un'alta incertezza sulla durata del freddo e sull'effettiva entità delle precipitazioni nel lungo termine.",
+    "reliability_text": "L'affidabilità è buona per la perturbazione di Capodanno, dove i modelli mostrano un ottimo accordo sull'affondo depressionario e sul calo termico. La forbice degli spaghetti si apre tuttavia in modo netto già dal fine settimana e diventa apertamente caotica nella seconda settimana, evidenziando una bassa predicibilità sul lungo periodo.",
     "chart_notes": [
-      "Osserva la curva nera della media degli ensemble nei grafici di Wetterzentrale per notare il brusco calo termico previsto tra il 30 e il 31 dicembre.",
-      "Controlla i picchi verticali delle linee colorate nella sezione inferiore dei diagrammi di Meteociel e Wetterzentrale per valutare l'intensità delle precipitazioni attese a San Silvestro.",
-      "Nota l'ampia apertura a ventaglio delle linee colorate (forbice) a partire dai primi giorni di gennaio, che riflette l'aumento della dispersione e la conseguente diminuzione della prevedibilità a lungo termine."
+      "Osserva nei grafici di Wetterzentrale per ECMWF e AIFS la stretta convergenza delle linee colorate fino a Capodanno, seguita da una vistosa apertura a ventaglio della forbice nei giorni successivi.",
+      "Controlla nel diagramma di Meteociel per GFS il brusco crollo delle isoterme a ottocento e cinquecento ettopascal in concomitanza con la curva dei picchi di precipitazione attorno al trentuno dicembre.",
+      "Verifica la linea della media degli scenari rispetto alla climatologia trentennale rossa, che evidenzia il passaggio da valori sopra la norma a un regime termico temporaneamente sottomedia."
     ]
   }
 }
