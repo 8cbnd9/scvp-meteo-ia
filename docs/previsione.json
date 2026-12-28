@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 28/12/2026",
-  "updated_at_utc": "2026-12-28 09:14 UTC",
-  "updated_at_display": "28/12/2026 10:14",
+  "run_ref": "Run 12Z del 28/12/2026",
+  "updated_at_utc": "2026-12-28 20:51 UTC",
+  "updated_at_display": "28/12/2026 21:51",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo un inizio di settimana stabile e piuttosto mite per le colline del Chianti, ci attende una fase marcatamente instabile e piovosa a cavallo di Capodanno, seguita da un deciso calo termico nei primi giorni di gennaio.",
-    "short_term": "Tra lunedì 28 e martedì 29 dicembre il tempo si manterrà stabile e asciutto su San Casciano, con cieli in prevalenza sereni o poco nuvolosi e temperature massime attorno ai 10-11 gradi, accompagnate da venti deboli orientali. Mercoledì 30 dicembre assisteremo a un graduale aumento della nuvolosità, preludio all'arrivo delle prime piogge con una probabilità che sale rapidamente all'86% e venti moderati da sud-est.",
-    "medium_term": "Giovedì 31 dicembre, giorno di San Silvestro, il maltempo entrerà nel vivo con piogge diffuse e moderate, temperature massime fino a 13 gradi e raffiche di vento meridionali che potranno toccare i 50-53 km/h. Tra venerdì 1 e sabato 2 gennaio l'instabilità insisterà con precipitazioni anche consistenti, specie sabato quando la media modellistica indica accumuli significativi e un calo delle temperature in quota, con venti moderati sempre dai quadranti meridionali.",
-    "long_term": "A partire da domenica 3 gennaio e per tutta la prima settimana del mese, la tendenza mostra una graduale flessione delle temperature verso valori più invernali, con minime notturne al suolo che potranno scendere vicine allo zero o leggermente al di sotto. Il quadro barico rimarrà tuttavia estremamente incerto, con una marcata dispersione degli scenari modellistici che non esclude del tutto nuove fasi perturbate alternate a pause più asciutte.",
+    "summary": "La settimana si apre in modo stabile e relativamente mite su San Casciano in Val di Pesa, ma il quadro meteorologico è destinato a cambiare radicalmente a cavallo di Capodanno. Ci attende infatti una fase decisamente più instabile, caratterizzata da piogge diffuse, un calo termico e condizioni via via più invernali nei primi giorni del nuovo anno.",
+    "short_term": "Tra lunedì 28 e martedì 29 dicembre il tempo si manterrà asciutto e stabile, con cieli in prevalenza sereni o poco nuvolosi e temperature massime che oscilleranno tra gli 11°C e i 12°C, mentre le minime scenderanno localmente fino a 1°C o 2°C nelle valli. I venti soffieranno deboli da est e sud-est con raffiche fino a 20-30 km/h. Mercoledì 30 dicembre assisteremo a un progressivo aumento della nuvolosità, seguito da piogge deboli o moderate nel corso della giornata, con temperature massime in lieve calo intorno ai 9°C-10°C e probabilità di pioggia superiore all'80%.",
+    "medium_term": "La fase centrale della settimana vedrà un peggioramento marcato: tra giovedì 31 dicembre e venerdì 1 gennaio le precipitazioni si faranno più insistenti, con accumuli significativi e probabilità di pioggia oltre il 95%, accompagnate da venti moderati meridionali e raffiche che potranno toccare i 50-54 km/h a Capodanno. Le temperature massime rimarranno miti giovedì attorno a 12°C-13°C, per poi subire un deciso calo termico venerdì con valori massimi non oltre gli 11°C. Nel fine settimana, tra sabato 2 e domenica 3 gennaio, l'instabilità persisterà con piogge a tratti abbondanti e un ulteriore afflusso di aria più fredda in quota.",
+    "long_term": "A partire da lunedì 4 gennaio e per l'intera seconda settimana di gennaio, i modelli indicano una graduale attenuazione dei fenomeni più intensi, sebbene il tempo rimanga a tratti variabile. Le temperature si manterranno su stampo invernale, con valori minimi al suolo spesso compresi tra 1°C e 3°C e massime intorno a 7°C-9°C. Non si intravedono ondate di freddo estremo, ma la dispersione degli scenari aumenta notevolmente.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per il peggioramento di fine anno, confermato con concordia da tutti i modelli. A partire dai primi giorni di gennaio, invece, la forbice degli spaghetti si apre drasticamente, evidenziando una notevole divergenza tra i vari scenari circa la reale entità del freddo e la persistenza dell'instabilità.",
+    "reliability_text": "L'affidabilità è buona per le piogge di fine anno grazie a un ottimo accordo tra ECMWF, AIFS e GFS nel breve e medio termine. A partire dal lungo termine (dopo il 4-5 gennaio), la forbice degli spaghetti termici si apre in modo molto marcato, evidenziando una crescente incertezza sulla durata e sull'effettiva entità del freddo successivo.",
     "chart_notes": [
-      "Osserva la curva nera della media e le linee colorate degli spaghetti nei grafici di Wetterzentrale per notare il brusco calo termico a quota 850 hPa previsto nei primi giorni di gennaio.",
-      "Controlla il pannello inferiore dei diagrammi per visualizzare i picchi di precipitazione concentrati tra San Silvestro e il fine settimana.",
-      "Verifica l'ampiezza della forbice nei grafici Meteociel per cogliere visivamente l'aumento della dispersione e la conseguente diminuzione della prevedibilità sul lungo termine."
+      "Osserva la curva nera della media degli ensemble nei grafici di Wetterzentrale per notare il brusco crollo termico a 850 hPa a partire da Capodanno.",
+      "Controlla i picchi verticali verdi e blu nella parte inferiore dei diagrammi di Meteociel e Wetterzentrale per visualizzare i momenti di maggiore accumulo pluviometrico tra giovedì e il fine settimana.",
+      "Nota l'ampia apertura della 'forbice' formata dalle linee colorate degli spaghetti oltre i 5-6 giorni, indice dell'elevata dispersione modellistica nel lungo termine."
     ]
   }
 }
