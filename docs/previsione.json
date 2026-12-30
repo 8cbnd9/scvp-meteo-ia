@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 30/12/2026",
-  "updated_at_utc": "2026-12-30 08:59 UTC",
-  "updated_at_display": "30/12/2026 09:59",
+  "run_ref": "Run 12Z del 30/12/2026",
+  "updated_at_utc": "2026-12-30 20:53 UTC",
+  "updated_at_display": "30/12/2026 21:53",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si orienta verso un deciso peggioramento tra giovedì 31 dicembre e sabato 2 gennaio, seguito da un sensibile calo termico e da una fase più fredda nei primi giorni della prossima settimana.",
-    "short_term": "Nel breve termine, mercoledì 30 dicembre vedremo condizioni di variabilità con deboli piogge sparse e temperature massime attorno a 10 gradi, accompagnate da deboli venti da sud-est con raffiche fino a 30 km/h. Giovedì 31 dicembre, giorno di San Silvestro, il tempo peggiorerà sensibilmente con precipitazioni diffuse e più intense, temperature al suolo comprese tra 8 e 13 gradi e venti meridionali in rinforzo con raffiche fino a 60 km/h. Venerdì 1 gennaio le temperature cominceranno a calare, specie in quota, con massime intorno a 11 gradi e residue piogge in un contesto ventoso dai quadranti sud-occidentali con raffiche fino a 55 km/h.",
-    "medium_term": "Nel medio termine, sabato 2 gennaio si prevede una giornata perturbata con piogge anche abbondanti, temperature massime sui 12 gradi e venti moderati da sud-ovest con raffiche fino a circa 60 km/h. Tra domenica 3 e lunedì 4 gennaio è atteso un marcato afflusso di aria più fredda da nord-est: le temperature subiranno un crollo sensibile portando le massime intorno ai 5-9 gradi e le minime vicine allo zero o leggermente inferiori, con precipitazioni che potranno assumere carattere nevoso a quote via via più basse grazie al calo termico in quota.",
-    "long_term": "Nel lungo termine, a partire da martedì 5 gennaio e per i giorni successivi fino a metà mese, la tendenza mostra un graduale aumento della variabilità termica ma con una scarsa probabilità di precipitazioni significativi. I modelli evidenziano un'ampia dispersione degli scenari, segno di una previsione ancora incerta, sebbene la media deponga per un contesto mediamente stabile e con temperature vicine o leggermente superiori alle medie climatiche del periodo.",
+    "summary": "Nei prossimi giorni sulle colline del Chianti fiorentino assisteremo a una marcia trionfale del maltempo, con piogge anche intense e un deciso calo termico che porterà i valori su livelli pienamente invernali. La fase centrale del fine settimana vedrà precipitazioni consistenti, seguite da un afflusso di aria più fredda in quota.",
+    "short_term": "Tra mercoledì 30 e giovedì 31 dicembre 2026 il tempo andrà rapidamente deteriorandosi, con cieli coperti e l'arrivo delle prime piogge estese. Le temperature massime toccheranno i 13 gradi giovedì, accompagnate da venti moderati da sud con raffiche fino a 48 km/h su ECMWF e 61 km/h su GFS. Venerdì 1 gennaio 2027 il contesto resterà perturbato con piogge diffuse e temperature in calo, con valori minimi di 7 gradi e massime intorno agli 11 gradi, mentre i venti soffieranno da sud-ovest con raffiche fino a 48 km/h.",
+    "medium_term": "Sabato 2 gennaio 2027 la situazione peggiorerà ulteriormente con piogge forti e persistenti, che vedranno accumuli medi di circa 26 mm su ECMWF e punte massime di quasi 60 mm secondo GFS, associate a venti da sud-ovest con raffiche fino a 64 km/h. Domenica 3 gennaio 2027 la rotazione dei venti da nord porterà a un generale miglioramento ma con un marcato calo termico, portando lo zero termico in quota e le temperature al suolo a variare tra minimhe di 1-3 gradi e massime di 7-10 gradi. Tra lunedì 4 e martedì 5 gennaio 2027 il tempo tenderà a stabilizzarsi con ampie schiarite ma con clima decisamente freddo al mattino, quando le temperature minime sfioreranno lo zero e le massime non supereranno gli 8 gradi.",
+    "long_term": "A partire da mercoledì 6 gennaio 2027 e per i giorni successivi fino a metà mese, la tendenza mostra una graduale ripresa termica con temperature in quota che torneranno a salire sopra le medie del periodo. Le precipitazioni si faranno via via più scarse e occasionali, sebbene permanga una certa variabilità tipica del periodo invernale.",
     "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è buona per la fase perturbata e il successivo calo termico dei primi giorni di gennaio, grazie a una discreta convergenza tra i modelli ECMWF, AIFS e GFS. Tuttavia, la forbice degli spaghetti termici si apre notevolmente a partire dal 5-6 gennaio, indicando un'alta incertezza sull'evoluzione a lungo termine.",
+    "reliability_text": "La previsione mostra un'ottima affidabilità per le piogge intense e il calo termico del fine settimana, grazie all'ottimo accordo tra ECMWF, AIFS e GFS. Tuttavia, la forbice degli spaghetti a 850 hPa si apre notevolmente a partire da mercoledì 6 gennaio, indicando una marcata dispersione degli scenari e una notevole incertezza sulla durata e sull'intensità del successivo rialzo termico.",
     "chart_notes": [
-      "Osserva la curva nera della media degli ensemble e i singoli spaghetti nei grafici di Wetterzentrale per notare il brusco affondo delle isoterme a 850 hPa tra il 2 e il 4 gennaio.",
-      "Controlla i picchi nel pannello delle precipitazioni inferiori nei grafici di Meteociel e Wetterzentrale per individuare il momento clou delle piogge tra il 31 dicembre e il 2 gennaio.",
-      "Verifica l'ampiezza della forbice tra le linee colorate nella seconda decade di gennaio per cogliere visivamente la crescente dispersione e quindi il calo di prevedibilità sul lungo termine."
+      "Osserva la curva nera della media degli ensemble e la linea rossa della climatologia 1991-2020 nei grafici di Wetterzentrale per notare il deciso crollo delle isoterme a 850 hPa previsto tra sabato 2 e domenica 3 gennaio.",
+      "Controlla i picchi dei fasci di linee colorate nella parte bassa dei grafici di precipitazione di AIFS e ECMWF per valutare l'accumulo pluviometrico intenso atteso nel corso della giornata di sabato 2 gennaio.",
+      "Nei diagrammi Meteociel di GFS, osserva l'ampiezza della forbice delle linee a 850 hPa e 500 hPa a partire da mercoledì 6 gennaio, che testimonia la crescente dispersione modellistica e l'incertezza del lungo termine."
     ]
   }
 }
