@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 31/12/2026",
-  "updated_at_utc": "2026-12-31 08:57 UTC",
-  "updated_at_display": "31/12/2026 09:57",
+  "run_ref": "Run 12Z del 31/12/2026",
+  "updated_at_utc": "2026-12-31 20:50 UTC",
+  "updated_at_display": "31/12/2026 21:50",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Dopo un avvio d'anno mite ma movimentato e piovoso, le correnti si orienteranno verso stampo invernale con un deciso calo termico tra domenica 3 e lunedì 4 gennaio, seguito da una fase stabile e fredda.",
-    "short_term": "Giovedì 31 dicembre 2026 vedrà cieli nuvolosi con temperature massime fino a 13 gradi e piogge probabili, accompagnate da venti moderati da sud con raffiche fino a 48 km/h. Venerdì 1 gennaio 2027 il tempo si manterrà variabile con piogge sparse e temperature in lieve calo nei valori massimi, attorno a 11 gradi, mentre sabato 2 gennaio 2027 è atteso un peggioramento più marcato con precipitazioni diffuse e significativi accumuli di pioggia, con venti meridionali e raffiche fino a 52 km/h.",
-    "medium_term": "Domenica 3 gennaio 2027 l'afflusso di aria fredda da nord porterà a un deciso tracollo delle temperature, con minime intorno a 3 gradi e massime che non supereranno i 10 gradi, accompagnate da residue piogge. Tra lunedì 4 e martedì 5 gennaio 2027 il tempo migliorerà con ampie schiarite ma le temperature scenderanno sottozero di notte, con gelate diffuse e minime fino a -1 grado, mentre i venti ruoteranno dai quadranti nord-orientali mantenendosi deboli.",
-    "long_term": "A partire da mercoledì 6 gennaio 2027 e per i giorni successivi fino a giovedì 14 gennaio 2027, la tendenza mostra una graduale ripresa delle temperature termiche in quota, sebbene permanga un'elevata variabilità modellistica. Le precipitazioni resteranno scarse o assenti, con una prevalenza di giornate stabili e clima tipicamente invernale nelle ore notturne.",
+    "summary": "Le prime giornate del nuovo anno sulle colline di San Casciano in Val di Pesa saranno segnate da una spiccata dinamicità atmosferica, con precipitazioni anche consistenti e un deciso calo termico tra domenica 3 e lunedì 4 gennaio, seguito da un graduale addolcimento dei valori nella seconda settimana del mese.",
+    "short_term": "Giovedì 31 dicembre 2026 si apre con cieli coperti e piogge diffuse, accompagnate da temperature al suolo comprese tra minime di 8,3 e 9,4 gradi e massime intorno a 12,2-12,4 gradi, con venti moderati da sud e raffiche fino a 50-56 chilometri orari. Venerdì 1 gennaio 2027 vedrà un primo calo termico con minime attorno a 5,9-7,7 gradi e massime fino a 11,5 gradi, mentre sabato 2 gennaio 2027 porterà un peggioramento marcato con piogge intense e picchi pluviometrici medi tra 14,5 e 31,1 millimetri, sostenute da venti da sud-ovest con raffiche fino a 63 chilometri orari.",
+    "medium_term": "Domenica 3 gennaio 2027 l'afflusso di aria più fredda determinerà un calo termico sensibile, con temperature al suolo tra 1,2 e 2,9 gradi e valori a ottocento ettopascal in discesa attorno a -2,1 gradi, associate a precipitazioni residue e venti deboli da nord o nord-est. Tra lunedì 4 e mercoledì 6 gennaio il tempo si stabilizzerà con cieli più sereni o poco nuvolosi, ma le temperature minime scenderanno sotto lo zero al suolo, toccando punte di -1,9 gradi, mentre tra giovedì 7 e venerdì 8 gennaio si assisterà a una graduale ripresa termica con massime fino a 10,1 gradi.",
+    "long_term": "Nel corso della seconda settimana, da sabato 9 a giovedì 14 gennaio 2027, i modelli evidenziano una tendenza a condizioni prevalentemente variabili con deboli piogge sparse e temperature miti, caratterizzate da valori massimi stabili attorno a 9-10 gradi e minime sopra lo zero comprese tra 3,3 e 5,9 gradi, pur inserendosi in un contesto di notevole incertezza modellistica.",
     "reliability_level": "Media",
-    "reliability_text": "La previsione mostra una buona coerenza tra i modelli nel breve termine, specialmente per l'afflusso freddo del fine settimana. Nel lungo termine, la forbice degli spaghetti si apre notevolmente a partire dall'8 gennaio, indicando una marcata dispersione degli scenari e una notevole incertezza sull'evoluzione successiva.",
+    "reliability_text": "L'affidabilità è buona per le piogge intense di sabato 2 gennaio e il successivo calo termico, grazie all'ottimo accordo tra ECMWF, AIFS e GFS. Tuttavia, la forbice degli spaghetti termici si apre sensibilmente a partire da giovedì 7 gennaio, indicando una notevole dispersione degli scenari e una minore prevedibilità sul medio-lungo termine.",
     "chart_notes": [
-      "Osserva la curva nera della media e le linee colorate degli spaghetti nei grafici di Wetterzentrale per individuare il netto affossamento delle temperature a 850 hPa previsto tra il 3 e il 4 gennaio.",
-      "Controlla i picchi delle barrette verticali nella sezione inferiore dei diagrammi per valutare la distribuzione temporale e l'intensità dei picchi di precipitazione attesi attorno a sabato 2 gennaio.",
-      "Nota l'ampia divergenza delle linee nel lungo termine nei grafici di ECMWF e AIFS, che evidenzia l'apertura della forbice e la conseguente diminuzione della predicibilità."
+      "Osserva la curva nera della media degli ensemble e i picchi colorati delle precipitazioni nella parte bassa dei grafici di Wetterzentrale per il picco di pioggia di sabato 2 gennaio.",
+      "Nota il brusco crollo delle linee degli spaghetti a ottocento ettopascal al di sotto dello zero tra domenica 3 e lunedì 4 gennaio nei diagrammi di Wetterzentrale e Meteociel.",
+      "Fai attenzione alla forte divergenza e all'ampia apertura della forbice tra le linee colorate nella seconda metà dei grafici a partire dal 7 gennaio, segno di un aumento dell'incertezza."
     ]
   }
 }
