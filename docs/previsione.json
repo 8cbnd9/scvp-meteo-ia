@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 30/12/2026",
-  "updated_at_utc": "2026-12-30 20:53 UTC",
-  "updated_at_display": "30/12/2026 21:53",
+  "run_ref": "Run 00Z del 31/12/2026",
+  "updated_at_utc": "2026-12-31 08:57 UTC",
+  "updated_at_display": "31/12/2026 09:57",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Nei prossimi giorni sulle colline del Chianti fiorentino assisteremo a una marcia trionfale del maltempo, con piogge anche intense e un deciso calo termico che porterà i valori su livelli pienamente invernali. La fase centrale del fine settimana vedrà precipitazioni consistenti, seguite da un afflusso di aria più fredda in quota.",
-    "short_term": "Tra mercoledì 30 e giovedì 31 dicembre 2026 il tempo andrà rapidamente deteriorandosi, con cieli coperti e l'arrivo delle prime piogge estese. Le temperature massime toccheranno i 13 gradi giovedì, accompagnate da venti moderati da sud con raffiche fino a 48 km/h su ECMWF e 61 km/h su GFS. Venerdì 1 gennaio 2027 il contesto resterà perturbato con piogge diffuse e temperature in calo, con valori minimi di 7 gradi e massime intorno agli 11 gradi, mentre i venti soffieranno da sud-ovest con raffiche fino a 48 km/h.",
-    "medium_term": "Sabato 2 gennaio 2027 la situazione peggiorerà ulteriormente con piogge forti e persistenti, che vedranno accumuli medi di circa 26 mm su ECMWF e punte massime di quasi 60 mm secondo GFS, associate a venti da sud-ovest con raffiche fino a 64 km/h. Domenica 3 gennaio 2027 la rotazione dei venti da nord porterà a un generale miglioramento ma con un marcato calo termico, portando lo zero termico in quota e le temperature al suolo a variare tra minimhe di 1-3 gradi e massime di 7-10 gradi. Tra lunedì 4 e martedì 5 gennaio 2027 il tempo tenderà a stabilizzarsi con ampie schiarite ma con clima decisamente freddo al mattino, quando le temperature minime sfioreranno lo zero e le massime non supereranno gli 8 gradi.",
-    "long_term": "A partire da mercoledì 6 gennaio 2027 e per i giorni successivi fino a metà mese, la tendenza mostra una graduale ripresa termica con temperature in quota che torneranno a salire sopra le medie del periodo. Le precipitazioni si faranno via via più scarse e occasionali, sebbene permanga una certa variabilità tipica del periodo invernale.",
+    "summary": "Dopo un avvio d'anno mite ma movimentato e piovoso, le correnti si orienteranno verso stampo invernale con un deciso calo termico tra domenica 3 e lunedì 4 gennaio, seguito da una fase stabile e fredda.",
+    "short_term": "Giovedì 31 dicembre 2026 vedrà cieli nuvolosi con temperature massime fino a 13 gradi e piogge probabili, accompagnate da venti moderati da sud con raffiche fino a 48 km/h. Venerdì 1 gennaio 2027 il tempo si manterrà variabile con piogge sparse e temperature in lieve calo nei valori massimi, attorno a 11 gradi, mentre sabato 2 gennaio 2027 è atteso un peggioramento più marcato con precipitazioni diffuse e significativi accumuli di pioggia, con venti meridionali e raffiche fino a 52 km/h.",
+    "medium_term": "Domenica 3 gennaio 2027 l'afflusso di aria fredda da nord porterà a un deciso tracollo delle temperature, con minime intorno a 3 gradi e massime che non supereranno i 10 gradi, accompagnate da residue piogge. Tra lunedì 4 e martedì 5 gennaio 2027 il tempo migliorerà con ampie schiarite ma le temperature scenderanno sottozero di notte, con gelate diffuse e minime fino a -1 grado, mentre i venti ruoteranno dai quadranti nord-orientali mantenendosi deboli.",
+    "long_term": "A partire da mercoledì 6 gennaio 2027 e per i giorni successivi fino a giovedì 14 gennaio 2027, la tendenza mostra una graduale ripresa delle temperature termiche in quota, sebbene permanga un'elevata variabilità modellistica. Le precipitazioni resteranno scarse o assenti, con una prevalenza di giornate stabili e clima tipicamente invernale nelle ore notturne.",
     "reliability_level": "Media",
-    "reliability_text": "La previsione mostra un'ottima affidabilità per le piogge intense e il calo termico del fine settimana, grazie all'ottimo accordo tra ECMWF, AIFS e GFS. Tuttavia, la forbice degli spaghetti a 850 hPa si apre notevolmente a partire da mercoledì 6 gennaio, indicando una marcata dispersione degli scenari e una notevole incertezza sulla durata e sull'intensità del successivo rialzo termico.",
+    "reliability_text": "La previsione mostra una buona coerenza tra i modelli nel breve termine, specialmente per l'afflusso freddo del fine settimana. Nel lungo termine, la forbice degli spaghetti si apre notevolmente a partire dall'8 gennaio, indicando una marcata dispersione degli scenari e una notevole incertezza sull'evoluzione successiva.",
     "chart_notes": [
-      "Osserva la curva nera della media degli ensemble e la linea rossa della climatologia 1991-2020 nei grafici di Wetterzentrale per notare il deciso crollo delle isoterme a 850 hPa previsto tra sabato 2 e domenica 3 gennaio.",
-      "Controlla i picchi dei fasci di linee colorate nella parte bassa dei grafici di precipitazione di AIFS e ECMWF per valutare l'accumulo pluviometrico intenso atteso nel corso della giornata di sabato 2 gennaio.",
-      "Nei diagrammi Meteociel di GFS, osserva l'ampiezza della forbice delle linee a 850 hPa e 500 hPa a partire da mercoledì 6 gennaio, che testimonia la crescente dispersione modellistica e l'incertezza del lungo termine."
+      "Osserva la curva nera della media e le linee colorate degli spaghetti nei grafici di Wetterzentrale per individuare il netto affossamento delle temperature a 850 hPa previsto tra il 3 e il 4 gennaio.",
+      "Controlla i picchi delle barrette verticali nella sezione inferiore dei diagrammi per valutare la distribuzione temporale e l'intensità dei picchi di precipitazione attesi attorno a sabato 2 gennaio.",
+      "Nota l'ampia divergenza delle linee nel lungo termine nei grafici di ECMWF e AIFS, che evidenzia l'apertura della forbice e la conseguente diminuzione della predicibilità."
     ]
   }
 }
