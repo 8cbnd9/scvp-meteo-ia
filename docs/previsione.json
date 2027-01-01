@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 00Z del 01/01/2027",
-  "updated_at_utc": "2027-01-01 08:58 UTC",
-  "updated_at_display": "01/01/2027 09:58",
+  "run_ref": "Run 12Z del 01/01/2027",
+  "updated_at_utc": "2027-01-01 20:50 UTC",
+  "updated_at_display": "01/01/2027 21:50",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline di San Casciano in Val di Pesa si prepara a vivere un'iniziale fase di marcato maltempo con piogge intense, seguita da un deciso calo termico e da un successivo ritorno a condizioni più stabili e miti.",
-    "short_term": "Tra venerdì 1 e sabato 2 gennaio assisteremo a precipitazioni diffuse e localmente abbondanti, accompagnate da temperature massime fino a 11-12 gradi e venti sostenuti dai quadranti meridionali con raffiche che potranno toccare i 60-67 chilometri orari. Domenica 3 gennaio subentrano correnti più fredde da nord, con un calo termico sensibile che porterà le minime fino a 1-2 gradi e la probabilità di ulteriori piogge.",
-    "medium_term": "L'inizio della settimana, tra lunedì 4 e mercoledì 6 gennaio, sarà caratterizzato da tempo stabile e asciutto, protetto da un regime anticiclonico con cieli prevalentemente sereni o poco nuvolosi. Le temperature notturne scenderanno sotto lo zero, con minime fino a -2 gradi, mentre le massime si attesteranno intorno ai 6-8 gradi. Da giovedì 7 a venerdì 8 gennaio le correnti torneranno a disporsi dai quadranti orientali, portando un graduale aumento della nuvolosità e un rialzo termico nei valori in quota e al suolo.",
-    "long_term": "Dalla seconda metà del mese, a partire da sabato 9 gennaio e fino a venerdì 15 gennaio, la tendenza mostra una accentuata variabilità climatica. I modelli evidenziano la persistenza di flussi umidi atlantici alternati a pause asciutte, con temperature termiche vicine o leggermente superiori alle medie climatiche del periodo e deboli precipitazioni sparse.",
-    "reliability_level": "Media",
-    "reliability_text": "L'affidabilità è elevata per i primi giorni grazie a un buon accordo tra i modelli fisico-matematici, mentre diminuisce drasticamente sul lungo termine. Nei grafici degli spaghetti la forbice degli scenari a ottocento cinquanta ettopascal si allarga visibilmente già a partire da metà settimana, evidenziando una notevole dispersione tra i vari membri dei modelli ECMWF, AIFS e GFS.",
+    "summary": "Il tempo sulle colline del Chianti fiorentino si appresta a vivere un'iniziale fase di marcato maltempo con piogge intense e un successivo, sensibile calo termico tra il fine settimana e l'inizio della prossima settimana. Seguirà un periodo di stabilità più fredda, mentre la tendenza a lungo termine mostra scenari notevolmente divergenti.",
+    "short_term": "Tra venerdì 1 e sabato 2 gennaio 2027 vivremo una fase perturbata con precipitazioni diffuse e localmente abbondanti, specie nella giornata di sabato, accompagnate da venti moderati da sud-ovest con raffiche fino a 60 km/h. Domenica 3 gennaio la situazione cambierà bruscamente: l'ingresso di correnti settentrionali (con raffiche fino a 44 km/h) determinerà un deciso tracollo delle temperature, che scenderanno su valori invernali con minime fino a 0,7 gradi e massime intorno a 8,5 gradi, associate a residui fenomeni.",
+    "medium_term": "Da lunedì 4 a giovedì 7 gennaio 2027 le condizioni meteorologiche si stabilizzeranno grazie a pressioni più elevate, garantendo tempo prevalentemente asciutto ma decisamente freddo. Le temperature minime scenderanno spesso sotto lo zero, toccando punte di -2,2 gradi, mentre le massime si manterranno comprese tra 6 e 8,5 gradi. I venti risulteranno generalmente deboli dai quadranti orientali o settentrionali, escludendo fenomeni di rilievo.",
+    "long_term": "Nel periodo compreso tra venerdì 8 e venerdì 15 gennaio 2027, la previsione mostra un'elevata incertezza modellistica. La tendenza generale suggerisce un graduale e contenuto rialzo termico nei valori in quota, ma l'ampia dispersione degli scenari non permette di definire con precisione l'arrivo di nuove perturbazioni o il persistere della stabilità.",
+    "reliability_level": "Bassa",
+    "reliability_text": "L'affidabilità è buona per i primi tre giorni, ma cala drasticamente nel medio-lungo termine. Osservando i grafici degli spaghetti, la forbice dei modelli si apre in modo smisurato già a partire da metà settimana, evidenziando una dispersione notevole tra i vari scenari e un accordo molto scarso tra ECMWF, AIFS e GFS dal giorno 8 in poi.",
     "chart_notes": [
-      "Osserva la curva nera continua della media degli ensemble nei grafici di Wetterzentrale per cogliere il netto crollo delle temperature in quota domenica 3 gennaio e la successiva risalita verso valori sopra la media climatica rossa dal 7 gennaio.",
-      "Controlla i picchi delle stanghette verticali verdi e colorate nella parte inferiore dei diagrammi di Meteociel per individuare i momenti di maggiore accumulo pluviometrico tra venerdì 1 e domenica 3 gennaio.",
-      "Verifica l'ampiezza della dispersione delle linee colorate (la cosiddetta forbice) nei grafici a 850 hPa per valutare visivamente l'incertezza previsionale a partire da giovedì 7 gennaio."
+      "Osserva la curva nera della media e le linee colorate degli spaghetti nei grafici di Wetterzentrale: nota come i tracciati siano compatti nei primi giorni e inizino a divergere drasticamente formando una forbice molto ampia dopo il 6-7 gennaio.",
+      "Controlla il grafico delle precipitazioni in basso: i picchi marcati si concentrano chiaramente tra il 1 e il 3 gennaio, azzerandosi quasi del tutto nella fase centrale della settimana.",
+      "Nel diagramma di Meteociel, osserva l'andamento delle isoterme a 850 hPa e 500 hPa: il brusco crollo delle curve verso il basso attorno al 3 gennaio evidenzia visivamente l'irruzione fredda in quota."
     ]
   }
 }
