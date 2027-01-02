@@ -1,24 +1,24 @@
 {
   "location": "San Casciano in Val di Pesa",
-  "run_ref": "Run 12Z del 01/01/2027",
-  "updated_at_utc": "2027-01-01 20:50 UTC",
-  "updated_at_display": "01/01/2027 21:50",
+  "run_ref": "Run 00Z del 02/01/2027",
+  "updated_at_utc": "2027-01-02 08:52 UTC",
+  "updated_at_display": "02/01/2027 09:52",
   "images_analyzed": [
     "Wetterzentrale ECMWF (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Wetterzentrale AIFS (850 hPa, precipitazioni, climatologia 1991-2020)",
     "Meteociel GFS (850 hPa, 500 hPa, precipitazioni)"
   ],
   "forecast": {
-    "summary": "Il tempo sulle colline del Chianti fiorentino si appresta a vivere un'iniziale fase di marcato maltempo con piogge intense e un successivo, sensibile calo termico tra il fine settimana e l'inizio della prossima settimana. Seguirà un periodo di stabilità più fredda, mentre la tendenza a lungo termine mostra scenari notevolmente divergenti.",
-    "short_term": "Tra venerdì 1 e sabato 2 gennaio 2027 vivremo una fase perturbata con precipitazioni diffuse e localmente abbondanti, specie nella giornata di sabato, accompagnate da venti moderati da sud-ovest con raffiche fino a 60 km/h. Domenica 3 gennaio la situazione cambierà bruscamente: l'ingresso di correnti settentrionali (con raffiche fino a 44 km/h) determinerà un deciso tracollo delle temperature, che scenderanno su valori invernali con minime fino a 0,7 gradi e massime intorno a 8,5 gradi, associate a residui fenomeni.",
-    "medium_term": "Da lunedì 4 a giovedì 7 gennaio 2027 le condizioni meteorologiche si stabilizzeranno grazie a pressioni più elevate, garantendo tempo prevalentemente asciutto ma decisamente freddo. Le temperature minime scenderanno spesso sotto lo zero, toccando punte di -2,2 gradi, mentre le massime si manterranno comprese tra 6 e 8,5 gradi. I venti risulteranno generalmente deboli dai quadranti orientali o settentrionali, escludendo fenomeni di rilievo.",
-    "long_term": "Nel periodo compreso tra venerdì 8 e venerdì 15 gennaio 2027, la previsione mostra un'elevata incertezza modellistica. La tendenza generale suggerisce un graduale e contenuto rialzo termico nei valori in quota, ma l'ampia dispersione degli scenari non permette di definire con precisione l'arrivo di nuove perturbazioni o il persistere della stabilità.",
-    "reliability_level": "Bassa",
-    "reliability_text": "L'affidabilità è buona per i primi tre giorni, ma cala drasticamente nel medio-lungo termine. Osservando i grafici degli spaghetti, la forbice dei modelli si apre in modo smisurato già a partire da metà settimana, evidenziando una dispersione notevole tra i vari scenari e un accordo molto scarso tra ECMWF, AIFS e GFS dal giorno 8 in poi.",
+    "summary": "Dopo un inizio di gennaio decisamente perturbato e freddo, le colline del Chianti si preparano a una fase più stabile e asciutta, seguita nel lungo termine da una graduale incertezza modellistica.",
+    "short_term": "Sabato 2 gennaio vivremo una giornata di maltempo marcato, con precipitazioni estese che vedono una probabilità del cento percento e accumuli medi intorno ai ventotto-trentuno millimetri, accompagnate da venti meridionali con raffiche fino a quarantotto-cinquantotto chilometri orari e temperature al suolo comprese tra nove e dodici gradi. Domenica 3 gennaio l'afflusso di aria più fredda in quota farà crollare la temperatura a ottocento cinquanta ettopascal fino a circa meno tre gradi, portando un calo termico sensibile con minime vicine a zero e massime attorno a otto gradi, accompagnate da residue precipitazioni e ventilazione settentrionale. Lunedì 4 gennaio il tempo migliorerà decisamente con cieli sereni o poco nuvolosi, temperature minime sotto zero fino a meno uno-due gradi e massime sui sei-otto gradi, in un contesto di deboli correnti da nord-est.",
+    "medium_term": "Tra martedì 5 e mercoledì 6 gennaio il tempo resterà stabile e asciutto su San Casciano, con ampi spazi di sereno e clima tipicamente invernale: le temperature minime scenderanno diffusamente al di sotto dello zero, toccando i meno due gradi, mentre le massime oscilleranno tra sei e nove gradi in assenza di vento significativo. Tra giovedì 7 e venerdì 8 gennaio assisteremo a un progressivo aumento della nuvolosità e a un rialzo termico, con temperature a ottocento cinquanta ettopascal che torneranno sopra i cinque gradi e massime al suolo fino a dieci-undici gradi, accompagnate da deboli piogge sparse e ventilazione debole dai quadranti meridionali.",
+    "long_term": "Nel corso della seconda settimana di gennaio, a partire da sabato 9 fino a metà mese, i modelli mostrano una tendenza a condizioni mediamente variabili con temperature che si manterranno vicine alle medie del periodo. La probabilità di precipitazioni tornerà a farsi sentire soprattutto verso il fine settimana del quindici-sedici gennaio, sebbene con accumuli non particolarmente rilevanti.",
+    "reliability_level": "Media",
+    "reliability_text": "La previsione gode di ottima affidabilità per i primi tre-quattro giorni grazie a un deciso accordo tra i modelli GFS, ECMWF e AIFS sul passaggio freddo e asciutto. La forbice degli spaghetti tende tuttavia ad allargarsi sensibilmente a partire da giovedì 7 e venerdì 8 gennaio, evidenziando una crescente dispersione degli scenari previsionali sul medio-lungo termine.",
     "chart_notes": [
-      "Osserva la curva nera della media e le linee colorate degli spaghetti nei grafici di Wetterzentrale: nota come i tracciati siano compatti nei primi giorni e inizino a divergere drasticamente formando una forbice molto ampia dopo il 6-7 gennaio.",
-      "Controlla il grafico delle precipitazioni in basso: i picchi marcati si concentrano chiaramente tra il 1 e il 3 gennaio, azzerandosi quasi del tutto nella fase centrale della settimana.",
-      "Nel diagramma di Meteociel, osserva l'andamento delle isoterme a 850 hPa e 500 hPa: il brusco crollo delle curve verso il basso attorno al 3 gennaio evidenzia visivamente l'irruzione fredda in quota."
+      "Osserva nei grafici di Wetterzentrale e Meteociel il marcato affondo verso il basso delle linee degli spaghetti a ottocento cinquanta ettopascal tra il 2 e il 3 gennaio, che evidenzia il repentino ingresso dell'aria fredda.",
+      "Nota come la linea nera della media degli ensemble si mantenga al di sotto della linea rossa climatica dal 3 al 6 gennaio, confermando la fase fredda e asciutta.",
+      "Fai attenzione alla progressiva apertura a ventaglio delle linee colorate degli scenari a partire dal 7-8 gennaio, segno evidente dell'aumento dell'incertezza modellistica."
     ]
   }
 }
